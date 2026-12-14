@@ -1,0 +1,4 @@
+models/
+work/
+*.png
+__pycache__/
