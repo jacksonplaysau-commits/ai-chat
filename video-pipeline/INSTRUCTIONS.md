@@ -1,6 +1,6 @@
 # "In this town…" Shorts pipeline — instructions for each scheduled run
 
-Goal of a run: make **3 new ~50–60 s vertical story videos**, put them in `videos/` with their
+Goal of a run: make **3 new ~2:20–2:30 vertical story videos**, put them in `videos/` with their
 upload details in `videos/INDEX.md`, and push. **Do not publish anything** — the owner's Duet
 publishes from `videos/INDEX.md`. Stop once the index lists 25 videos in total.
 
@@ -17,7 +17,9 @@ pick 3 **new** premises. Each one:
 - opens with "In this town, …" + one strange rule (a number/label/timer/colour above heads works
   best because the pipeline animates badges);
 - has a mid-story turn and a real twist in the last 3–4 lines, then a warm or eerie ending;
-- 13–16 short narration lines, ~115–140 words total (≈ 50–60 s at speed 0.95);
+- 30–36 short narration lines, ~340–380 words total (≈ 2:20–2:30 at speed 0.95). Use the length for a
+  real plot: setup, 2–3 escalating attempts or reveals, a mid-story turn, a twist, then a payoff.
+  Check `voice seconds` after tts: aim for 135–147 s; add or trim lines if outside that;
 - kid-safe: no violence, death, romance, real people, brands, "Roblox"/"Robux" words or logos.
   Characters are original blocky avatars.
 
@@ -47,11 +49,11 @@ python3 sets.py             stories/NNN-slug.json $W/shots --low      # ~1 min p
 Paste the 216×384 previews into one contact sheet and LOOK at it: every speaker in frame,
 nobody cut in half or overlapping, faces visible. Fix the JSON and re-preview until right.
 ```
-nohup python3 sets.py stories/NNN-slug.json $W/shots > $W/render.log 2>&1 &   # ~40 s per shot
+nohup python3 sets.py stories/NNN-slug.json $W/shots > $W/render.log 2>&1 &   # ~40 s per shot, ~25 min total
 # poll render.log until every shot is listed
 python3 make_video.py music  stories/NNN-slug.json $W
 python3 make_video.py stills stories/NNN-slug.json $W <3-4 times mid-shot>   # look at them
-python3 make_video.py render stories/NNN-slug.json $W ../videos/NNN-slug.mp4  # ~3–4 min
+nohup python3 make_video.py render stories/NNN-slug.json $W ../videos/NNN-slug.mp4 > $W/final.log 2>&1 &  # ~8 min; poll final.log for 'wrote'
 ```
 
 ## 5. Record and push after EACH video
