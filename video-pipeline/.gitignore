@@ -2,3 +2,4 @@ models/
 work/
 *.png
 __pycache__/
+__pycache__/

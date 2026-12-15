@@ -151,6 +151,11 @@ def build(shot, path, res, samples):
     s.render.resolution_x, s.render.resolution_y = res
     s.render.engine = 'CYCLES'; s.cycles.samples = samples; s.cycles.use_denoising = True
     s.cycles.device = 'CPU'; s.cycles.max_bounces = 4
+    if os.environ.get("GPU"):  # e.g. GPU=HIP (AMD), GPU=CUDA or OPTIX (NVIDIA), GPU=METAL (Mac)
+        prefs = bpy.context.preferences.addons['cycles'].preferences
+        prefs.compute_device_type = os.environ["GPU"]; prefs.get_devices()
+        for d in prefs.devices: d.use = True
+        s.cycles.device = 'GPU'
     s.view_settings.view_transform = 'Standard'; s.view_settings.look = 'None'
     bpy.context.view_layer.update()
     pos = {}
