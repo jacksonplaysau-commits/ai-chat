@@ -220,6 +220,20 @@ class Comp:
                 lab = shot["card"]; c.select_font_face(FONT); c.set_font_size(84); w = c.text_extents(lab)[4] + 80
                 self.rpath(c, -w / 2, -70, w, 140, 26); c.set_source_rgba(0.06, 0.06, 0.1, 0.85 * a); c.fill()
                 self.text(c, lab, 0, 0, 84, hexc('ffe23d'), alpha=a); c.restore()
+        if shot.get("ask"):  # comment prompt bubble, e.g. "What number would YOU have? 👇"
+            a2 = ease((lt - 0.3) / 0.35)
+            if a2 > 0:
+                lab = shot["ask"]; c.select_font_face(FONT); c.set_font_size(54)
+                tw = min(c.text_extents(lab)[4], W - 200); sz = 54 * tw / max(1, c.text_extents(lab)[4])
+                bw, bh = tw + 150, 120; bob = math.sin(t * 5) * 6; sc = 0.6 + 0.4 * a2 + 0.06 * math.sin(math.pi * min(1, a2))
+                c.save(); c.translate(W / 2, 430 + bob); c.scale(sc, sc)
+                self.rpath(c, -bw / 2, -bh / 2 + 8, bw, bh, 34); c.set_source_rgba(0, 0, 0, 0.35 * a2); c.fill()
+                self.rpath(c, -bw / 2, -bh / 2, bw, bh, 34); c.set_source_rgba(1, 1, 1, a2); c.fill()
+                c.move_to(-bw / 2 + 60, bh / 2 - 2); c.line_to(-bw / 2 + 40, bh / 2 + 34); c.line_to(-bw / 2 + 100, bh / 2 - 2); c.fill()
+                c.arc(-bw / 2 + 62, 0, 30, 0, 2 * math.pi); c.set_source_rgba(*hexc('ef3b3b'), a2); c.fill()
+                self.text(c, "?", -bw / 2 + 62, 2, 40, (1, 1, 1), alpha=a2)
+                self.text(c, lab, -bw / 2 + 110, 0, sz, hexc('101326'), align='l', alpha=a2)
+                c.restore()
         if 0.12 <= lt <= L[i]['dur'] + 0.45: self.caption(c, i, lt - 0.15, L[i]['dur'])
         if lt < 0.1 and i > 0:
             c.set_source_rgba(1, 1, 1, 0.3 * (1 - lt / 0.1)); c.paint()

@@ -23,11 +23,35 @@ pick 3 **new** premises. Each one:
 - kid-safe: no violence, death, romance, real people, brands, "Roblox"/"Robux" words or logos.
   Characters are original blocky avatars.
 
+## 2b. Engagement playbook (REQUIRED for every video: the goal is comments, rewatches and follows)
+1. **Hook in the first 2 seconds.** Line 1 opens with the strangest fact, mid-action, never slow setup
+   ("In this town, a number counts every lie you've ever told. Mine just hit ONE."). Shot 0 gets a
+   `card` of 2–4 words teasing the twist ("MINE WAS ZERO", "MINE WAS FROZEN").
+2. **Open loop by line 3.** Promise a payoff the viewer must stay for ("…and that's how I found out
+   what Leo really was."). Pay it off in the last 20%.
+3. **Debate question mid-video.** One shot about 40–60% through gets `"ask"`: a short question
+   (≤ 32 characters) everyone has an answer to: "Would YOU have lied?", "What number would YOU have?",
+   "Who's lying? Comment!". It shows as a bouncing comment bubble during that shot.
+4. **One arguable choice.** Give a character a decision viewers will split on (lie or tell the
+   truth, trust or not, forgive or not). Arguing in the comments is the best engagement there is.
+5. **Twist in the final 20%, then a loop.** Make the last line flow back into the first line so a
+   replay feels seamless (rewatches count heavily for Shorts).
+6. **Outro = a binary question.** `outro[0]` is a one-tap answer like "YES OR NO?", "TEAM LEO OR
+   TEAM JAY?" or "WHAT'S YOUR NUMBER?". `outro[1]` is "FOLLOW FOR PART 2" only when there is a real
+   sequel hook, otherwise "FOLLOW FOR MORE".
+7. **Pacing.** No line longer than ~12 words; every shot changes something (camera, character, badge).
+8. **Packaging.** Title ≤ 60 characters before "#shorts": curiosity gap, no spoiler, starts with
+   "In this town". Description's first line = the debate question; then 3–5 hashtags.
+   Add a `pinned comment` line to the INDEX entry: a question from the creator to pin under the
+   video, e.g. "What would YOUR number be? 👇 I'm replying to everyone today."
+9. **Never:** misleading titles, fake giveaways, "like if…"/"subscribe or…" begging. YouTube
+   demotes engagement bait that misleads; honest questions are fine.
+
 ## 3. Write `stories/NNN-slug.json` (copy `stories/002-lie-counter.json` as the model)
 Top level: slug, title (≤100 chars, ends "#shorts"), description, tags, mood (sad|mystery|happy),
 speed (0.95), outro [line1, line2], lines[], shots[] — **exactly one shot per line**.
 
-Shot: `{"set", "args", "chars", "cam", "badges", optional "card", "shake" (0–7), "tint" (sepia|dark)}`
+Shot: `{"set", "args", "chars", "cam", "badges", optional "card", "ask" (comment bubble), "shake" (0–7), "tint" (sepia|dark)}`
 - sets: `street [dusk 0..1]`, `school [dark 0..1]`, `cafe []`, `bedroom [night true/false]`,
   `mirror []`, `field []`, `treehouse [night true/false]` (deck height z=8.0 for chars on it).
 - char: `{"key","outfit","x","y","rz","face","pose","z"}` — outfits: ME, LEO, JAY, COOL0, COOL1,
@@ -67,6 +91,7 @@ Append a section to `videos/INDEX.md` (format below), then
 - title: …
 - description: …
 - tags: …
+- pinned comment: …
 ```
 Also add the premise to the "Premises used" list at the top. End the run with a short summary
 of the 3 videos made.
