@@ -16,7 +16,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 002 — lie-counter
 - file: videos/002-lie-counter.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/002-lie-counter.mp4)
-- status: ready to publish
+- status: skip — replaced by 002L
 - title: In this town, a number shows every lie you've EVER told… 😳 #shorts
 - description: Mine was always zero… until my best friend got a haircut. Would you have lied? 👀 #robloxstory #inthistown #robloxanimation #shorts
 - tags: roblox story, in this town, roblox animation, roblox shorts, story time, animation
