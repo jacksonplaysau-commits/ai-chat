@@ -8,12 +8,7 @@ A guide for making these 3D story Shorts yourself, from an iPad, with no 3D soft
 
 - **What they are:** vertical 1080×1920 story videos about 2½ minutes long. Blocky 3D characters live in a little town, and a narrator tells a strange-rule story ("In this town, everyone has a number above their head…") with captions, glowing number badges, music and a twist.
 - **Who does the work:** Claude. You write (or pick) the idea, and Claude does the rest on its own cloud computer: it writes the script, builds the 3D scenes in Blender, records the voice, adds captions and music, and hands you the finished MP4.
-- **What you need:**
-  1. The **Claude app** on the iPad, signed in to a paid Claude plan.
-  2. A **GitHub account**, plus Jackson's repo `jacksonplaysau-commits/ai-chat` (where all the code lives). Either:
-     - **Fork it** (easiest): on github.com, open the repo and tap **Fork**. You get your own copy, and your videos won't mix with Jackson's.
-     - Or ask Jackson to add you as a collaborator if you want to share one series.
-  3. Connect GitHub to Claude: in the Claude app go to **Settings → Connectors → GitHub → Connect**, and allow your fork.
+- **What you need:** just the **Claude app** on the iPad. You don't need a GitHub account: the code lives in Jackson's public repo `jacksonplaysau-commits/ai-chat`, and Claude reads it from there. The finished video comes back to you in the chat. Have Jackson or a grown-up nearby while you use it.
 
 That's it. Nothing gets installed on the iPad.
 
@@ -24,19 +19,19 @@ That's it. Nothing gets installed on the iPad.
 1. Open the Claude app and start a new chat.
 2. Paste this, changing the bits in CAPS:
 
-> Use my GitHub repo **YOUR-NAME/ai-chat** (attach it with push access and clone it). Read `video-pipeline/README.md` and `video-pipeline/INSTRUCTIONS.md`, then run `video-pipeline/setup.sh`.
-> Make ONE "In this town…" video, about 2:20–2:30 long, with this idea: **IN THIS TOWN, YOUR SHADOW SHOWS WHAT YOU'RE AFRAID OF** (or: "pick a new premise yourself").
-> Show me the script and a low-res contact sheet of the shots before the full render. When it's done, send me the MP4 and push it to `videos/` with an entry in `videos/INDEX.md`.
+> Clone the public GitHub repo **jacksonplaysau-commits/ai-chat** (read-only is fine). Read `video-pipeline/README.md` and `video-pipeline/INSTRUCTIONS.md`, then run `video-pipeline/setup.sh`.
+> Make ONE "In this town…" video, about 2:20–2:30 long, with this idea: **IN THIS TOWN, YOUR SHADOW SHOWS WHAT YOU'RE AFRAID OF** (or: "pick a new premise yourself"). Use the next free number after the ones in `videos/INDEX.md`.
+> Show me the script and a low-res contact sheet of the shots before the full render. When it's done, send me the MP4 here in the chat. Don't push anything to GitHub or upload anything anywhere.
 
 3. Claude will show you the **script** first. Ask for changes ("make the twist darker", "add a dog character", "shorter").
 4. Then it shows a **contact sheet**, a grid of every shot at low quality. Check that everyone is in frame and point out anything weird ("shot 7, the kid is cut off").
 5. The full render takes **about 40–50 minutes** for a 2½-minute video. You can leave the app and come back.
-6. You get the MP4 in the chat. Tap it to save it to Photos or Files, then upload it to YouTube or TikTok from the iPad.
+6. You get the MP4 in the chat. Tap it to save it to Photos or Files, then send it to Jackson so he can post it.
 
 **Tips**
 - One video per chat works best. Long chats get slow.
 - If Claude stops halfway (it can only run about 10 minutes at a time per step), just say **"keep going"**.
-- If the iPad says it can't download the file, ask Claude to push the video to the repo and open the "raw" link in Safari.
+- If the iPad won't save the video, send Jackson the chat and he can grab it.
 
 ---
 
