@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101326">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>In This Town — Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#101326;--card:#1a1e3a;--line:#2a2f55;--ink:#eef0ff;--dim:#9aa0c8;--acc:#ffe23d;--grn:#22c55e;--red:#ef3b3b;--blu:#3b82f6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+h1,h2,.big{font-family:"Archivo Black",Impact,sans-serif;letter-spacing:.2px}
+header{padding:20px 16px 8px;max-width:1100px;margin:auto}
+h1{margin:0;font-size:30px;line-height:1.05}h1 span{color:var(--acc)}
+.sub{color:var(--dim);font-size:13px;margin-top:4px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+.stat{background:var(--card);border-radius:14px;padding:10px 12px}
+.stat .big{font-size:26px;line-height:1}.stat small{color:var(--dim);font-size:12px}
+.bar{height:10px;background:#0b0e20;border-radius:99px;overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),#ffb703);border-radius:99px;transition:width .6s}
+main{max-width:1100px;margin:auto;padding:8px 16px 40px}
+.live{background:linear-gradient(135deg,#2b2370,#1a1e3a);border:1px solid #4a3fb0;border-radius:18px;padding:14px;margin:10px 0 18px}
+.live .row{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--grn);display:inline-block;margin-right:6px;animation:p 1.4s infinite}
+.idle .dot{background:var(--dim);animation:none}
+@keyframes p{50%{opacity:.3}}
+.card{background:var(--card);border-radius:18px;margin:0 0 16px;overflow:hidden;border:1px solid var(--line)}
+.top{display:flex;gap:12px;padding:14px;align-items:flex-start}
+.num{font-family:"Archivo Black";font-size:22px;color:var(--acc);flex:none;width:52px}
+.t{flex:1}.t b{display:block;font-size:15px;line-height:1.3}
+.chip{display:inline-block;font-size:11px;font-weight:600;padding:3px 9px;border-radius:99px;margin-top:6px;margin-right:6px}
+.c-pub{background:#14532d;color:#86efac}.c-ready{background:#3b3105;color:var(--acc)}.c-skip{background:#3a2020;color:#fca5a5}.c-make{background:#1e2a5a;color:#93c5fd}
+.shots{display:flex;gap:8px;overflow-x:auto;padding:0 14px 14px;scroll-snap-type:x mandatory}
+.shot{flex:none;width:118px;scroll-snap-align:start;cursor:pointer}
+.shot img{width:118px;height:210px;object-fit:cover;border-radius:10px;display:block;background:#0b0e20}
+.shot p{margin:4px 0 0;font-size:11px;color:var(--dim);line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.acts{display:flex;gap:8px;padding:0 14px 14px;flex-wrap:wrap}
+button,.btn{font:600 13px Inter;background:#2a2f55;color:var(--ink);border:0;border-radius:10px;padding:0 14px;min-height:40px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button:focus-visible,.btn:focus-visible{outline:2px solid var(--acc)}
+video{width:100%;max-height:70vh;background:#000;display:block}
+.none{color:var(--dim);font-size:13px;padding:0 14px 14px}
+#lb{position:fixed;inset:0;background:rgba(5,6,15,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:20px;z-index:9}
+#lb.on{display:flex}#lb img{max-height:75vh;max-width:100%;border-radius:12px}#lb p{max-width:420px;text-align:center;font-weight:600;margin-top:12px}
+#lb .nav{display:flex;gap:10px;margin-top:10px}
+.err{color:#fca5a5;font-size:13px}
+@media(max-width:520px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <h1>IN THIS TOWN <span>STUDIO</span></h1>
+  <div class="sub" id="sub">Loading…</div>
+  <div class="stats">
+    <div class="stat"><div class="big" id="sMade">–</div><small>videos made / 25</small><div class="bar"><i id="pMade" style="width:0"></i></div></div>
+    <div class="stat"><div class="big" id="sPub">–</div><small>published</small></div>
+    <div class="stat"><div class="big" id="sReady">–</div><small>ready to post</small></div>
+    <div class="stat"><div class="big" id="sShots">–</div><small>shots rendered</small></div>
+  </div>
+</header>
+<main>
+  <div class="live idle" id="live"><div class="row"><b><span class="dot"></span><span id="lTitle">No run in progress</span></b><small id="lAgo" style="color:var(--dim)"></small></div>
+    <div id="lStage" style="margin-top:6px;color:var(--dim);font-size:13px">Next batch runs daily at 9:35 AM Tokyo time.</div>
+    <div class="bar"><i id="lBar" style="width:0"></i></div></div>
+  <div id="list"></div>
+</main>
+<div id="lb" role="dialog" aria-modal="true"><img id="lbImg" alt=""><p id="lbTxt"></p><div class="nav"><button id="lbPrev">◀ Prev</button><button id="lbClose">Close</button><button id="lbNext">Next ▶</button></div></div>
+<script>
+{
+const OWN='jacksonplaysau-commits',REPO='ai-chat';
+const RAW=b=>`https://raw.githubusercontent.com/${OWN}/${REPO}/${b}/`;
+const MAIN=RAW('main'),MON=RAW('monitor');
+const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const bust=()=>'?t='+Math.floor(Date.now()/60000);
+async function get(url,json){try{const r=await fetch(url+bust());if(!r.ok)return null;return json?await r.json():await r.text()}catch{return null}}
+const $=id=>document.getElementById(id);
+let LB=[],LBi=0;
+
+function parseIndex(md){
+  const vids=[];let cur=null;
+  for(const line of md.split('\n')){
+    const h=line.match(/^##\s+(\S+)\s+—\s+(.+)$/);
+    if(h&&h[1]!=='Premises'){cur={id:h[1],slug:h[2].trim()};vids.push(cur);continue}
+    if(/^##\s/.test(line)){cur=null;continue}
+    const kv=cur&&line.match(/^-\s+(\w+):\s*(.*)$/);
+    if(kv)cur[kv[1]]=kv[2].trim();
+  }
+  return vids;
+}
+function chip(st=''){
+  if(st.startsWith('published'))return['c-pub','Published'];
+  if(st.startsWith('ready'))return['c-ready','Ready to post'];
+  if(st.startsWith('skip'))return['c-skip','Skipped'];
+  return['c-make',st||'In progress'];
+}
+function ago(iso){const s=(Date.now()-new Date(iso))/1000;if(!(s>=0))return'';if(s<90)return'just now';if(s<5400)return Math.round(s/60)+' min ago';return Math.round(s/3600)+' h ago'}
+
+async function shotsFor(v,prog){
+  // new runs: main videos/shots/ID/ ; first videos: monitor data/ID/
+  const n=prog?.shots?.[v.id];
+  if(n) return {base:`${MAIN}videos/shots/${v.id}/`,n,lines:await get(`${MAIN}videos/shots/${v.id}/lines.json`,1)||[]};
+  const man=await shotsFor.man;
+  if(man?.[v.id]) return {base:`${MON}data/${v.id}/`,n:man[v.id],lines:await get(`${MON}data/${v.id}/lines.json`,1)||[]};
+  return null;
+}
+shotsFor.man=get(MON+'data/manifest.json',1);
+
+function openLB(list,i){LB=list;LBi=i;showLB();$('lb').classList.add('on')}
+function showLB(){const s=LB[LBi];$('lbImg').src=s.src;$('lbTxt').textContent=`Shot ${LBi+1}/${LB.length} — ${s.txt}`}
+
+async function load(){
+  const [md,prog]=await Promise.all([get(MAIN+'videos/INDEX.md'),get(MAIN+'videos/progress.json',1)]);
+  if(!md){$('sub').innerHTML='<span class="err">Could not reach the repo. Check your connection and pull to refresh.</span>';return}
+  const vids=parseIndex(md);
+  const made=vids.filter(v=>!(v.status||'').startsWith('skip')).length;
+  const pub=vids.filter(v=>(v.status||'').startsWith('published')).length;
+  const ready=vids.filter(v=>(v.status||'').startsWith('ready')).length;
+  $('sMade').textContent=made;$('pMade').style.width=Math.min(100,made/25*100)+'%';
+  $('sPub').textContent=pub;$('sReady').textContent=ready;
+  $('sub').textContent=`Updated ${new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})} · refreshes every minute`;
+  // live run
+  const c=prog?.current, fresh=prog?.updated&&(Date.now()-new Date(prog.updated))<3*3600e3;
+  const live=$('live');
+  if(c&&fresh&&c.stage!=='done'){
+    live.classList.remove('idle');
+    $('lTitle').textContent=`Making ${c.id}${c.title?' — '+c.title:''}`;
+    $('lStage').textContent=`${c.stage||''}${c.total?` · shot ${c.done||0} of ${c.total}`:''}${prog.run?` · batch ${prog.run}`:''}`;
+    $('lBar').style.width=(c.total?Math.round((c.done||0)/c.total*100):10)+'%';
+    $('lAgo').textContent=ago(prog.updated);
+  }else{
+    live.classList.add('idle');$('lTitle').textContent='No run in progress';
+    $('lStage').textContent=prog?.updated?`Last activity ${ago(prog.updated)}. Next batch: 9:35 AM Tokyo.`:'Next batch runs daily at 9:35 AM Tokyo time.';
+    $('lBar').style.width='0';$('lAgo').textContent='';
+  }
+  // cards
+  let total=0;const html=[];const shotLists={};
+  for(const v of vids.slice().reverse()){
+    const sh=await shotsFor(v,prog);
+    if(sh){total+=sh.n;shotLists[v.id]=[...Array(sh.n)].map((_,i)=>({src:`${sh.base}s${String(i).padStart(2,'0')}.jpg`,txt:sh.lines[i]||''}))}
+    const [cc,cl]=chip(v.status);
+    const file=(v.file||'').split(/\s/)[0];
+    const url=(v.status||'').match(/https?:\/\/\S+/);
+    html.push(`<article class="card"><div class="top"><div class="num">${esc(v.id)}</div><div class="t"><b>${esc(v.title||v.slug)}</b>
+      <span class="chip ${cc}">${esc(cl)}</span>${sh?`<span class="chip c-make">${sh.n} shots</span>`:''}</div></div>
+      ${sh?`<div class="shots">${shotLists[v.id].map((s,i)=>`<div class="shot" data-v="${esc(v.id)}" data-i="${i}"><img loading="lazy" src="${esc(s.src)}" alt="Shot ${i+1}"><p>${esc(s.txt)}</p></div>`).join('')}</div>`:'<div class="none">No shot previews saved for this one — watch the video instead.</div>'}
+      <div class="acts">${file?`<button data-play="${esc(MAIN+file)}">▶ Watch</button>`:''}${url?`<a class="btn" href="${esc(url[0])}">Open on YouTube</a>`:''}</div><div class="vid"></div></article>`);
+  }
+  $('sShots').textContent=total;
+  $('list').innerHTML=html.join('');
+  $('list').onclick=e=>{
+    const s=e.target.closest('.shot');if(s)return openLB(shotLists[s.dataset.v],+s.dataset.i);
+    const b=e.target.closest('[data-play]');
+    if(b){const box=b.closest('.card').querySelector('.vid');box.innerHTML=box.innerHTML?'':`<video controls playsinline autoplay src="${esc(b.dataset.play)}"></video>`;b.textContent=box.innerHTML?'■ Close video':'▶ Watch'}
+  };
+}
+$('lbClose').onclick=()=>$('lb').classList.remove('on');
+$('lbPrev').onclick=()=>{LBi=(LBi-1+LB.length)%LB.length;showLB()};
+$('lbNext').onclick=()=>{LBi=(LBi+1)%LB.length;showLB()};
+document.addEventListener('keydown',e=>{if(!$('lb').classList.contains('on'))return;if(e.key==='Escape')$('lbClose').click();if(e.key==='ArrowLeft')$('lbPrev').click();if(e.key==='ArrowRight')$('lbNext').click()});
+load();setInterval(()=>{if(!$('lb').classList.contains('on')&&!document.querySelector('video'))load()},60000);
+}
+</script>
+</body>
+</html>
