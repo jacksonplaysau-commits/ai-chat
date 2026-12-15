@@ -2,6 +2,7 @@
 
 Usage (run from this folder, WORK is a scratch folder for one video):
   python3 make_video.py tts    STORY.json WORK          # voice.wav + lines.json
+  python3 make_video.py silent STORY.json WORK          # no-voice mode: captions timed to reading speed
   python3 sets.py              STORY.json WORK/shots [--low] [shot numbers]   # Blender shots
   python3 make_video.py music  STORY.json WORK          # mix.wav (music under voice)
   python3 make_video.py stills STORY.json WORK t1 t2 ...  # check frames -> WORK/check_*.png
@@ -21,18 +22,39 @@ def mix(c1, c2, t): return tuple(lerp(a, b, t) for a, b in zip(c1, c2))
 
 # ---------------- voice ----------------
 def tts(story, work):
+    """Kokoro voice if its model files are present, otherwise the basic eSpeak voice (pip-only, works offline)."""
     import numpy as np, soundfile as sf
-    from kokoro_onnx import Kokoro
-    k = Kokoro(f"{HERE}/models/kokoro.onnx", f"{HERE}/models/voices.bin")
-    sr = 24000; out = [np.zeros(int(sr * 0.3), dtype=np.float32)]; meta = []; t = 0.3
+    have = os.path.exists(f"{HERE}/models/kokoro.onnx") and os.path.exists(f"{HERE}/models/voices.bin")
+    if have:
+        from kokoro_onnx import Kokoro
+        k = Kokoro(f"{HERE}/models/kokoro.onnx", f"{HERE}/models/voices.bin")
+        speak = lambda line: k.create(line, voice=story.get("voice", "am_adam"), speed=story.get("speed", 1.0), lang="en-us")
+    else:
+        sys.path.insert(0, HERE); import basic_voice
+        rate = int(150 * story.get("speed", 1.0) / 0.95)
+        speak = lambda line: basic_voice.say(line, rate=rate)
+        print("Kokoro model missing -> using the basic voice")
+    out, meta, t, sr = [], [], 0.3, None
     for i, line in enumerate(story["lines"]):
-        a, sr = k.create(line, voice=story.get("voice", "am_adam"), speed=story.get("speed", 1.0), lang="en-us")
+        a, sr = speak(line)
+        if not out: out.append(np.zeros(int(sr * 0.3), dtype=np.float32))
         pad = np.zeros(int(sr * 0.5), dtype=np.float32)
         meta.append({"i": i, "text": line, "start": t, "dur": len(a) / sr})
         out += [a.astype(np.float32), pad]; t += (len(a) + len(pad)) / sr
     sf.write(f"{work}/voice.wav", np.concatenate(out), sr)
     json.dump(meta, open(f"{work}/lines.json", "w"), indent=1)
     print("voice seconds", round(t, 1))
+
+def silent(story, work):
+    """No narrator: time each line for comfortable reading, write a silent voice.wav."""
+    import numpy as np, soundfile as sf
+    sr = 24000; meta = []; t = 0.3
+    for i, line in enumerate(story["lines"]):
+        d = max(1.8, 0.36 * len(line.split()) + 0.8)
+        meta.append({"i": i, "text": line, "start": t, "dur": d}); t += d + 0.5
+    sf.write(f"{work}/voice.wav", np.zeros(int(t * sr), dtype=np.float32), sr)
+    json.dump(meta, open(f"{work}/lines.json", "w"), indent=1)
+    print("video seconds (no voice)", round(t, 1))
 
 # ---------------- music ----------------
 MOODS = {  # chord roots (midi) per bar
@@ -234,6 +256,7 @@ def render(story_path, work, out):
 if __name__ == '__main__':
     cmd = sys.argv[1]
     if cmd == 'tts': tts(json.load(open(sys.argv[2])), sys.argv[3])
+    elif cmd == 'silent': silent(json.load(open(sys.argv[2])), sys.argv[3])
     elif cmd == 'music': music(json.load(open(sys.argv[2])), sys.argv[3])
     elif cmd == 'stills':
         comp = Comp(json.load(open(sys.argv[2])), sys.argv[3])
