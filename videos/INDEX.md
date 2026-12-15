@@ -23,21 +23,21 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 003 — thinking-of-you
 - file: videos/003-thinking-of-you.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/003-thinking-of-you.mp4)
-- status: ready to publish
+- status: published https://www.youtube.com/watch?v=LOVGbX9CodQ
 - title: In this town, a number shows how many people are thinking about you… 🤔 #shorts
 - description: Mine was always 1. Even at 3 AM. When I finally found out who it was… I looked above HIS head. 💛 #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation
 
 ## 004 — question-marks
 - file: videos/004-question-marks.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/004-question-marks.mp4)
-- status: ready to publish
+- status: published https://www.youtube.com/watch?v=H2Db8uUCrX4
 - title: In this town, your future job appears above your head… mine was ??? 😳 #shorts
 - description: Everyone got a job at ten. Astronaut. Chef. Pilot. I got three question marks… until I found out what they REALLY meant. ✨ #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation
 
 ## 005 — frozen-timer
 - file: videos/005-frozen-timer.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/005-frozen-timer.mp4)
-- status: ready to publish
+- status: published https://www.youtube.com/watch?v=J1U3pcvz6_o
 - title: In this town, a timer counts down to meeting your best friend… mine was FROZEN ⏳ #shorts
 - description: Everyone's timer hits zero eventually. Mine was stuck for five years… until a moving truck showed up across the street. 👀 #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation
