@@ -54,7 +54,7 @@ Every video follows the same recipe:
 
 Rules: **30–36 short lines**, about **350 words**. Keep it kid-friendly: no violence, no real people, no brand names. Don't write "Roblox" or "Robux" anywhere, and no logos. The characters are original blocky avatars (a Roblox-*style* look is fine; their actual logo or default "noob" avatar is not).
 
-Premises already used (don't repeat): friend count · lie counter · people thinking about you · question marks · frozen timer. The current list is in `videos/INDEX.md`.
+Premises already used (don't repeat): friend count · lie counter · people thinking about you · future-job word · best-friend timer. The current list is in `videos/INDEX.md`.
 
 ---
 
