@@ -25,7 +25,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 002L — lie-counter-long
 - file: videos/002L-lie-counter-long.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/002L-lie-counter-long.mp4)
-- status: ready to publish
+- status: uploaded https://www.youtube.com/watch?v=mtvm7Xay-pQ (already on YouTube via vidIQ, 16 Dec 14:24 Tokyo; not re-uploaded — Jackson to check it is public)
 - length: 2:24
 - title: In this town, a number shows every lie you've EVER told… 😳 #shorts
 - description: Would YOU have lied to your best friend? 👀 Mine was always zero… until Leo got a haircut. #inthistown #storytime #animation #shorts
