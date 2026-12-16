@@ -1,14 +1,15 @@
 {
  "shots": {
-  "002L": 36
+  "002L": 36,
+  "006": 36
  },
- "updated": "2026-12-16T10:56:31+09:00",
+ "updated": "2026-12-16T10:59:27+09:00",
  "run": "2026-12-16",
  "current": {
   "id": "006",
   "title": "Zero percent",
-  "stage": "rendering shots",
-  "done": 32,
+  "stage": "compositing",
+  "done": 36,
   "total": 36
  }
 }
