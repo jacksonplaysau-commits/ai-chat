@@ -64,7 +64,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 007 — secret-count
 - file: videos/007-secret-count.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/007-secret-count.mp4)
-- status: publishing via vidIQ draft f3bd5ab4 at 17:03 Tokyo 16 Dec (goes public Sat 19 Dec 17:00 Tokyo)
+- status: scheduled https://www.youtube.com/watch?v=IcmHPh0bbw8 (goes public Sat 19 Dec 17:00 Tokyo, via vidIQ)
 - length: 2:26
 - title: In this town, a number shows how many secrets you keep… 🤫 #shorts
 - description: Would YOU have peeked? 👀 One day, everyone's secret number went up by one. Everyone except me. #inthistown #storytime #animation #shorts
