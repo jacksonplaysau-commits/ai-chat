@@ -4,12 +4,12 @@
   "006": 36,
   "007": 36
  },
- "updated": "2026-12-16T11:37:16+09:00",
+ "updated": "2026-12-16T11:43:06+09:00",
  "run": "2026-12-16",
  "current": {
   "id": "007",
   "title": "Secret count",
-  "stage": "compositing",
+  "stage": "done",
   "done": 36,
   "total": 36
  }
