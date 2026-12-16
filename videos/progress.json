@@ -1,11 +1,11 @@
 {
  "shots": {},
- "updated": "2026-12-16T09:43:01+09:00",
+ "updated": "2026-12-16T09:48:17+09:00",
  "run": "2026-12-16",
  "current": {
   "id": "002L",
   "title": "Lie counter (long)",
-  "stage": "previewing shots",
+  "stage": "rendering shots",
   "done": 0,
   "total": 36
  }
