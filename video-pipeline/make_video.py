@@ -243,7 +243,7 @@ class Comp:
             o1, o2 = self.S.get("outro", ["WHAT WOULD YOU DO?", "FOLLOW FOR MORE"])
             c.save(); c.translate(W / 2, 820); sc = 0.85 + 0.15 * a; c.scale(sc, sc)
             self.text(c, o1, 0, -70, 82 if len(o1) < 20 else 64, (1, 1, 1), (0, 0, 0), 14, alpha=a)
-            self.text(c, o2, 0, 70, 104, hexc('ffe23d'), (0, 0, 0), 16, alpha=a); c.restore()
+            self.text(c, o2, 0, 70, 104 if len(o2) < 14 else 84, hexc('ffe23d'), (0, 0, 0), 16, alpha=a); c.restore()
         if t < 0.4:
             c.set_source_rgba(0, 0, 0, 1 - t / 0.4); c.paint()
         return s

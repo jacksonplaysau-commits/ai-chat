@@ -21,6 +21,15 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 - description: Mine was always zero… until my best friend got a haircut. Would you have lied? 👀 #robloxstory #inthistown #robloxanimation #shorts
 - tags: roblox story, in this town, roblox animation, roblox shorts, story time, animation
 
+## 002L — lie-counter-long
+- file: videos/002L-lie-counter-long.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/002L-lie-counter-long.mp4)
+- status: ready to publish
+- length: 2:24
+- title: In this town, a number shows every lie you've EVER told… 😳 #shorts
+- description: Would YOU have lied to your best friend? 👀 Mine was always zero… until Leo got a haircut. #inthistown #storytime #animation #shorts
+- tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, lie counter
+- pinned comment: Be honest… would YOU have said "I love it"? 👇 I'm replying to everyone today.
+
 ## 003 — thinking-of-you
 - file: videos/003-thinking-of-you.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/003-thinking-of-you.mp4)
 - status: published https://www.youtube.com/watch?v=LOVGbX9CodQ

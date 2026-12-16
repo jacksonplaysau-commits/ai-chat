@@ -1,0 +1,1714 @@
+{
+ "slug": "002L-lie-counter-long",
+ "title": "In this town, a number shows every lie you've EVER told… 😳 #shorts",
+ "description": "Would YOU have lied to your best friend? 👀\nMine was always zero… until Leo got a haircut.\n\n#inthistown #storytime #animation #shorts",
+ "tags": [
+  "in this town",
+  "story time",
+  "animation",
+  "shorts",
+  "animated story",
+  "plot twist",
+  "blocky animation"
+ ],
+ "mood": "happy",
+ "outro": [
+  "WOULD YOU HAVE LIED?",
+  "FOLLOW FOR MORE"
+ ],
+ "lines": [
+  "In this town, a number above your head counts every lie you've ever told.",
+  "Most kids are somewhere in the hundreds. Grown-ups are way, way higher.",
+  "And this is the story of how mine finally stopped being zero, forever.",
+  "Jayden from my class? Over four thousand. Nobody believes a single word he says.",
+  "He once told everyone his dog could do long division. His number went up again.",
+  "But mine was zero. Not one single lie. Not ever. Not even a tiny one.",
+  "Teachers loved me. Parents loved me. I was officially the most honest kid in town.",
+  "But staying at zero was way harder than it looks. Trust me.",
+  "When Grandma knitted me an itchy purple sweater, I just smiled and said, it's very... warm.",
+  "When Jayden asked if his jokes were funny, I said, wow, you really tried.",
+  "I'd gotten really, really good at saying true things... very carefully.",
+  "Then one Monday, my best friend Leo walked into the cafeteria wearing a big hat.",
+  "He sat down, took off the hat, and showed off his brand new haircut.",
+  "It was terrible. Like, really, really terrible.",
+  "Bright pink. Long on one side. Short on the other. And a little bit crooked.",
+  "He leaned in right next to me, grinning from ear to ear.",
+  "And he asked, so... do you like it?",
+  "The whole table went quiet. Everybody was looking at me. At my zero.",
+  "I could say, it's very unique. Or, wow, it's so you. Both true.",
+  "But Leo looked so happy. He'd been excited about it all week.",
+  "So I took a deep breath... and said, I love it.",
+  "My number jumped to one. Right there, in front of everyone.",
+  "The whole cafeteria went silent.",
+  "Jayden stood up on a chair and shouted, the most honest kid in town LIED!",
+  "My face went hot. Twelve whole years of zero. Gone in one second.",
+  "Then Leo smiled and said, thanks... my mom cut it.",
+  "And his number went up by one too.",
+  "Twelve... to thirteen. Leo had lied too. On purpose.",
+  "I stared at him. Your mom did NOT cut that.",
+  "He leaned in and whispered, no. I paid forty dollars for it.",
+  "He told a lie, just so I wouldn't feel bad about mine.",
+  "We just stared at each other...",
+  "...and laughed until we cried.",
+  "Jayden's number went up three more times that afternoon. Nobody even noticed.",
+  "So now my number says one. And honestly?",
+  "It's my favourite number."
+ ],
+ "shots": [
+  {
+   "set": "street",
+   "args": [
+    0.0
+   ],
+   "chars": [
+    {
+     "key": "c0",
+     "outfit": "CROWD0",
+     "x": -6.4,
+     "y": -1,
+     "rz": 20,
+     "face": "neutral",
+     "pose": "walk"
+    },
+    {
+     "key": "c1",
+     "outfit": "CROWD1",
+     "x": -3.2,
+     "y": 1.2,
+     "rz": 10,
+     "face": "happy",
+     "pose": "idle"
+    },
+    {
+     "key": "c2",
+     "outfit": "CROWD2",
+     "x": 0,
+     "y": -1,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "walk"
+    },
+    {
+     "key": "c3",
+     "outfit": "CROWD3",
+     "x": 3.2,
+     "y": 1.2,
+     "rz": -10,
+     "face": "happy",
+     "pose": "idle"
+    },
+    {
+     "key": "c4",
+     "outfit": "CROWD4",
+     "x": 6.4,
+     "y": -1,
+     "rz": -20,
+     "face": "neutral",
+     "pose": "walk"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -19,
+     5
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    32
+   ],
+   "badges": {
+    "c0": {
+     "label": "131",
+     "color": "blue",
+     "anim": "pop"
+    },
+    "c1": {
+     "label": "88",
+     "color": "blue",
+     "anim": "pop"
+    },
+    "c2": {
+     "label": "402",
+     "color": "blue",
+     "anim": "pop"
+    },
+    "c3": {
+     "label": "57",
+     "color": "blue",
+     "anim": "pop"
+    },
+    "c4": {
+     "label": "219",
+     "color": "blue",
+     "anim": "pop"
+    }
+   },
+   "card": "MINE WAS ZERO"
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "c1",
+     "outfit": "CROWD1",
+     "x": -3.4,
+     "y": 0.5,
+     "rz": 20,
+     "face": "happy",
+     "pose": "wave"
+    },
+    {
+     "key": "c5",
+     "outfit": "CROWD5",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "idle"
+    },
+    {
+     "key": "c4",
+     "outfit": "CROWD4",
+     "x": 3.4,
+     "y": 0.5,
+     "rz": -20,
+     "face": "happy",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -17,
+     4.8
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    32
+   ],
+   "badges": {
+    "c1": {
+     "label": "214",
+     "color": "blue"
+    },
+    "c5": {
+     "label": "1,380",
+     "color": "purple",
+     "anim": "pop"
+    },
+    "c4": {
+     "label": "176",
+     "color": "blue"
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "0",
+     "color": "green",
+     "anim": "pulse"
+    }
+   }
+  },
+  {
+   "set": "school",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "jay": {
+     "label": "4,213",
+     "color": "red",
+     "anim": "pulse"
+    }
+   }
+  },
+  {
+   "set": "school",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "jay": {
+     "label": "4213",
+     "color": "red",
+     "anim": "count:4213:4214"
+    }
+   }
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "0",
+     "color": "green",
+     "anim": "pop",
+     "glow": 0.6
+    }
+   }
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "c3",
+     "outfit": "CROWD3",
+     "x": -3.4,
+     "y": 0.5,
+     "rz": 20,
+     "face": "happy",
+     "pose": "cheer"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "pose"
+    },
+    {
+     "key": "c6",
+     "outfit": "CROWD6",
+     "x": 3.4,
+     "y": 0.5,
+     "rz": -20,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -17,
+     4.8
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    32
+   ],
+   "badges": {
+    "c3": {
+     "label": "301",
+     "color": "blue"
+    },
+    "me": {
+     "label": "0",
+     "color": "gold",
+     "anim": "pop",
+     "glow": 0.8
+    },
+    "c6": {
+     "label": "95",
+     "color": "blue"
+    }
+   },
+   "card": "MOST HONEST KID"
+  },
+  {
+   "set": "street",
+   "args": [
+    0.3
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "0",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    false
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -11,
+     4.5
+    ],
+    [
+     0,
+     0,
+     3.2
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "label": "0",
+     "color": "green"
+    }
+   },
+   "card": "GRANDMA'S SWEATER"
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "neutral",
+     "pose": "idle"
+    },
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "happy",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "0",
+     "color": "green"
+    },
+    "jay": {
+     "label": "4,214",
+     "color": "red"
+    }
+   }
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "0",
+     "color": "green",
+     "anim": "pulse"
+    }
+   }
+  },
+  {
+   "set": "school",
+   "args": [
+    0.1
+   ],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": {
+      "base": "LEO",
+      "cap": "d62828"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": -15,
+     "face": "happy",
+     "pose": "walk"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "leo": {
+     "label": "12",
+     "color": "blue"
+    }
+   },
+   "card": "MONDAY"
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": {
+      "base": "LEO",
+      "hair": "ff3df0",
+      "style": "long"
+     },
+     "x": 0,
+     "y": 0.2,
+     "rz": 10,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     -1.3,
+     -8,
+     5.2
+    ],
+    [
+     0,
+     0,
+     4.8
+    ],
+    45
+   ],
+   "badges": {
+    "leo": {
+     "label": "12",
+     "color": "blue"
+    }
+   },
+   "shake": 2
+  },
+  {
+   "set": "street",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": {
+      "base": "LEO",
+      "hair": "ff3df0",
+      "style": "long"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "pose"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "leo": {
+     "label": "12",
+     "color": "blue"
+    }
+   }
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": {
+      "base": "LEO",
+      "hair": "ff3df0",
+      "style": "long"
+     },
+     "x": 0,
+     "y": 0.2,
+     "rz": -10,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     1.3,
+     -8,
+     5.2
+    ],
+    [
+     0,
+     0,
+     4.8
+    ],
+    45
+   ],
+   "badges": {
+    "leo": {
+     "label": "12",
+     "color": "blue"
+    }
+   },
+   "card": "THE HAIRCUT"
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.6,
+     "y": 0.2,
+     "rz": 15,
+     "face": "shock",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "leo",
+     "outfit": {
+      "base": "LEO",
+      "hair": "ff3df0",
+      "style": "long"
+     },
+     "x": 1.6,
+     "y": 0.2,
+     "rz": -15,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     6
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "label": "0",
+     "color": "green"
+    },
+    "leo": {
+     "label": "12",
+     "color": "blue"
+    }
+   }
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": {
+      "base": "LEO",
+      "hair": "ff3df0",
+      "style": "long"
+     },
+     "x": 0,
+     "y": 0.2,
+     "rz": 10,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     -1.3,
+     -8,
+     5.2
+    ],
+    [
+     0,
+     0,
+     4.8
+    ],
+    45
+   ],
+   "badges": {
+    "leo": {
+     "label": "12",
+     "color": "blue"
+    }
+   }
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "p0",
+     "outfit": "COOL0",
+     "x": -5,
+     "y": 0.2,
+     "rz": 20,
+     "face": "neutral",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.6,
+     "y": 0.2,
+     "rz": 0,
+     "face": "shock",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "leo",
+     "outfit": {
+      "base": "LEO",
+      "hair": "ff3df0",
+      "style": "long"
+     },
+     "x": 1.6,
+     "y": 0.2,
+     "rz": 0,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "p1",
+     "outfit": "COOL1",
+     "x": 5,
+     "y": 0.2,
+     "rz": -20,
+     "face": "neutral",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -16,
+     5.2
+    ],
+    [
+     0,
+     0,
+     4.0
+    ],
+    30
+   ],
+   "badges": {
+    "p0": {
+     "label": "301",
+     "color": "blue"
+    },
+    "me": {
+     "label": "0",
+     "color": "green",
+     "anim": "pulse"
+    },
+    "leo": {
+     "label": "12",
+     "color": "blue"
+    },
+    "p1": {
+     "label": "245",
+     "color": "blue"
+    }
+   },
+   "ask": "Would YOU have lied?"
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0.2,
+     "rz": -10,
+     "face": "neutral",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     1.3,
+     -8,
+     5.2
+    ],
+    [
+     0,
+     0,
+     4.8
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "0",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": {
+      "base": "LEO",
+      "hair": "ff3df0",
+      "style": "long"
+     },
+     "x": 0,
+     "y": 0.2,
+     "rz": 10,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     -1.3,
+     -8,
+     5.2
+    ],
+    [
+     0,
+     0,
+     4.8
+    ],
+    45
+   ],
+   "badges": {
+    "leo": {
+     "label": "12",
+     "color": "blue"
+    }
+   }
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0.2,
+     "rz": -10,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     1.3,
+     -8,
+     5.2
+    ],
+    [
+     0,
+     0,
+     4.8
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "0",
+     "color": "green",
+     "anim": "change:0:1",
+     "color2": "red"
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.3
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "red",
+     "anim": "pulse"
+    }
+   },
+   "shake": 3
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "p0",
+     "outfit": "COOL0",
+     "x": -5,
+     "y": 0.2,
+     "rz": 20,
+     "face": "shock",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.6,
+     "y": 0.2,
+     "rz": 0,
+     "face": "shock",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "leo",
+     "outfit": {
+      "base": "LEO",
+      "hair": "ff3df0",
+      "style": "long"
+     },
+     "x": 1.6,
+     "y": 0.2,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "p1",
+     "outfit": "COOL1",
+     "x": 5,
+     "y": 0.2,
+     "rz": -20,
+     "face": "shock",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -16,
+     5.2
+    ],
+    [
+     0,
+     0,
+     4.0
+    ],
+    30
+   ],
+   "badges": {
+    "p0": {
+     "label": "301",
+     "color": "blue"
+    },
+    "me": {
+     "label": "1",
+     "color": "red",
+     "anim": "pulse"
+    },
+    "leo": {
+     "label": "12",
+     "color": "blue"
+    },
+    "p1": {
+     "label": "245",
+     "color": "blue"
+    }
+   },
+   "shake": 3,
+   "ask": "Would YOU have lied?"
+  },
+  {
+   "set": "school",
+   "args": [
+    0.4
+   ],
+   "chars": [
+    {
+     "key": "c1",
+     "outfit": "CROWD1",
+     "x": -3.4,
+     "y": 0.5,
+     "rz": 20,
+     "face": "shock",
+     "pose": "shock"
+    },
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "point"
+    },
+    {
+     "key": "c5",
+     "outfit": "CROWD5",
+     "x": 3.4,
+     "y": 0.5,
+     "rz": -20,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -17,
+     4.8
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    32
+   ],
+   "badges": {
+    "c1": {
+     "label": "214",
+     "color": "blue"
+    },
+    "jay": {
+     "label": "4,214",
+     "color": "red"
+    },
+    "c5": {
+     "label": "93",
+     "color": "blue"
+    }
+   },
+   "shake": 2
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0.2,
+     "rz": -10,
+     "face": "sad",
+     "pose": "sitsad",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     1.3,
+     -8,
+     5.2
+    ],
+    [
+     0,
+     0,
+     4.8
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "red"
+    }
+   }
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": {
+      "base": "LEO",
+      "hair": "ff3df0",
+      "style": "long"
+     },
+     "x": 0,
+     "y": 0.2,
+     "rz": 10,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     -1.3,
+     -8,
+     5.2
+    ],
+    [
+     0,
+     0,
+     4.8
+    ],
+    45
+   ],
+   "badges": {
+    "leo": {
+     "label": "12",
+     "color": "blue"
+    }
+   }
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": {
+      "base": "LEO",
+      "hair": "ff3df0",
+      "style": "long"
+     },
+     "x": 0,
+     "y": 0.2,
+     "rz": -10,
+     "face": "shock",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     1.3,
+     -8,
+     5.2
+    ],
+    [
+     0,
+     0,
+     4.8
+    ],
+    45
+   ],
+   "badges": {
+    "leo": {
+     "label": "12",
+     "color": "blue",
+     "anim": "change:12:13",
+     "color2": "red"
+    }
+   },
+   "shake": 2
+  },
+  {
+   "set": "street",
+   "args": [
+    0.3
+   ],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": {
+      "base": "LEO",
+      "hair": "ff3df0",
+      "style": "long"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "leo": {
+     "label": "13",
+     "color": "red",
+     "anim": "pulse"
+    }
+   }
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0.2,
+     "rz": 10,
+     "face": "shock",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     -1.3,
+     -8,
+     5.2
+    ],
+    [
+     0,
+     0,
+     4.8
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "red"
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": {
+      "base": "LEO",
+      "hair": "ff3df0",
+      "style": "long"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "pose"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "leo": {
+     "label": "13",
+     "color": "red"
+    }
+   },
+   "card": "$40"
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.6,
+     "y": 0.2,
+     "rz": 15,
+     "face": "shock",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "leo",
+     "outfit": {
+      "base": "LEO",
+      "hair": "ff3df0",
+      "style": "long"
+     },
+     "x": 1.6,
+     "y": 0.2,
+     "rz": -15,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     6
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "red"
+    },
+    "leo": {
+     "label": "13",
+     "color": "red"
+    }
+   }
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.6,
+     "y": 0.2,
+     "rz": 15,
+     "face": "neutral",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "leo",
+     "outfit": {
+      "base": "LEO",
+      "hair": "ff3df0",
+      "style": "long"
+     },
+     "x": 1.6,
+     "y": 0.2,
+     "rz": -15,
+     "face": "neutral",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     6
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "red"
+    },
+    "leo": {
+     "label": "13",
+     "color": "red"
+    }
+   }
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.6,
+     "y": 0.2,
+     "rz": 15,
+     "face": "happy",
+     "pose": "cheer",
+     "z": 0.1
+    },
+    {
+     "key": "leo",
+     "outfit": {
+      "base": "LEO",
+      "hair": "ff3df0",
+      "style": "long"
+     },
+     "x": 1.6,
+     "y": 0.2,
+     "rz": -15,
+     "face": "happy",
+     "pose": "cheer",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     6
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "red"
+    },
+    "leo": {
+     "label": "13",
+     "color": "red"
+    }
+   }
+  },
+  {
+   "set": "school",
+   "args": [
+    0.3
+   ],
+   "chars": [
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "pose"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "jay": {
+     "label": "4214",
+     "color": "red",
+     "anim": "count:4214:4217"
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.6
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "red"
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.6
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "pop",
+     "glow": 1
+    }
+   }
+  }
+ ],
+ "speed": 0.95
+}
