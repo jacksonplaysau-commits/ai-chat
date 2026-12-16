@@ -1,12 +1,14 @@
 {
- "shots": {},
- "updated": "2026-12-16T10:20:48+09:00",
+ "shots": {
+  "002L": 36
+ },
+ "updated": "2026-12-16T10:30:06+09:00",
  "run": "2026-12-16",
  "current": {
   "id": "002L",
   "title": "Lie counter (long)",
-  "stage": "rendering shots",
-  "done": 28,
+  "stage": "compositing",
+  "done": 36,
   "total": 36
  }
 }
