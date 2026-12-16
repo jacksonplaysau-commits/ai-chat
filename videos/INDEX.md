@@ -55,7 +55,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 006 — zero-percent
 - file: videos/006-zero-percent.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/006-zero-percent.mp4)
-- status: ready to publish
+- status: scheduled https://www.youtube.com/watch?v=ZevfB1HeoKs (goes public Fri 18 Dec 17:00 Tokyo, via Windsor.ai)
 - length: 2:21
 - title: In this town, a number shows your chance of winning… mine was 0% 🏁 #shorts
 - description: Would YOU have stopped for him? 🤔 Leo had 99%. I had 0%. Then race day happened. #inthistown #storytime #animation #shorts
