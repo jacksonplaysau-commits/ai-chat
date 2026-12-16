@@ -1,0 +1,1659 @@
+{
+ "slug": "006-zero-percent",
+ "title": "In this town, a number shows your chance of winning… mine was 0% 🏁 #shorts",
+ "description": "Would YOU have stopped for him? 🤔\nLeo had 99%. I had 0%. Then race day happened.\n\n#inthistown #storytime #animation #shorts",
+ "tags": [
+  "in this town",
+  "story time",
+  "animation",
+  "shorts",
+  "animated story",
+  "plot twist",
+  "blocky animation"
+ ],
+ "mood": "happy",
+ "outro": [
+  "WOULD YOU HAVE STOPPED?",
+  "FOLLOW FOR MORE"
+ ],
+ "lines": [
+  "In this town, a number above your head shows your chance of winning the big race.",
+  "Every spring, the whole town lines up at the field to watch the big race.",
+  "And this year, I found out what my number really meant.",
+  "Leo was the fastest kid in town. Ninety-nine percent.",
+  "He'd never lost a single race in his whole life. Not one.",
+  "Jayden had forty percent. He said that was basically a hundred.",
+  "And me? Zero percent. Not one. Not even a half.",
+  "Kids would read it out loud whenever I walked past. Zero, zero, zero.",
+  "So I made a plan. If I trained hard enough, maybe it would change.",
+  "I ran before school. I ran after school. I ran on weekends.",
+  "I ran in the rain. I fell in the mud. A lot.",
+  "Every single night, I checked the mirror. Still zero percent.",
+  "My legs got stronger. My number didn't move at all.",
+  "Then, the night before the race, I found Grandpa's old running shoes in the closet.",
+  "Grandpa laughed and said, when I was your age, my number said zero too.",
+  "I asked him if he ever won. He just smiled and said, run it and see.",
+  "Race day. The whole town was watching.",
+  "The whistle blew, and Leo was gone in a flash. Like a rocket.",
+  "I was in last place before the very first corner.",
+  "Then, halfway around the track, I saw something nobody expected.",
+  "Leo had tripped. He was just sitting on the track.",
+  "Kids ran right past him. He looked like he was going to cry.",
+  "This was it. My one and only chance to finally beat Leo.",
+  "I could keep running. Or I could stop.",
+  "I stopped. I held out my hand and said, come on. We finish this.",
+  "Leo whispered, I can't. I don't know how. I've never been behind before.",
+  "So we walked the rest of the way. Together. Dead last.",
+  "Jayden won, by the way. He still talks about it every single day.",
+  "But when we crossed the line, the whole crowd started cheering.",
+  "And Leo's number started falling. Fifty. Ten. Zero percent.",
+  "Mine was still zero. It had never moved. Not even once.",
+  "That's when I finally understood.",
+  "The number was never your chance of winning.",
+  "It was your chance of giving up.",
+  "Grandpa never won a single race in his life. But he finished every one.",
+  "And now, so do I. Because zero is the best number in this town."
+ ],
+ "shots": [
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "c0",
+     "outfit": "CROWD0",
+     "x": -6.4,
+     "y": -1,
+     "rz": 20,
+     "face": "happy",
+     "pose": "idle"
+    },
+    {
+     "key": "c1",
+     "outfit": "CROWD1",
+     "x": -3.2,
+     "y": 1.2,
+     "rz": 10,
+     "face": "neutral",
+     "pose": "idle"
+    },
+    {
+     "key": "c2",
+     "outfit": "CROWD2",
+     "x": 0,
+     "y": -1,
+     "rz": 0,
+     "face": "happy",
+     "pose": "cheer"
+    },
+    {
+     "key": "c3",
+     "outfit": "CROWD3",
+     "x": 3.2,
+     "y": 1.2,
+     "rz": -10,
+     "face": "neutral",
+     "pose": "idle"
+    },
+    {
+     "key": "c4",
+     "outfit": "CROWD4",
+     "x": 6.4,
+     "y": -1,
+     "rz": -20,
+     "face": "happy",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -22.5,
+     5.4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    32
+   ],
+   "badges": {
+    "c0": {
+     "label": "12%",
+     "color": "blue",
+     "anim": "pop"
+    },
+    "c1": {
+     "label": "3%",
+     "color": "blue",
+     "anim": "pop"
+    },
+    "c2": {
+     "label": "61%",
+     "color": "blue",
+     "anim": "pop"
+    },
+    "c3": {
+     "label": "8%",
+     "color": "blue",
+     "anim": "pop"
+    },
+    "c4": {
+     "label": "25%",
+     "color": "blue",
+     "anim": "pop"
+    }
+   },
+   "card": "MINE WAS 0%"
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "c1",
+     "outfit": "CROWD1",
+     "x": -3.4,
+     "y": 0.5,
+     "rz": 20,
+     "face": "happy",
+     "pose": "cheer"
+    },
+    {
+     "key": "c5",
+     "outfit": "CROWD5",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "wave"
+    },
+    {
+     "key": "c3",
+     "outfit": "CROWD3",
+     "x": 3.4,
+     "y": 0.5,
+     "rz": -20,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -17,
+     4.8
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    32
+   ],
+   "badges": {
+    "c1": {
+     "label": "3%",
+     "color": "blue"
+    },
+    "c5": {
+     "label": "17%",
+     "color": "blue"
+    },
+    "c3": {
+     "label": "8%",
+     "color": "blue"
+    }
+   }
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "0%",
+     "color": "grey",
+     "anim": "pulse"
+    }
+   }
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "pose"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "leo": {
+     "label": "99%",
+     "color": "gold",
+     "anim": "pop",
+     "glow": 0.8
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.1
+   ],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "leo": {
+     "label": "99%",
+     "color": "gold"
+    }
+   },
+   "card": "0 LOSSES"
+  },
+  {
+   "set": "school",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "jay": {
+     "label": "40%",
+     "color": "blue",
+     "anim": "pop"
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "0%",
+     "color": "grey",
+     "anim": "pop"
+    }
+   },
+   "shake": 2
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "c3",
+     "outfit": "CROWD3",
+     "x": -3.4,
+     "y": 0.5,
+     "rz": 20,
+     "face": "happy",
+     "pose": "point"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sad"
+    },
+    {
+     "key": "c4",
+     "outfit": "CROWD4",
+     "x": 3.4,
+     "y": 0.5,
+     "rz": -20,
+     "face": "happy",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -17,
+     4.8
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    32
+   ],
+   "badges": {
+    "c3": {
+     "label": "22%",
+     "color": "blue"
+    },
+    "me": {
+     "label": "0%",
+     "color": "grey"
+    },
+    "c4": {
+     "label": "15%",
+     "color": "blue"
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "0%",
+     "color": "grey"
+    }
+   },
+   "card": "THE PLAN"
+  },
+  {
+   "set": "street",
+   "args": [
+    0.1
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": -25,
+     "face": "happy",
+     "pose": "run"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     3.8
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "label": "0%",
+     "color": "grey"
+    }
+   },
+   "card": "DAY 1"
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 25,
+     "face": "sad",
+     "pose": "run"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     3.8
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "label": "0%",
+     "color": "grey"
+    }
+   },
+   "card": "DAY 30",
+   "tint": "dark"
+  },
+  {
+   "set": "mirror",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "0%",
+     "color": "grey",
+     "anim": "pulse"
+    }
+   }
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    false
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sitsad"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -11,
+     4.5
+    ],
+    [
+     0,
+     0,
+     3.2
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "label": "0%",
+     "color": "grey"
+    }
+   }
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    false
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -11,
+     4.5
+    ],
+    [
+     0,
+     0,
+     3.2
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "label": "0%",
+     "color": "grey"
+    }
+   },
+   "card": "THE NIGHT BEFORE"
+  },
+  {
+   "set": "street",
+   "args": [
+    0.8
+   ],
+   "chars": [
+    {
+     "key": "gpa",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "gpa": {
+     "label": "0%",
+     "color": "grey"
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.8
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "neutral",
+     "pose": "idle"
+    },
+    {
+     "key": "gpa",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9"
+     },
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "happy",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "0%",
+     "color": "grey"
+    },
+    "gpa": {
+     "label": "0%",
+     "color": "grey"
+    }
+   }
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "c0",
+     "outfit": "CROWD0",
+     "x": -6.4,
+     "y": -1,
+     "rz": 20,
+     "face": "happy",
+     "pose": "cheer"
+    },
+    {
+     "key": "c1",
+     "outfit": "CROWD1",
+     "x": -3.2,
+     "y": 1.2,
+     "rz": 10,
+     "face": "happy",
+     "pose": "cheer"
+    },
+    {
+     "key": "c2",
+     "outfit": "CROWD2",
+     "x": 0,
+     "y": -1,
+     "rz": 0,
+     "face": "happy",
+     "pose": "wave"
+    },
+    {
+     "key": "c3",
+     "outfit": "CROWD3",
+     "x": 3.2,
+     "y": 1.2,
+     "rz": -10,
+     "face": "happy",
+     "pose": "cheer"
+    },
+    {
+     "key": "c4",
+     "outfit": "CROWD4",
+     "x": 6.4,
+     "y": -1,
+     "rz": -20,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -22.5,
+     5.4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    32
+   ],
+   "badges": {
+    "c0": {
+     "label": "12%",
+     "color": "blue"
+    },
+    "c1": {
+     "label": "3%",
+     "color": "blue"
+    },
+    "c2": {
+     "label": "61%",
+     "color": "blue"
+    },
+    "c3": {
+     "label": "8%",
+     "color": "blue"
+    },
+    "c4": {
+     "label": "25%",
+     "color": "blue"
+    }
+   },
+   "card": "RACE DAY",
+   "ask": "Did Grandpa win? Guess!"
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": 0,
+     "y": 0,
+     "rz": -30,
+     "face": "happy",
+     "pose": "run"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     3.8
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    38
+   ],
+   "badges": {
+    "leo": {
+     "label": "99%",
+     "color": "gold"
+    }
+   },
+   "shake": 2
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "c2",
+     "outfit": "CROWD2",
+     "x": -1.8,
+     "y": 1.5,
+     "rz": -30,
+     "face": "happy",
+     "pose": "run"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 1.8,
+     "y": -0.5,
+     "rz": -30,
+     "face": "sad",
+     "pose": "run"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "c2": {
+     "label": "61%",
+     "color": "blue"
+    },
+    "me": {
+     "label": "0%",
+     "color": "grey"
+    }
+   }
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "0%",
+     "color": "grey"
+    }
+   }
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": 0,
+     "y": 0,
+     "rz": 10,
+     "face": "sad",
+     "pose": "sitsad"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -11,
+     4.5
+    ],
+    [
+     0,
+     0,
+     3.2
+    ],
+    38
+   ],
+   "badges": {
+    "leo": {
+     "label": "99%",
+     "color": "gold",
+     "anim": "pulse"
+    }
+   },
+   "shake": 1
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "c1",
+     "outfit": "CROWD1",
+     "x": -3.4,
+     "y": 1.0,
+     "rz": -40,
+     "face": "neutral",
+     "pose": "run"
+    },
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": 0,
+     "y": -0.5,
+     "rz": 10,
+     "face": "sad",
+     "pose": "sitsad"
+    },
+    {
+     "key": "c3",
+     "outfit": "CROWD3",
+     "x": 3.4,
+     "y": 1.0,
+     "rz": -40,
+     "face": "neutral",
+     "pose": "run"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -17,
+     4.8
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    32
+   ],
+   "badges": {
+    "c1": {
+     "label": "3%",
+     "color": "blue"
+    },
+    "leo": {
+     "label": "99%",
+     "color": "gold"
+    },
+    "c3": {
+     "label": "8%",
+     "color": "blue"
+    }
+   },
+   "ask": "Would YOU stop for him?"
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "0%",
+     "color": "grey"
+    }
+   },
+   "card": "MY CHANCE"
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "0%",
+     "color": "grey",
+     "anim": "pulse"
+    }
+   }
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "happy",
+     "pose": "point"
+    },
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "sad",
+     "pose": "sitsad"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.4
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "0%",
+     "color": "grey"
+    },
+    "leo": {
+     "label": "99%",
+     "color": "gold"
+    }
+   }
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": 0,
+     "y": 0,
+     "rz": -10,
+     "face": "sad",
+     "pose": "sitsad"
+    }
+   ],
+   "cam": [
+    [
+     1,
+     -10,
+     4.0
+    ],
+    [
+     0,
+     0,
+     3.2
+    ],
+    42
+   ],
+   "badges": {
+    "leo": {
+     "label": "99%",
+     "color": "gold",
+     "anim": "pulse"
+    }
+   }
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "happy",
+     "pose": "walk"
+    },
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "neutral",
+     "pose": "walk"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "0%",
+     "color": "grey"
+    },
+    "leo": {
+     "label": "99%",
+     "color": "gold"
+    }
+   }
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "jay": {
+     "label": "40%",
+     "color": "blue"
+    }
+   },
+   "card": "1ST: JAYDEN"
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "c1",
+     "outfit": "CROWD1",
+     "x": -3.4,
+     "y": 0.5,
+     "rz": 20,
+     "face": "happy",
+     "pose": "cheer"
+    },
+    {
+     "key": "c5",
+     "outfit": "CROWD5",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "cheer"
+    },
+    {
+     "key": "c3",
+     "outfit": "CROWD3",
+     "x": 3.4,
+     "y": 0.5,
+     "rz": -20,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -17,
+     4.8
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    32
+   ],
+   "badges": {
+    "c1": {
+     "label": "3%",
+     "color": "blue"
+    },
+    "c5": {
+     "label": "17%",
+     "color": "blue"
+    },
+    "c3": {
+     "label": "8%",
+     "color": "blue"
+    }
+   }
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "leo": {
+     "label": "99%",
+     "color": "gold",
+     "anim": "change:99%:0%",
+     "color2": "grey"
+    }
+   },
+   "shake": 2
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "0%",
+     "color": "gold",
+     "anim": "pop",
+     "glow": 0.8
+    }
+   }
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "0%",
+     "color": "gold",
+     "glow": 0.8
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.8
+   ],
+   "chars": [
+    {
+     "key": "gpa",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9"
+     },
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "happy",
+     "pose": "idle"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "shock",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "gpa": {
+     "label": "0%",
+     "color": "gold"
+    },
+    "me": {
+     "label": "0%",
+     "color": "gold"
+    }
+   }
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "pose"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "0%",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    }
+   },
+   "card": "GIVING UP",
+   "shake": 1
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "gpa",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9"
+     },
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "happy",
+     "pose": "cheer"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "gpa": {
+     "label": "0%",
+     "color": "gold"
+    },
+    "me": {
+     "label": "0%",
+     "color": "gold"
+    }
+   },
+   "tint": "sepia"
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "happy",
+     "pose": "cheer"
+    },
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "0%",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    },
+    "leo": {
+     "label": "0%",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    }
+   }
+  }
+ ],
+ "speed": 0.95
+}

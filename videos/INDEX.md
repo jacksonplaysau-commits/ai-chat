@@ -9,6 +9,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 3. Number over your head = how many people are thinking about you right now (always 1 — it was shy new kid Jay, whose number was 0)
 4. Word over your head at age ten = your future job (mine was ??? — the words are what others expect; ??? means you get to choose)
 5. Timer over your head counts down to meeting your best friend (mine frozen for 5 years — new neighbour Leo was my forgotten childhood best friend; timer says AGAIN)
+6. Percentage over your head = your chance of winning the big race (mine 0%, Leo 99% — I stopped to help Leo; it was really your chance of giving up)
 
 ## 001 — friend-number
 - file: videos/001-friend-number.mp4
@@ -50,3 +51,12 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 - title: In this town, a timer counts down to meeting your best friend… mine was FROZEN ⏳ #shorts
 - description: Everyone's timer hits zero eventually. Mine was stuck for five years… until a moving truck showed up across the street. 👀 #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation
+
+## 006 — zero-percent
+- file: videos/006-zero-percent.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/006-zero-percent.mp4)
+- status: ready to publish
+- length: 2:21
+- title: In this town, a number shows your chance of winning… mine was 0% 🏁 #shorts
+- description: Would YOU have stopped for him? 🤔 Leo had 99%. I had 0%. Then race day happened. #inthistown #storytime #animation #shorts
+- tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, race day
+- pinned comment: Keep running or stop for Leo? What would YOU have done? 👇 I'm replying to everyone today.
