@@ -1,15 +1,16 @@
 {
  "shots": {
   "002L": 36,
-  "006": 36
+  "006": 36,
+  "007": 36
  },
- "updated": "2026-12-16T11:27:07+09:00",
+ "updated": "2026-12-16T11:37:16+09:00",
  "run": "2026-12-16",
  "current": {
   "id": "007",
   "title": "Secret count",
-  "stage": "rendering shots",
-  "done": 25,
+  "stage": "compositing",
+  "done": 36,
   "total": 36
  }
 }
