@@ -11,6 +11,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 5. Timer over your head counts down to meeting your best friend (mine frozen for 5 years — new neighbour Leo was my forgotten childhood best friend; timer says AGAIN)
 6. Percentage over your head = your chance of winning the big race (mine 0%, Leo 99% — I stopped to help Leo; it was really your chance of giving up)
 7. Number over your head = how many secrets you're keeping (everyone's went up by one — my surprise party; I peeked, faked surprise, and my number gave me away)
+8. Number over your head = how many sorries you've said and MEANT (mine stayed 0 when I said a fake sorry to Leo for his broken plane; my real sorry for the silence made it 1 — his little brother broke it)
 
 ## 001 — friend-number
 - file: videos/001-friend-number.mp4
@@ -70,3 +71,12 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 - description: Would YOU have peeked? 👀 One day, everyone's secret number went up by one. Everyone except me. #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, surprise party
 - pinned comment: Peek or trust your friends? Which would YOU pick? 👇 I'm replying to everyone today.
+
+## 008 — sorry-counter
+- file: videos/008-sorry-counter.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/008-sorry-counter.mp4)
+- status: ready to publish
+- length: 2:21
+- title: In this town, a number counts every sorry you say… 😶 #shorts
+- description: Would YOU say sorry for something you didn't do? 🤔 Mine was always zero. Then my best friend blamed me for something I didn't do. #inthistown #storytime #animation #shorts
+- tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, best friends
+- pinned comment: Would YOU say sorry for something you didn't do? 👇 I'm replying to everyone today.
