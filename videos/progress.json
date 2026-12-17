@@ -4,13 +4,13 @@
   "006": 36,
   "007": 36
  },
- "updated": "2026-12-16T11:43:06+09:00",
- "run": "2026-12-16",
+ "updated": "2026-12-17T09:37:26+09:00",
+ "run": "2026-12-17",
  "current": {
-  "id": "007",
-  "title": "Secret count",
-  "stage": "done",
-  "done": 36,
-  "total": 36
+  "id": "008",
+  "title": "Sorry counter",
+  "stage": "writing story",
+  "done": 0,
+  "total": 34
  }
 }
