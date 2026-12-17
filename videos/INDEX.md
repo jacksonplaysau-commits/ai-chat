@@ -12,6 +12,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 6. Percentage over your head = your chance of winning the big race (mine 0%, Leo 99% — I stopped to help Leo; it was really your chance of giving up)
 7. Number over your head = how many secrets you're keeping (everyone's went up by one — my surprise party; I peeked, faked surprise, and my number gave me away)
 8. Number over your head = how many sorries you've said and MEANT (mine stayed 0 when I said a fake sorry to Leo for his broken plane; my real sorry for the silence made it 1 — his little brother broke it)
+9. Number over your head = how many hours you slept (mine always 2 — I was sleep-baking as the town's Cookie Ghost; Mom stayed up keeping me safe; then Leo's number dropped to 2)
 
 ## 001 — friend-number
 - file: videos/001-friend-number.mp4
@@ -80,3 +81,12 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 - description: Would YOU say sorry for something you didn't do? 🤔 Mine was always zero. Then my best friend blamed me for something I didn't do. #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, best friends
 - pinned comment: Would YOU say sorry for something you didn't do? 👇 I'm replying to everyone today.
+
+## 009 — sleep-hours
+- file: videos/009-sleep-hours.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/009-sleep-hours.mp4)
+- status: ready to publish
+- length: 2:22
+- title: In this town, a number shows your sleep… mine says 2 😴 #shorts
+- description: Would YOU tell the town, or keep the legend alive? 🍪 I sleep eleven hours. My number says two. Every morning. #inthistown #storytime #animation #shorts
+- tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, cookie ghost
+- pinned comment: Tell the town, or keep the Cookie Ghost a legend? 👇 I'm replying to everyone today.
