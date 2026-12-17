@@ -76,7 +76,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 008 — sorry-counter
 - file: videos/008-sorry-counter.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/008-sorry-counter.mp4)
-- status: ready to publish
+- status: scheduled https://www.youtube.com/watch?v=q0KQqIL3Dso (goes public Sun 20 Dec 17:00 Tokyo, via Windsor.ai)
 - length: 2:21
 - title: In this town, a number counts every sorry you say… 😶 #shorts
 - description: Would YOU say sorry for something you didn't do? 🤔 Mine was always zero. Then my best friend blamed me for something I didn't do. #inthistown #storytime #animation #shorts
