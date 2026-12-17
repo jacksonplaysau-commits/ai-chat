@@ -83,6 +83,8 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 - description: Would YOU say sorry for something you didn't do? 🤔 Mine was always zero. Then my best friend blamed me for something I didn't do. #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, best friends
 - pinned comment: Would YOU say sorry for something you didn't do? 👇 I'm replying to everyone today.
+- vidiq draft: d1665a71-3979-4209-b550-bae1ea49cc17 (in vidIQ, not posted) — a stray PRIVATE copy is on YouTube (wzaD82oTr5g, no publish time): delete it in Studio
+
 
 ## 009 — sleep-hours
 - file: videos/009-sleep-hours.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/009-sleep-hours.mp4)
@@ -92,6 +94,8 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 - description: Would YOU tell the town, or keep the legend alive? 🍪 I sleep eleven hours. My number says two. Every morning. #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, cookie ghost
 - pinned comment: Tell the town, or keep the Cookie Ghost a legend? 👇 I'm replying to everyone today.
+- vidiq draft: 5c3ccb1d-62f0-456f-87c4-09ab7fbedce9 (in vidIQ, not posted)
+
 
 ## 010 — feel-age
 - file: videos/010-feel-age.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/010-feel-age.mp4)
@@ -101,3 +105,4 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 - description: Study for the test, or go to the fair with Grandpa? 🎡 Everyone in my class is eleven. My number says eighty. #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, grandpa
 - pinned comment: Study for the test, or go to the fair with Grandpa? 👇 I'm replying to everyone today.
+- vidiq draft: 29dfdfe3-440a-4143-b75c-8aebbb86c834 (in vidIQ, not posted) — a stray PRIVATE copy is on YouTube (zOYot5dT7nQ, no publish time): delete it in Studio
