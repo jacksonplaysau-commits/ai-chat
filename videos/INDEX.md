@@ -13,6 +13,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 7. Number over your head = how many secrets you're keeping (everyone's went up by one — my surprise party; I peeked, faked surprise, and my number gave me away)
 8. Number over your head = how many sorries you've said and MEANT (mine stayed 0 when I said a fake sorry to Leo for his broken plane; my real sorry for the silence made it 1 — his little brother broke it)
 9. Number over your head = how many hours you slept (mine always 2 — I was sleep-baking as the town's Cookie Ghost; Mom stayed up keeping me safe; then Leo's number dropped to 2)
+10. Number over your head = your age (mine said 80 at eleven, Grandpa's said 11 at 75 — it's how old you FEEL; I skipped studying for the fair, dropped to 11; Grandpa was an 80 as a kid too, until his grandpa took him to the same fair)
 
 ## 001 — friend-number
 - file: videos/001-friend-number.mp4
@@ -90,3 +91,12 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 - description: Would YOU tell the town, or keep the legend alive? 🍪 I sleep eleven hours. My number says two. Every morning. #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, cookie ghost
 - pinned comment: Tell the town, or keep the Cookie Ghost a legend? 👇 I'm replying to everyone today.
+
+## 010 — feel-age
+- file: videos/010-feel-age.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/010-feel-age.mp4)
+- status: ready to publish
+- length: 2:20
+- title: In this town, your age floats above your head… mine says 80 👴 #shorts
+- description: Study for the test, or go to the fair with Grandpa? 🎡 Everyone in my class is eleven. My number says eighty. #inthistown #storytime #animation #shorts
+- tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, grandpa
+- pinned comment: Study for the test, or go to the fair with Grandpa? 👇 I'm replying to everyone today.
