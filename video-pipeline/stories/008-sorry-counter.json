@@ -790,7 +790,7 @@
   {
    "set": "bedroom",
    "args": [
-    true
+    false
    ],
    "chars": [
     {
@@ -826,7 +826,7 @@
   {
    "set": "bedroom",
    "args": [
-    true
+    false
    ],
    "chars": [
     {
@@ -1151,7 +1151,7 @@
   {
    "set": "bedroom",
    "args": [
-    true
+    false
    ],
    "chars": [
     {
@@ -1187,7 +1187,7 @@
   {
    "set": "bedroom",
    "args": [
-    true
+    false
    ],
    "chars": [
     {
@@ -1223,7 +1223,7 @@
   {
    "set": "bedroom",
    "args": [
-    true
+    false
    ],
    "chars": [
     {
