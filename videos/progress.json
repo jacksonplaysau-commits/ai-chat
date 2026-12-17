@@ -3,15 +3,16 @@
   "002L": 36,
   "006": 36,
   "007": 36,
-  "008": 36
+  "008": 36,
+  "009": 36
  },
- "updated": "2026-12-17T10:35:03+09:00",
+ "updated": "2026-12-17T10:43:01+09:00",
  "run": "2026-12-17",
  "current": {
   "id": "009",
   "title": "Sleep hours",
-  "stage": "rendering shots",
-  "done": 25,
+  "stage": "compositing",
+  "done": 36,
   "total": 36
  }
 }
