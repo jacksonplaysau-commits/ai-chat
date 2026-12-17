@@ -95,7 +95,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 ## 010 — feel-age
 - file: videos/010-feel-age.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/010-feel-age.mp4)
 - status: ready to publish
-- length: 2:20
+- length: 2:19
 - title: In this town, your age floats above your head… mine says 80 👴 #shorts
 - description: Study for the test, or go to the fair with Grandpa? 🎡 Everyone in my class is eleven. My number says eighty. #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, grandpa
