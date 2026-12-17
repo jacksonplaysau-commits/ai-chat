@@ -77,6 +77,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 ## 008 — sorry-counter
 - file: videos/008-sorry-counter.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/008-sorry-counter.mp4)
 - status: scheduled https://www.youtube.com/watch?v=q0KQqIL3Dso (goes public Sun 20 Dec 17:00 Tokyo, via Windsor.ai)
+- duplicate: https://www.youtube.com/watch?v=wzaD82oTr5g was also uploaded via vidIQ on 17 Dec 17:11 Tokyo by mistake — Jackson to delete it in YouTube Studio
 - length: 2:21
 - title: In this town, a number counts every sorry you say… 😶 #shorts
 - description: Would YOU say sorry for something you didn't do? 🤔 Mine was always zero. Then my best friend blamed me for something I didn't do. #inthistown #storytime #animation #shorts
@@ -94,7 +95,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 010 — feel-age
 - file: videos/010-feel-age.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/010-feel-age.mp4)
-- status: ready to publish
+- status: scheduled https://www.youtube.com/watch?v=zOYot5dT7nQ (uploaded via vidIQ 17 Dec 17:10 Tokyo by an earlier run that didn't record it; go-public time NOT confirmed — Jackson to check in YouTube Studio, intended slot Tue 22 Dec 17:00 Tokyo. Do not re-upload.)
 - length: 2:19
 - title: In this town, your age floats above your head… mine says 80 👴 #shorts
 - description: Study for the test, or go to the fair with Grandpa? 🎡 Everyone in my class is eleven. My number says eighty. #inthistown #storytime #animation #shorts
