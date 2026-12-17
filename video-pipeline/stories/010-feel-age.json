@@ -1,0 +1,1658 @@
+{
+ "slug": "010-feel-age",
+ "title": "In this town, your age floats above your head… mine says 80 👴 #shorts",
+ "description": "Study for the test, or go to the fair with Grandpa? 🎡\nEveryone in my class is eleven. My number says eighty.\n\n#inthistown #storytime #animation #shorts",
+ "tags": [
+  "in this town",
+  "story time",
+  "animation",
+  "shorts",
+  "animated story",
+  "plot twist",
+  "blocky animation",
+  "grandpa"
+ ],
+ "mood": "happy",
+ "outro": [
+  "STUDY OR FAIR?",
+  "FOLLOW FOR MORE"
+ ],
+ "speed": 0.95,
+ "lines": [
+  "In this town, a number above your head shows your age. Mine says eighty.",
+  "I'm eleven.",
+  "And the only person who could explain it was eleven too. Sort of.",
+  "Leo's says eleven. Jayden's says eleven. Mine says eighty. In big gold numbers.",
+  "Doctors checked it. Teachers checked it. Nobody could explain it.",
+  "Jayden started calling me Grandpa. Then the whole class did.",
+  "And honestly? I kind of acted like one.",
+  "I go to bed at eight. I worry about tests three weeks early.",
+  "I make lists of my lists. I tell Leo to wear a jacket. In summer.",
+  "When everyone went to the summer fair, I stayed home to study.",
+  "Then my real grandpa came to stay with us for the summer.",
+  "He's seventy-five. Or at least, he should be.",
+  "Because his number said eleven.",
+  "Mom almost dropped all the groceries.",
+  "Grandpa just grinned and said, I've been eleven for years.",
+  "He climbed Leo's treehouse. He raced Jayden down the street. He won.",
+  "He ate ice cream for breakfast and called it a cold sandwich.",
+  "And every night, he knocked on my door and asked, want to come play?",
+  "Every night, I said, no thanks. Big test on Friday.",
+  "Then one night, he sat down on my bed and asked, what are you so worried about?",
+  "I said, everything. If I mess up one thing, everything falls apart.",
+  "He laughed and said, that's why you're eighty. The number shows how old you feel.",
+  "Friday was the big test. And Thursday was the last night of the fair.",
+  "Study one more night? Or go to the fair with Grandpa?",
+  "I closed my books. And I went to the fair.",
+  "We rode the biggest ride. Twice. I screamed the whole way down.",
+  "I laughed so hard, I completely forgot about the test.",
+  "And above my head, the number started dropping. Eighty. Fifty. Twenty...",
+  "Eleven.",
+  "Then Grandpa pulled an old photo out of his wallet.",
+  "A little boy, holding a giant stack of books. With eighty above his head.",
+  "That's me, he said. Until my grandpa took me to this exact fair.",
+  "On Friday, I got my test back. I passed. Of course I passed.",
+  "Now my number says eleven. Most days.",
+  "And when I'm old, I know exactly what I'll do. Find a kid with a big gold number...",
+  "...and take them on the biggest ride in town."
+ ],
+ "shots": [
+  {
+   "set": "street",
+   "args": [
+    0.1
+   ],
+   "chars": [
+    {
+     "key": "c0",
+     "outfit": "CROWD0",
+     "x": -6.4,
+     "y": -1,
+     "rz": 20,
+     "face": "happy",
+     "pose": "walk"
+    },
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": -3.2,
+     "y": 1.2,
+     "rz": 10,
+     "face": "happy",
+     "pose": "idle"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": -1,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "idle"
+    },
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 3.2,
+     "y": 1.2,
+     "rz": -10,
+     "face": "happy",
+     "pose": "idle"
+    },
+    {
+     "key": "c4",
+     "outfit": "CROWD4",
+     "x": 6.4,
+     "y": -1,
+     "rz": -20,
+     "face": "neutral",
+     "pose": "walk"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -22.5,
+     5.4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    32
+   ],
+   "badges": {
+    "c0": {
+     "label": "11",
+     "color": "green",
+     "anim": "pop"
+    },
+    "leo": {
+     "label": "11",
+     "color": "green",
+     "anim": "pop"
+    },
+    "me": {
+     "label": "80",
+     "color": "gold",
+     "anim": "pop",
+     "glow": 1
+    },
+    "jay": {
+     "label": "11",
+     "color": "green",
+     "anim": "pop"
+    },
+    "c4": {
+     "label": "12",
+     "color": "green",
+     "anim": "pop"
+    }
+   },
+   "card": "I'M ELEVEN"
+  },
+  {
+   "set": "street",
+   "args": [
+    0.1
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "80",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 0.8
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "80",
+     "color": "gold"
+    }
+   }
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": -3.4,
+     "y": 0.5,
+     "rz": 20,
+     "face": "happy",
+     "pose": "idle"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sad"
+    },
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 3.4,
+     "y": 0.5,
+     "rz": -20,
+     "face": "happy",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -17,
+     4.8
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    32
+   ],
+   "badges": {
+    "leo": {
+     "label": "11",
+     "color": "green"
+    },
+    "me": {
+     "label": "80",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    },
+    "jay": {
+     "label": "11",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "t",
+     "outfit": "CROWD6",
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "shock",
+     "pose": "point"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "t": {
+     "label": "41",
+     "color": "green"
+    },
+    "me": {
+     "label": "80",
+     "color": "gold"
+    }
+   }
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "jay": {
+     "label": "11",
+     "color": "green"
+    }
+   },
+   "card": "\"GRANDPA\""
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "80",
+     "color": "gold"
+    }
+   }
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    false
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sitsad"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "80",
+     "color": "gold"
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "neutral",
+     "pose": "point"
+    },
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "shock",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "80",
+     "color": "gold"
+    },
+    "leo": {
+     "label": "11",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    false
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sit"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "80",
+     "color": "gold",
+     "anim": "pulse"
+    }
+   },
+   "tint": "dark"
+  },
+  {
+   "set": "street",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "neutral",
+     "pose": "idle"
+    },
+    {
+     "key": "gp",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9",
+      "style": "flat"
+     },
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "happy",
+     "pose": "wave"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "80",
+     "color": "gold"
+    },
+    "gp": {
+     "label": "11",
+     "color": "green",
+     "anim": "pop"
+    }
+   },
+   "card": "GRANDPA"
+  },
+  {
+   "set": "street",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "gp",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9",
+      "style": "flat"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "gp": {
+     "label": "11",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "gp",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9",
+      "style": "flat"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "pose"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "gp": {
+     "label": "11",
+     "color": "green",
+     "anim": "pulse",
+     "glow": 1
+    }
+   },
+   "shake": 2,
+   "card": "11?!"
+  },
+  {
+   "set": "street",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "mom",
+     "outfit": {
+      "base": "CROWD5",
+      "hair": "6b3e26",
+      "style": "pony"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "mom": {
+     "label": "39",
+     "color": "green"
+    }
+   },
+   "shake": 2
+  },
+  {
+   "set": "street",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "gp",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9",
+      "style": "flat"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "gp": {
+     "label": "11",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "set": "treehouse",
+   "args": [
+    false
+   ],
+   "chars": [
+    {
+     "key": "gp",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9",
+      "style": "flat"
+     },
+     "x": -1.7,
+     "y": 0,
+     "rz": 20,
+     "face": "happy",
+     "pose": "cheer",
+     "z": 8.0
+    },
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": 1.7,
+     "y": 0,
+     "rz": -20,
+     "face": "shock",
+     "pose": "shock",
+     "z": 8.0
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -11,
+     12.6
+    ],
+    [
+     0,
+     0,
+     11.6
+    ],
+    40
+   ],
+   "badges": {
+    "gp": {
+     "label": "11",
+     "color": "green"
+    },
+    "leo": {
+     "label": "11",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "gp",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9",
+      "style": "flat"
+     },
+     "x": -1.6,
+     "y": 0.2,
+     "rz": 15,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 1.6,
+     "y": 0.2,
+     "rz": -15,
+     "face": "shock",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     6
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    38
+   ],
+   "badges": {
+    "gp": {
+     "label": "11",
+     "color": "green"
+    },
+    "me": {
+     "label": "80",
+     "color": "gold"
+    }
+   }
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    false
+   ],
+   "chars": [
+    {
+     "key": "gp",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9",
+      "style": "flat"
+     },
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "happy",
+     "pose": "wave"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "neutral",
+     "pose": "sit"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "gp": {
+     "label": "11",
+     "color": "green"
+    },
+    "me": {
+     "label": "80",
+     "color": "gold"
+    }
+   }
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    false
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sitsad"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "80",
+     "color": "gold"
+    }
+   }
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    false
+   ],
+   "chars": [
+    {
+     "key": "gp",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9",
+      "style": "flat"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "sit"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "gp": {
+     "label": "11",
+     "color": "green"
+    }
+   },
+   "tint": "dark"
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    false
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sad"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "80",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 0.8
+    }
+   },
+   "tint": "dark"
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    false
+   ],
+   "chars": [
+    {
+     "key": "gp",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9",
+      "style": "flat"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "gp": {
+     "label": "11",
+     "color": "green",
+     "anim": "pulse"
+    }
+   },
+   "card": "HOW OLD YOU FEEL"
+  },
+  {
+   "set": "street",
+   "args": [
+    0.8
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "80",
+     "color": "gold"
+    }
+   },
+   "card": "THURSDAY"
+  },
+  {
+   "set": "street",
+   "args": [
+    0.8
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "sad",
+     "pose": "idle"
+    },
+    {
+     "key": "gp",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9",
+      "style": "flat"
+     },
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "happy",
+     "pose": "wave"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "80",
+     "color": "gold",
+     "anim": "pulse"
+    },
+    "gp": {
+     "label": "11",
+     "color": "green"
+    }
+   },
+   "ask": "Study or go to the fair?"
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "walk"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "80",
+     "color": "gold"
+    }
+   },
+   "ask": "Study or go to the fair?"
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "shock",
+     "pose": "cheer"
+    },
+    {
+     "key": "gp",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9",
+      "style": "flat"
+     },
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "80",
+     "color": "gold"
+    },
+    "gp": {
+     "label": "11",
+     "color": "green"
+    }
+   },
+   "shake": 4
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "80",
+     "color": "gold"
+    }
+   }
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "80",
+     "color": "gold",
+     "anim": "count:80:20",
+     "glow": 1
+    }
+   },
+   "shake": 2
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "pose"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "20",
+     "color": "gold",
+     "anim": "change:20:11",
+     "glow": 1,
+     "color2": "green"
+    }
+   },
+   "card": "11"
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "gp",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9",
+      "style": "flat"
+     },
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "neutral",
+     "pose": "point"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "happy",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "gp": {
+     "label": "11",
+     "color": "green"
+    },
+    "me": {
+     "label": "11",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    false
+   ],
+   "chars": [
+    {
+     "key": "kid",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "6b3e26",
+      "style": "flat"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sad"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "kid": {
+     "label": "80",
+     "color": "gold",
+     "glow": 0.8
+    }
+   },
+   "tint": "sepia",
+   "card": "1961"
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "gp",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9",
+      "style": "flat"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "gp": {
+     "label": "11",
+     "color": "green",
+     "anim": "pulse",
+     "glow": 0.8
+    }
+   }
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "11",
+     "color": "green"
+    }
+   },
+   "card": "FRIDAY"
+  },
+  {
+   "set": "street",
+   "args": [
+    0.1
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "11",
+     "color": "green",
+     "anim": "pop",
+     "glow": 0.6
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.1
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "happy",
+     "pose": "point"
+    },
+    {
+     "key": "gp",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9",
+      "style": "flat"
+     },
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "11",
+     "color": "green"
+    },
+    "gp": {
+     "label": "11",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "set": "field",
+   "args": [],
+   "chars": [
+    {
+     "key": "gp",
+     "outfit": {
+      "base": "CROWD6",
+      "hair": "d9d9d9",
+      "style": "flat"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "gp": {
+     "label": "11",
+     "color": "green",
+     "anim": "pop",
+     "glow": 1
+    }
+   }
+  }
+ ]
+}
