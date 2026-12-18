@@ -8,13 +8,13 @@
   "010": 36,
   "011": 35
  },
- "updated": "2026-12-18T10:34:15+09:00",
+ "updated": "2026-12-18T10:45:17+09:00",
  "run": "2026-12-18",
  "current": {
   "id": "012",
   "title": "Brave count",
   "stage": "rendering shots",
-  "done": 1,
+  "done": 10,
   "total": 35
  }
 }
