@@ -15,6 +15,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 9. Number over your head = how many hours you slept (mine always 2 — I was sleep-baking as the town's Cookie Ghost; Mom stayed up keeping me safe; then Leo's number dropped to 2)
 10. Number over your head = your age (mine said 80 at eleven, Grandpa's said 11 at 75 — it's how old you FEEL; I skipped studying for the fair, dropped to 11; Grandpa was an 80 as a kid too, until his grandpa took him to the same fair)
 11. Number over your head counts down to the best day of your life (mine said 1 — tomorrow; water park closed, rain; I picked Leo's leaky treehouse over Jayden's pool party; Leo's number had said 1 all week too — his best day was the day someone picked him)
+12. Number over your head counts every time you've been brave (mine 0 because I'm never scared; it only counts if you're scared first; I sang at the talent show for Leo when he lost his voice; Leo's 847 = every day he walked past the big dog to visit me)
 
 ## 001 — friend-number
 - file: videos/001-friend-number.mp4
@@ -112,7 +113,16 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 - file: videos/011-best-day.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/011-best-day.mp4)
 - status: ready to publish
 - length: 2:19
-- title: In this town, a number counts down to your best day… mine says 1 🗓️ #shorts
+- title: In this town, your best day has a countdown… mine says 1 🗓️ #shorts
 - description: Pool party with the whole class, or a rainy treehouse with your best friend? 🌧️ Everyone's best day is years away. Mine was TOMORROW. #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, best day, best friends
 - pinned comment: Pool party or Leo's leaky treehouse? Which would YOU pick? 👇 I'm replying to everyone today.
+
+## 012 — brave-count
+- file: videos/012-brave-count.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/012-brave-count.mp4)
+- status: ready to publish
+- length: 2:23
+- title: In this town, a number counts how brave you are… mine is 0 😨 #shorts
+- description: Would YOU have walked up on that stage? 🎤 I'm scared of nothing. So why is my brave number zero? #inthistown #storytime #animation #shorts
+- tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, brave, talent show
+- pinned comment: Would YOU have taken the microphone? 🎤 What's the bravest thing you've done? 👇 I'm replying to everyone today.
