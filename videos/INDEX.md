@@ -14,6 +14,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 8. Number over your head = how many sorries you've said and MEANT (mine stayed 0 when I said a fake sorry to Leo for his broken plane; my real sorry for the silence made it 1 — his little brother broke it)
 9. Number over your head = how many hours you slept (mine always 2 — I was sleep-baking as the town's Cookie Ghost; Mom stayed up keeping me safe; then Leo's number dropped to 2)
 10. Number over your head = your age (mine said 80 at eleven, Grandpa's said 11 at 75 — it's how old you FEEL; I skipped studying for the fair, dropped to 11; Grandpa was an 80 as a kid too, until his grandpa took him to the same fair)
+11. Number over your head counts down to the best day of your life (mine said 1 — tomorrow; water park closed, rain; I picked Leo's leaky treehouse over Jayden's pool party; Leo's number had said 1 all week too — his best day was the day someone picked him)
 
 ## 001 — friend-number
 - file: videos/001-friend-number.mp4
@@ -106,3 +107,12 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, grandpa
 - pinned comment: Study for the test, or go to the fair with Grandpa? 👇 I'm replying to everyone today.
 - vidiq draft: 29dfdfe3-440a-4143-b75c-8aebbb86c834 (in vidIQ, not posted) — a stray PRIVATE copy is on YouTube (zOYot5dT7nQ, no publish time): delete it in Studio
+
+## 011 — best-day
+- file: videos/011-best-day.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/011-best-day.mp4)
+- status: ready to publish
+- length: 2:19
+- title: In this town, a number counts down to your best day… mine says 1 🗓️ #shorts
+- description: Pool party with the whole class, or a rainy treehouse with your best friend? 🌧️ Everyone's best day is years away. Mine was TOMORROW. #inthistown #storytime #animation #shorts
+- tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, best day, best friends
+- pinned comment: Pool party or Leo's leaky treehouse? Which would YOU pick? 👇 I'm replying to everyone today.
