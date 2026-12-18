@@ -10,12 +10,12 @@
   "012": 35,
   "013": 35
  },
- "updated": "2026-12-18T11:50:07+09:00",
+ "updated": "2026-12-18T11:57:32+09:00",
  "run": "2026-12-18",
  "current": {
   "id": "013",
   "title": "Copy count",
-  "stage": "compositing",
+  "stage": "done",
   "done": 35,
   "total": 35
  }
