@@ -9,13 +9,13 @@
   "011": 35,
   "012": 35
  },
- "updated": "2026-12-18T11:24:00+09:00",
+ "updated": "2026-12-18T11:35:03+09:00",
  "run": "2026-12-18",
  "current": {
   "id": "013",
   "title": "Copy count",
   "stage": "rendering shots",
-  "done": 10,
+  "done": 20,
   "total": 35
  }
 }
