@@ -121,7 +121,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 012 — brave-count
 - file: videos/012-brave-count.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/012-brave-count.mp4)
-- status: ready to publish
+- status: scheduled (YouTube URL pending — vidIQ post e55508de-f13f-4f04-922e-5a719709774d submitted 18 Dec; goes public Thu 24 Dec 17:00 Tokyo, via vidIQ. Do not re-upload.)
 - length: 2:23
 - title: In this town, a number counts how brave you are… mine is 0 😨 #shorts
 - description: Would YOU have walked up on that stage? 🎤 I'm scared of nothing. So why is my brave number zero? #inthistown #storytime #animation #shorts
@@ -130,7 +130,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 013 — copy-count
 - file: videos/013-copy-count.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/013-copy-count.mp4)
-- status: ready to publish
+- status: scheduled (YouTube URL pending — vidIQ post c0193e86-a613-4874-9ab0-5556b15409cc submitted 18 Dec; goes public Fri 25 Dec 17:00 Tokyo, via vidIQ. Do not re-upload.)
 - length: 2:18
 - title: In this town, a number shows who's secretly copying you… 👀 #shorts
 - description: Tell the whole school, or keep his secret? 🤫 My number was zero my whole life. Then on Monday, somebody started copying me. #inthistown #storytime #animation #shorts
