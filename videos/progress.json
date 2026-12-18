@@ -7,13 +7,13 @@
   "009": 36,
   "010": 36
  },
- "updated": "2026-12-18T10:17:30+09:00",
+ "updated": "2026-12-18T10:28:02+09:00",
  "run": "2026-12-18",
  "current": {
   "id": "011",
   "title": "Best day",
   "stage": "rendering shots",
-  "done": 20,
+  "done": 30,
   "total": 35
  }
 }
