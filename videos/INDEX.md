@@ -121,7 +121,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 012 — brave-count
 - file: videos/012-brave-count.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/012-brave-count.mp4)
-- status: scheduled (YouTube URL pending — vidIQ post e55508de-f13f-4f04-922e-5a719709774d submitted 18 Dec; goes public Thu 24 Dec 17:00 Tokyo, via vidIQ. Do not re-upload.)
+- status: scheduled https://www.youtube.com/watch?v=5cwK8Jr5v40 (goes public Thu 24 Dec 17:00 Tokyo, via vidIQ)
 - length: 2:23
 - title: In this town, a number counts how brave you are… mine is 0 😨 #shorts
 - description: Would YOU have walked up on that stage? 🎤 I'm scared of nothing. So why is my brave number zero? #inthistown #storytime #animation #shorts
