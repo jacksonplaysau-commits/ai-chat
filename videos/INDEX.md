@@ -16,6 +16,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 10. Number over your head = your age (mine said 80 at eleven, Grandpa's said 11 at 75 — it's how old you FEEL; I skipped studying for the fair, dropped to 11; Grandpa was an 80 as a kid too, until his grandpa took him to the same fair)
 11. Number over your head counts down to the best day of your life (mine said 1 — tomorrow; water park closed, rain; I picked Leo's leaky treehouse over Jayden's pool party; Leo's number had said 1 all week too — his best day was the day someone picked him)
 12. Number over your head counts every time you've been brave (mine 0 because I'm never scared; it only counts if you're scared first; I sang at the talent show for Leo when he lost his voice; Leo's 847 = every day he walked past the big dog to visit me)
+13. Number over your head = how many people are secretly copying you (mine jumped from 0 to 1 — it was Jayden, the coolest kid with 40 copiers, since the Monday I told him to stop teasing Leo; I kept his secret by wearing matching hoodies; now I copy his laugh, so his says 1)
 
 ## 001 — friend-number
 - file: videos/001-friend-number.mp4
@@ -126,3 +127,12 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 - description: Would YOU have walked up on that stage? 🎤 I'm scared of nothing. So why is my brave number zero? #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, brave, talent show
 - pinned comment: Would YOU have taken the microphone? 🎤 What's the bravest thing you've done? 👇 I'm replying to everyone today.
+
+## 013 — copy-count
+- file: videos/013-copy-count.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/013-copy-count.mp4)
+- status: ready to publish
+- length: 2:18
+- title: In this town, a number shows who's secretly copying you… 👀 #shorts
+- description: Tell the whole school, or keep his secret? 🤫 My number was zero my whole life. Then on Monday, somebody started copying me. #inthistown #storytime #animation #shorts
+- tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, mystery, copycat
+- pinned comment: Did you guess who it was before the reveal? 👀 Tell or keep the secret? 👇 I'm replying to everyone today.

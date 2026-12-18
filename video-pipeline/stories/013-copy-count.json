@@ -1,0 +1,1601 @@
+{
+ "slug": "013-copy-count",
+ "title": "In this town, a number shows who's secretly copying you… 👀 #shorts",
+ "description": "Tell the whole school, or keep his secret? 🤫\nMy number was zero my whole life. Then on Monday, somebody started copying me.\n\n#inthistown #storytime #animation #shorts",
+ "tags": [
+  "in this town",
+  "story time",
+  "animation",
+  "shorts",
+  "animated story",
+  "plot twist",
+  "blocky animation",
+  "mystery",
+  "copycat"
+ ],
+ "mood": "mystery",
+ "outro": [
+  "TELL OR KEEP IT?",
+  "FOLLOW FOR MORE"
+ ],
+ "speed": 0.95,
+ "lines": [
+  "In this town, a number shows how many people secretly copy you. Mine just hit one.",
+  "Jayden's is always forty. Everyone copies his hair, his shoes, his laugh.",
+  "Mine was zero my whole life. And finding out who changed everything.",
+  "Monday morning, I looked in the mirror. A tiny gold one.",
+  "Somebody, somewhere, was copying me. But who?",
+  "Tuesday, I wore my blue hoodie. And in the hallway, I saw another one.",
+  "By the time I turned around, it was gone. Just like that.",
+  "Wednesday, I doodled a little rocket on my homework.",
+  "Thursday, the exact same rocket was drawn on my locker.",
+  "Suspect number one: Leo. My best friend. Sits right next to me.",
+  "But Leo can't draw. His rockets look like potatoes.",
+  "Suspect two: Mia, the new girl. She laughs at all my jokes. Even bad ones.",
+  "But Mia only moved here on Wednesday. My number changed on Monday.",
+  "Then came Friday lunch. I always bring the same weird sandwich.",
+  "Peanut butter and pickles. Nobody else in the world eats that.",
+  "And across the room, somebody else unwrapped peanut butter and pickles.",
+  "Jayden.",
+  "The coolest kid in school. Forty copiers. And he was copying me.",
+  "After school, I followed him home. Into his garage.",
+  "On the wall, rockets. Hundreds of them. And a blue hoodie on a hook.",
+  "Jayden turned around, bright red. Please don't tell anyone, he whispered.",
+  "Everyone copies me, he said. But I don't even know who I am.",
+  "You're just you. Even when people laugh at you.",
+  "I could tell the whole school. Jayden, the copycat. Forty copiers, gone.",
+  "Or I could keep his secret.",
+  "But first I asked him one thing. Why Monday?",
+  "Because on Monday, you told me to stop teasing Leo, he said.",
+  "Nobody ever tells me no. I wanted to be brave like that.",
+  "So I made my choice. I kept his secret. Well, kind of.",
+  "The next Monday, I walked into school next to Jayden. Matching blue hoodies.",
+  "By Friday, half the class wore blue hoodies. Rockets on every locker.",
+  "My number said forty. Forty! Me!",
+  "And for the first time ever, Jayden's number didn't say forty.",
+  "It said one.",
+  "Because now, I'm secretly copying his laugh. It's a really good laugh."
+ ],
+ "shots": [
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "c0",
+     "outfit": "CROWD0",
+     "x": -6.4,
+     "y": -1,
+     "rz": 20,
+     "face": "neutral",
+     "pose": "walk"
+    },
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": -3.2,
+     "y": 1.2,
+     "rz": 10,
+     "face": "neutral",
+     "pose": "idle"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": -1,
+     "rz": 0,
+     "face": "shock",
+     "pose": "shock"
+    },
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 3.2,
+     "y": 1.2,
+     "rz": -10,
+     "face": "happy",
+     "pose": "pose"
+    },
+    {
+     "key": "c4",
+     "outfit": "CROWD4",
+     "x": 6.4,
+     "y": -1,
+     "rz": -20,
+     "face": "neutral",
+     "pose": "walk"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -22.5,
+     5.4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    32
+   ],
+   "badges": {
+    "c0": {
+     "label": "3",
+     "color": "grey",
+     "anim": "pop"
+    },
+    "leo": {
+     "label": "0",
+     "color": "grey",
+     "anim": "pop"
+    },
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "count:0:1",
+     "glow": 1
+    },
+    "jay": {
+     "label": "40",
+     "color": "purple",
+     "anim": "pop",
+     "glow": 0.6
+    },
+    "c4": {
+     "label": "2",
+     "color": "grey",
+     "anim": "pop"
+    }
+   },
+   "card": "BUT WHO?"
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "c1",
+     "outfit": "CROWD1",
+     "x": -3.4,
+     "y": 0.5,
+     "rz": 20,
+     "face": "happy",
+     "pose": "pose"
+    },
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "pose"
+    },
+    {
+     "key": "c3",
+     "outfit": "CROWD3",
+     "x": 3.4,
+     "y": 0.5,
+     "rz": -20,
+     "face": "happy",
+     "pose": "pose"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -17,
+     4.8
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    32
+   ],
+   "badges": {
+    "jay": {
+     "label": "40",
+     "color": "purple",
+     "glow": 0.6
+    }
+   }
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "0",
+     "color": "grey"
+    }
+   }
+  },
+  {
+   "set": "mirror",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "pop",
+     "glow": 1
+    }
+   },
+   "card": "MONDAY"
+  },
+  {
+   "set": "mirror",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    }
+   }
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "c0",
+     "outfit": "CROWD0",
+     "x": -3.4,
+     "y": 0.5,
+     "rz": 20,
+     "face": "neutral",
+     "pose": "walk"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "point"
+    },
+    {
+     "key": "c3",
+     "outfit": "CROWD3",
+     "x": 3.4,
+     "y": 0.5,
+     "rz": -20,
+     "face": "neutral",
+     "pose": "walk"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -17,
+     4.8
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    32
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    }
+   },
+   "card": "TUESDAY"
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    }
+   },
+   "shake": 2
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    false
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "sit"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    }
+   },
+   "card": "WEDNESDAY"
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    }
+   },
+   "shake": 2,
+   "card": "THURSDAY"
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "neutral",
+     "pose": "point"
+    },
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    },
+    "leo": {
+     "label": "0",
+     "color": "grey"
+    }
+   },
+   "card": "SUSPECT 1"
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "pose"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "leo": {
+     "label": "0",
+     "color": "grey"
+    }
+   }
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.6,
+     "y": 0.2,
+     "rz": 20,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "mia",
+     "outfit": {
+      "base": "LEO",
+      "hair": "ff3df0",
+      "style": "long"
+     },
+     "x": 1.6,
+     "y": 0.2,
+     "rz": -20,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     6.0
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    },
+    "mia": {
+     "label": "0",
+     "color": "grey"
+    }
+   },
+   "card": "SUSPECT 2"
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "mia",
+     "outfit": {
+      "base": "LEO",
+      "hair": "ff3df0",
+      "style": "long"
+     },
+     "x": 0,
+     "y": 0.2,
+     "rz": -10,
+     "face": "neutral",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     -1.5,
+     -8,
+     5.2
+    ],
+    [
+     0,
+     0,
+     4.8
+    ],
+    45
+   ],
+   "badges": {
+    "mia": {
+     "label": "0",
+     "color": "grey"
+    }
+   }
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0.2,
+     "rz": -10,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     -1.5,
+     -8,
+     5.2
+    ],
+    [
+     0,
+     0,
+     4.8
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    }
+   },
+   "card": "FRIDAY"
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0.2,
+     "rz": -10,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     -1.5,
+     -8,
+     5.2
+    ],
+    [
+     0,
+     0,
+     4.8
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    }
+   }
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "c0",
+     "outfit": "CROWD0",
+     "x": -5,
+     "y": 0.2,
+     "rz": 20,
+     "face": "neutral",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "x",
+     "outfit": "CROWD6",
+     "x": -1.6,
+     "y": 0.2,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "c2",
+     "outfit": "CROWD2",
+     "x": 1.6,
+     "y": 0.2,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "c3",
+     "outfit": "CROWD3",
+     "x": 5,
+     "y": 0.2,
+     "rz": -20,
+     "face": "neutral",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -16,
+     5.2
+    ],
+    [
+     0,
+     0,
+     4.0
+    ],
+    30
+   ],
+   "badges": {},
+   "ask": "Who is it? Comment!",
+   "tint": "dark"
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 0,
+     "y": 0.2,
+     "rz": -10,
+     "face": "shock",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     -1.5,
+     -8,
+     5.2
+    ],
+    [
+     0,
+     0,
+     4.8
+    ],
+    45
+   ],
+   "badges": {
+    "jay": {
+     "label": "40",
+     "color": "purple",
+     "anim": "pulse",
+     "glow": 1
+    }
+   },
+   "shake": 4,
+   "card": "JAYDEN?!"
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "pose"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "jay": {
+     "label": "40",
+     "color": "purple",
+     "glow": 0.6
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.5
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "walk"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    }
+   }
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    true
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    }
+   },
+   "shake": 2
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    true
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "shock",
+     "pose": "idle"
+    },
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "sad",
+     "pose": "sad"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    },
+    "jay": {
+     "label": "40",
+     "color": "purple",
+     "glow": 0.6
+    }
+   }
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    true
+   ],
+   "chars": [
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sitsad"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "jay": {
+     "label": "40",
+     "color": "purple",
+     "glow": 0.6
+    }
+   }
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    true
+   ],
+   "chars": [
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sit"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "jay": {
+     "label": "40",
+     "color": "purple",
+     "glow": 0.6
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.7
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    }
+   },
+   "tint": "dark"
+  },
+  {
+   "set": "street",
+   "args": [
+    0.7
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "flicker:1:?"
+    }
+   },
+   "tint": "dark"
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    true
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "neutral",
+     "pose": "point"
+    },
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    },
+    "jay": {
+     "label": "40",
+     "color": "purple",
+     "glow": 0.6
+    }
+   }
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    true
+   ],
+   "chars": [
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "jay": {
+     "label": "40",
+     "color": "purple",
+     "glow": 0.6
+    }
+   },
+   "card": "MONDAY"
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    true
+   ],
+   "chars": [
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "jay": {
+     "label": "40",
+     "color": "purple",
+     "glow": 0.6
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.1
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    }
+   }
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "happy",
+     "pose": "walk"
+    },
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "happy",
+     "pose": "walk"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "1",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    },
+    "jay": {
+     "label": "40",
+     "color": "purple",
+     "glow": 0.6
+    }
+   }
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "c0",
+     "outfit": "CROWD0",
+     "x": -6.4,
+     "y": -1,
+     "rz": 20,
+     "face": "happy",
+     "pose": "cheer"
+    },
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": -3.2,
+     "y": 1.2,
+     "rz": 10,
+     "face": "happy",
+     "pose": "cheer"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": -1,
+     "rz": 0,
+     "face": "happy",
+     "pose": "cheer"
+    },
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 3.2,
+     "y": 1.2,
+     "rz": -10,
+     "face": "happy",
+     "pose": "cheer"
+    },
+    {
+     "key": "c4",
+     "outfit": "CROWD4",
+     "x": 6.4,
+     "y": -1,
+     "rz": -20,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -22.5,
+     5.4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    32
+   ],
+   "badges": {
+    "me": {
+     "label": "40",
+     "color": "gold",
+     "anim": "count:1:40",
+     "glow": 1
+    }
+   }
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "40",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    }
+   },
+   "card": "40"
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     -0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "jay": {
+     "label": "1",
+     "color": "purple",
+     "anim": "count:40:1",
+     "glow": 1
+    }
+   }
+  },
+  {
+   "set": "school",
+   "args": [],
+   "chars": [
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     0.9,
+     -8.8,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    45
+   ],
+   "badges": {
+    "jay": {
+     "label": "1",
+     "color": "purple",
+     "anim": "pulse",
+     "glow": 1
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 20,
+     "face": "happy",
+     "pose": "cheer"
+    },
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 1.8,
+     "y": 0,
+     "rz": -20,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "40",
+     "color": "gold"
+    },
+    "jay": {
+     "label": "1",
+     "color": "purple",
+     "anim": "pulse",
+     "glow": 1
+    }
+   }
+  }
+ ]
+}
