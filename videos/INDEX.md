@@ -130,7 +130,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 013 — copy-count
 - file: videos/013-copy-count.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/013-copy-count.mp4)
-- status: scheduled (YouTube URL pending — vidIQ post c0193e86-a613-4874-9ab0-5556b15409cc submitted 18 Dec; goes public Fri 25 Dec 17:00 Tokyo, via vidIQ. Do not re-upload.)
+- status: scheduled https://www.youtube.com/watch?v=Cl-qjFAgYAM (goes public Fri 25 Dec 17:00 Tokyo, via vidIQ)
 - length: 2:18
 - title: In this town, a number shows who's secretly copying you… 👀 #shorts
 - description: Tell the whole school, or keep his secret? 🤫 My number was zero my whole life. Then on Monday, somebody started copying me. #inthistown #storytime #animation #shorts
