@@ -160,7 +160,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 016 — wish-count
 - file: videos/016-wish-count.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/016-wish-count.mp4)
-- status: ready to publish
+- status: scheduled https://www.youtube.com/watch?v=LOhK6cqYQY8 (goes public Mon 28 Dec 17:00 Tokyo, via vidIQ)
 - length: 2:19
 - title: In this town, everyone gets 3 wishes… mine says 0 ✨ #shorts
 - description: What would YOU wish for with your last wish? ✨ Everyone gets three wishes. I never made one. So who used mine? #inthistown #storytime #animation #shorts
