@@ -2,6 +2,11 @@
 
 Short plot of every video, newest first. Full scripts are in `video-pipeline/stories/`.
 
+## 015 Laugh timer
+**In this town, a timer above your head shows when you'll laugh next. Mine said seven days.**
+Leo's always says zero (he laughs at spoons). He takes it personally: a whoopee cushion, a banana costume, Jayden's famous duck joke. Nothing, and fake laughs make the timer flash FAKE. Meanwhile tiny muddy footprints appear on the narrator's carpet and snacks keep vanishing (little brother blames a ghost). On day four Leo's timer jumps to match the narrator's: his dog Biscuit has run away. **Choice: the big comedy show (last chance to beat the timer) or search for Biscuit all night?** The narrator gives the ticket to Jayden and searches with Leo for days.
+**Twist:** on the last night, a crunch under the narrator's bed: Biscuit, eating the missing sausage on a nest of stolen socks. He'd followed Leo's smell to the narrator's house. "You've been sleeping on top of my dog for a week?" The narrator laughs a real snorting laugh and both timers hit zero at the same second.
+
 ## 014 Lucky number
 **In this town, a number above your head shows how lucky you are. Mine has said 1 for a whole year.**
 Leo's always says 10. The narrator's toast falls butter side down, a bird picks their head, and copying Leo (same breakfast, same shoes, even his lucky orange socks) changes nothing. The class raffle's prize is a trip to the space museum, which Leo has dreamed of since he was four. The narrator follows Leo with a notebook: he stares at dinosaur clouds, thanks the lunch lady for soggy fries, cheers at puddles. "That's not luck, that's just weird." Then the narrator's ticket wins, and Leo's number drops to 2. **Choice: keep the trip or give it to Leo?** They give it away.
