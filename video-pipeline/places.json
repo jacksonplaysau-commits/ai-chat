@@ -1,0 +1,1343 @@
+[
+{
+"name": "park-day-1",
+"set": "park",
+"args": [
+0,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "park-day-2",
+"set": "park",
+"args": [
+0,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "park-day-3",
+"set": "park",
+"args": [
+0,
+2
+],
+"kind": "outdoor"
+},
+{
+"name": "park-dusk-1",
+"set": "park",
+"args": [
+1,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "park-dusk-2",
+"set": "park",
+"args": [
+1,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "park-dusk-3",
+"set": "park",
+"args": [
+1,
+2
+],
+"kind": "outdoor"
+},
+{
+"name": "park-night-1",
+"set": "park",
+"args": [
+2,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "park-night-2",
+"set": "park",
+"args": [
+2,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "beach-day-1",
+"set": "beach",
+"args": [
+0,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "beach-day-2",
+"set": "beach",
+"args": [
+0,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "beach-day-3",
+"set": "beach",
+"args": [
+0,
+2
+],
+"kind": "outdoor"
+},
+{
+"name": "beach-dusk-1",
+"set": "beach",
+"args": [
+1,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "beach-dusk-2",
+"set": "beach",
+"args": [
+1,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "beach-dusk-3",
+"set": "beach",
+"args": [
+1,
+2
+],
+"kind": "outdoor"
+},
+{
+"name": "beach-night-1",
+"set": "beach",
+"args": [
+2,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "beach-night-2",
+"set": "beach",
+"args": [
+2,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "playground-day-1",
+"set": "playground",
+"args": [
+0,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "playground-day-2",
+"set": "playground",
+"args": [
+0,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "playground-day-3",
+"set": "playground",
+"args": [
+0,
+2
+],
+"kind": "outdoor"
+},
+{
+"name": "playground-dusk-1",
+"set": "playground",
+"args": [
+1,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "playground-dusk-2",
+"set": "playground",
+"args": [
+1,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "playground-dusk-3",
+"set": "playground",
+"args": [
+1,
+2
+],
+"kind": "outdoor"
+},
+{
+"name": "playground-night-1",
+"set": "playground",
+"args": [
+2,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "playground-night-2",
+"set": "playground",
+"args": [
+2,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "funfair-day-1",
+"set": "funfair",
+"args": [
+0,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "funfair-day-2",
+"set": "funfair",
+"args": [
+0,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "funfair-day-3",
+"set": "funfair",
+"args": [
+0,
+2
+],
+"kind": "outdoor"
+},
+{
+"name": "funfair-dusk-1",
+"set": "funfair",
+"args": [
+1,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "funfair-dusk-2",
+"set": "funfair",
+"args": [
+1,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "funfair-dusk-3",
+"set": "funfair",
+"args": [
+1,
+2
+],
+"kind": "outdoor"
+},
+{
+"name": "funfair-night-1",
+"set": "funfair",
+"args": [
+2,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "funfair-night-2",
+"set": "funfair",
+"args": [
+2,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "snowstreet-day-1",
+"set": "snowstreet",
+"args": [
+0,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "snowstreet-day-2",
+"set": "snowstreet",
+"args": [
+0,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "snowstreet-day-3",
+"set": "snowstreet",
+"args": [
+0,
+2
+],
+"kind": "outdoor"
+},
+{
+"name": "snowstreet-dusk-1",
+"set": "snowstreet",
+"args": [
+1,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "snowstreet-dusk-2",
+"set": "snowstreet",
+"args": [
+1,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "snowstreet-dusk-3",
+"set": "snowstreet",
+"args": [
+1,
+2
+],
+"kind": "outdoor"
+},
+{
+"name": "snowstreet-night-1",
+"set": "snowstreet",
+"args": [
+2,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "snowstreet-night-2",
+"set": "snowstreet",
+"args": [
+2,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "forest-day-1",
+"set": "forest",
+"args": [
+0,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "forest-day-2",
+"set": "forest",
+"args": [
+0,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "forest-day-3",
+"set": "forest",
+"args": [
+0,
+2
+],
+"kind": "outdoor"
+},
+{
+"name": "forest-dusk-1",
+"set": "forest",
+"args": [
+1,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "forest-dusk-2",
+"set": "forest",
+"args": [
+1,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "forest-dusk-3",
+"set": "forest",
+"args": [
+1,
+2
+],
+"kind": "outdoor"
+},
+{
+"name": "forest-night-1",
+"set": "forest",
+"args": [
+2,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "forest-night-2",
+"set": "forest",
+"args": [
+2,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "rooftop-day-1",
+"set": "rooftop",
+"args": [
+0,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "rooftop-day-2",
+"set": "rooftop",
+"args": [
+0,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "rooftop-day-3",
+"set": "rooftop",
+"args": [
+0,
+2
+],
+"kind": "outdoor"
+},
+{
+"name": "rooftop-dusk-1",
+"set": "rooftop",
+"args": [
+1,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "rooftop-dusk-2",
+"set": "rooftop",
+"args": [
+1,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "rooftop-dusk-3",
+"set": "rooftop",
+"args": [
+1,
+2
+],
+"kind": "outdoor"
+},
+{
+"name": "rooftop-night-1",
+"set": "rooftop",
+"args": [
+2,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "rooftop-night-2",
+"set": "rooftop",
+"args": [
+2,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "station-day-1",
+"set": "station",
+"args": [
+0,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "station-day-2",
+"set": "station",
+"args": [
+0,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "station-day-3",
+"set": "station",
+"args": [
+0,
+2
+],
+"kind": "outdoor"
+},
+{
+"name": "station-dusk-1",
+"set": "station",
+"args": [
+1,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "station-dusk-2",
+"set": "station",
+"args": [
+1,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "station-dusk-3",
+"set": "station",
+"args": [
+1,
+2
+],
+"kind": "outdoor"
+},
+{
+"name": "station-night-1",
+"set": "station",
+"args": [
+2,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "station-night-2",
+"set": "station",
+"args": [
+2,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "harbour-day-1",
+"set": "harbour",
+"args": [
+0,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "harbour-day-2",
+"set": "harbour",
+"args": [
+0,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "harbour-day-3",
+"set": "harbour",
+"args": [
+0,
+2
+],
+"kind": "outdoor"
+},
+{
+"name": "harbour-dusk-1",
+"set": "harbour",
+"args": [
+1,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "harbour-dusk-2",
+"set": "harbour",
+"args": [
+1,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "harbour-dusk-3",
+"set": "harbour",
+"args": [
+1,
+2
+],
+"kind": "outdoor"
+},
+{
+"name": "harbour-night-1",
+"set": "harbour",
+"args": [
+2,
+0
+],
+"kind": "outdoor"
+},
+{
+"name": "harbour-night-2",
+"set": "harbour",
+"args": [
+2,
+1
+],
+"kind": "outdoor"
+},
+{
+"name": "pool-day-1",
+"set": "pool",
+"args": [
+0,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "pool-day-2",
+"set": "pool",
+"args": [
+0,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "pool-day-3",
+"set": "pool",
+"args": [
+0,
+2
+],
+"kind": "indoor"
+},
+{
+"name": "pool-evening-1",
+"set": "pool",
+"args": [
+1,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "pool-evening-2",
+"set": "pool",
+"args": [
+1,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "pool-night-1",
+"set": "pool",
+"args": [
+2,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "pool-night-2",
+"set": "pool",
+"args": [
+2,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "library-day-1",
+"set": "library",
+"args": [
+0,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "library-day-2",
+"set": "library",
+"args": [
+0,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "library-day-3",
+"set": "library",
+"args": [
+0,
+2
+],
+"kind": "indoor"
+},
+{
+"name": "library-evening-1",
+"set": "library",
+"args": [
+1,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "library-evening-2",
+"set": "library",
+"args": [
+1,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "library-night-1",
+"set": "library",
+"args": [
+2,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "library-night-2",
+"set": "library",
+"args": [
+2,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "bus-day-1",
+"set": "bus",
+"args": [
+0,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "bus-day-2",
+"set": "bus",
+"args": [
+0,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "bus-day-3",
+"set": "bus",
+"args": [
+0,
+2
+],
+"kind": "indoor"
+},
+{
+"name": "bus-evening-1",
+"set": "bus",
+"args": [
+1,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "bus-evening-2",
+"set": "bus",
+"args": [
+1,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "bus-night-1",
+"set": "bus",
+"args": [
+2,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "bus-night-2",
+"set": "bus",
+"args": [
+2,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "classroom-day-1",
+"set": "classroom",
+"args": [
+0,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "classroom-day-2",
+"set": "classroom",
+"args": [
+0,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "classroom-day-3",
+"set": "classroom",
+"args": [
+0,
+2
+],
+"kind": "indoor"
+},
+{
+"name": "classroom-evening-1",
+"set": "classroom",
+"args": [
+1,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "classroom-evening-2",
+"set": "classroom",
+"args": [
+1,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "classroom-night-1",
+"set": "classroom",
+"args": [
+2,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "classroom-night-2",
+"set": "classroom",
+"args": [
+2,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "supermarket-day-1",
+"set": "supermarket",
+"args": [
+0,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "supermarket-day-2",
+"set": "supermarket",
+"args": [
+0,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "supermarket-day-3",
+"set": "supermarket",
+"args": [
+0,
+2
+],
+"kind": "indoor"
+},
+{
+"name": "supermarket-evening-1",
+"set": "supermarket",
+"args": [
+1,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "supermarket-evening-2",
+"set": "supermarket",
+"args": [
+1,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "supermarket-night-1",
+"set": "supermarket",
+"args": [
+2,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "supermarket-night-2",
+"set": "supermarket",
+"args": [
+2,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "hospital-day-1",
+"set": "hospital",
+"args": [
+0,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "hospital-day-2",
+"set": "hospital",
+"args": [
+0,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "hospital-day-3",
+"set": "hospital",
+"args": [
+0,
+2
+],
+"kind": "indoor"
+},
+{
+"name": "hospital-evening-1",
+"set": "hospital",
+"args": [
+1,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "hospital-evening-2",
+"set": "hospital",
+"args": [
+1,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "hospital-night-1",
+"set": "hospital",
+"args": [
+2,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "hospital-night-2",
+"set": "hospital",
+"args": [
+2,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "kitchen-day-1",
+"set": "kitchen",
+"args": [
+0,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "kitchen-day-2",
+"set": "kitchen",
+"args": [
+0,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "kitchen-day-3",
+"set": "kitchen",
+"args": [
+0,
+2
+],
+"kind": "indoor"
+},
+{
+"name": "kitchen-evening-1",
+"set": "kitchen",
+"args": [
+1,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "kitchen-evening-2",
+"set": "kitchen",
+"args": [
+1,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "kitchen-night-1",
+"set": "kitchen",
+"args": [
+2,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "kitchen-night-2",
+"set": "kitchen",
+"args": [
+2,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "livingroom-day-1",
+"set": "livingroom",
+"args": [
+0,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "livingroom-day-2",
+"set": "livingroom",
+"args": [
+0,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "livingroom-day-3",
+"set": "livingroom",
+"args": [
+0,
+2
+],
+"kind": "indoor"
+},
+{
+"name": "livingroom-evening-1",
+"set": "livingroom",
+"args": [
+1,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "livingroom-evening-2",
+"set": "livingroom",
+"args": [
+1,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "livingroom-night-1",
+"set": "livingroom",
+"args": [
+2,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "livingroom-night-2",
+"set": "livingroom",
+"args": [
+2,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "cinema-day-1",
+"set": "cinema",
+"args": [
+0,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "cinema-day-2",
+"set": "cinema",
+"args": [
+0,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "cinema-day-3",
+"set": "cinema",
+"args": [
+0,
+2
+],
+"kind": "indoor"
+},
+{
+"name": "cinema-evening-1",
+"set": "cinema",
+"args": [
+1,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "cinema-evening-2",
+"set": "cinema",
+"args": [
+1,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "cinema-night-1",
+"set": "cinema",
+"args": [
+2,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "cinema-night-2",
+"set": "cinema",
+"args": [
+2,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "museum-day-1",
+"set": "museum",
+"args": [
+0,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "museum-day-2",
+"set": "museum",
+"args": [
+0,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "museum-day-3",
+"set": "museum",
+"args": [
+0,
+2
+],
+"kind": "indoor"
+},
+{
+"name": "museum-evening-1",
+"set": "museum",
+"args": [
+1,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "museum-evening-2",
+"set": "museum",
+"args": [
+1,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "museum-night-1",
+"set": "museum",
+"args": [
+2,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "museum-night-2",
+"set": "museum",
+"args": [
+2,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "gym-day-1",
+"set": "gym",
+"args": [
+0,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "gym-day-2",
+"set": "gym",
+"args": [
+0,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "gym-day-3",
+"set": "gym",
+"args": [
+0,
+2
+],
+"kind": "indoor"
+},
+{
+"name": "gym-evening-1",
+"set": "gym",
+"args": [
+1,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "gym-evening-2",
+"set": "gym",
+"args": [
+1,
+1
+],
+"kind": "indoor"
+},
+{
+"name": "gym-night-1",
+"set": "gym",
+"args": [
+2,
+0
+],
+"kind": "indoor"
+},
+{
+"name": "gym-night-2",
+"set": "gym",
+"args": [
+2,
+1
+],
+"kind": "indoor"
+}
+]

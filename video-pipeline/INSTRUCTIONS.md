@@ -12,6 +12,10 @@ cd <clone>/video-pipeline && ./setup.sh
 Font: captions use "Archivo Black" (check `fc-list | grep -i archivo`).
 
 ## 2. Pick the next numbers and premises
+**Scripts first:** if `finished-scripts/` has `.md` scripts (not in `used/`), use them oldest first as
+this run's stories: keep the rule, title idea and plot, and improve weak lines (hook, pacing, the 2b
+playbook below), staying at 30–36 lines. After that video is pushed, `git mv` the script into
+`finished-scripts/used/`. Only when none are waiting, pick premises as below.
 Read `videos/INDEX.md`. Next number = last + 1 (3 digits). Read the "Premises used" list there and
 pick 3 **new** premises. Each one:
 - opens with "In this town, …" + one strange rule (a number/label/timer/colour above heads works
@@ -64,6 +68,44 @@ Shot: `{"set", "args", "chars", "cam", "badges", optional "card", "ask" (comment
 - badges per char key: `{"label","color","glow","anim","color2"}`; colors grey green gold red blue
   white purple pink; anim none|pop|pulse|fade|dashed|flicker:A:B|count:A:B|change:A:B.
 - card: short title text shown at the top for ~2.5 s ("DAY 3", "$40", "3 YEARS AGO").
+
+- **More places and camera angles** (added 19 Dec):
+- 20 more places (video-pipeline/places.py), each args [t, p]: t 0 day / 1 dusk (indoor: evening) / 2 night,
+  p palette 0–2. Outdoor: park beach playground funfair snowstreet forest rooftop station harbour.
+  Indoor: pool library bus classroom supermarket hospital kitchen livingroom cinema museum gym.
+  video-pipeline/places.json lists 149 named versions (e.g. "funfair-night-2" = set funfair, args [2,1]).
+  Keep characters in x -8..8, y -3..2 in these places.
+- cam: either {"angle": NAME, "on": [x, y]} from the 616-angle library (video-pipeline/angles.json; frames the
+  character standing at x,y), or [[loc],[target],lens]: close-up [[±1,-8.5,4.4],[x,0,4.4],45]; two-shot [[0,-12,4],[0,0,3.6],40];
+  cafe pair [[0,-12,6],[0,0,3.8],38]; wide [[0,-16,5],[0,0,3.6],32]
+
+## 3b. Shot bot: plan varied shots (REQUIRED before writing shots[])
+Old videos reuse the same 3 framings (two-shot and ±close-up) for most lines. Before writing shots[],
+plan them as a shot list (line → set, framing, angle, who, why) and follow these rules:
+- Prefer library angles: {"angle":"CU-low-L30","on":[x,0]}. Names are FRAMING-HEIGHT-DIRECTION:
+  framings ECU BADGE CU MCU MS FS WS EWS; heights worm low eye high bird; directions F, L15..L90, R15..R90
+  (side views), L120 L150 R120 R150 B (from behind, close framings only). OTS-{wide|mid|tight}-{low|eye|high}-{L|R}
+  is over the shoulder of a second character standing 3.6 to that side of "on", turned to face them
+  (rz -90 on the left, 90 on the right; turn the subject ~45 toward them). In indoor places use only
+  angles with "indoor": true in angles.json (others can end up behind a wall).
+- cam is also free: [[x,y,z],[target x,y,z],lens], camera looks from -y toward +y. Use at least 7 different
+  framings per video, and never the same framing (same cam) on more than 2 lines in a row.
+- Framing menu: extreme close-up on a face or badge (lens 70–85, camera ~5 away); close-up; over-the-
+  shoulder (camera behind one character's shoulder, e.g. [[x+1.2,y-3,4.6],[other x,0,4.2],50]);
+  two-shot; wide establishing shot (lens 24–28, camera high z 7–9 looking down) at the start and when the
+  set changes; low angle looking up (z 1.2–2, target 4.5) for brave or big moments; high angle looking
+  down (z 9–12) for lonely or small moments; side view (camera at x ±10, y 0); top-down (z 16, target
+  just below) for crowds or reveals.
+- Match shot to story beat: hook = badge extreme close-up or strange wide; stakes = low angle; failed
+  attempts = quick changes of angle plus shake; twist = slow push-in (close-up after a wide); payoff =
+  pull back to wide.
+- Use at least 4 different sets or place versions (the 20 extra places count), crowd outfits in wide shots, and
+  tint or shake on 3–5 shots. Every 6–8 lines, cut to a reaction shot of a side character.
+- Check before rendering: python3 -c "import json,sys;s=json.load(open(sys.argv[1]))['shots'];c=[str(x['cam']) for x in s];r=max(len(list(g)) for _,g in __import__('itertools').groupby(c));print(len(set(c)),'framings,',len(set(x['set'] for x in s)),'sets, longest repeat',r)" stories/NNN.json
+  Aim for ≥7 framings, ≥4 sets, longest repeat ≤2. Fix and re-check if not.
+- Known problems from earlier builds: BADGE-* angles on a seated character, at the cafe or in livingroom
+  places came out as empty frames, and OTS-* angles sometimes hid the subject; use CU/MCU there.
+  "bird" angles from the side come out rotated; prefer high-* for those.
 
 ## 4. Make it (W = /home/claude/work/NNN; keep each foreground command under 10 min)
 ```

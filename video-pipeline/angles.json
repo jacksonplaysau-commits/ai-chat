@@ -1,0 +1,4930 @@
+{
+"ECU-low-L90": {
+"dx": -4.2,
+"dy": -0.0,
+"z": 2.2,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-low-L75": {
+"dx": -4.06,
+"dy": -1.09,
+"z": 2.2,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-low-L60": {
+"dx": -3.64,
+"dy": -2.1,
+"z": 2.2,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-low-L45": {
+"dx": -2.97,
+"dy": -2.97,
+"z": 2.2,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-low-L30": {
+"dx": -2.1,
+"dy": -3.64,
+"z": 2.2,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-low-L15": {
+"dx": -1.09,
+"dy": -4.06,
+"z": 2.2,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-low-F": {
+"dx": 0.0,
+"dy": -4.2,
+"z": 2.2,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-low-R15": {
+"dx": 1.09,
+"dy": -4.06,
+"z": 2.2,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-low-R30": {
+"dx": 2.1,
+"dy": -3.64,
+"z": 2.2,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-low-R45": {
+"dx": 2.97,
+"dy": -2.97,
+"z": 2.2,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-low-R60": {
+"dx": 3.64,
+"dy": -2.1,
+"z": 2.2,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-low-R75": {
+"dx": 4.06,
+"dy": -1.09,
+"z": 2.2,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-low-R90": {
+"dx": 4.2,
+"dy": -0.0,
+"z": 2.2,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-low-L120": {
+"dx": -3.64,
+"dy": 2.1,
+"z": 2.2,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-low-L150": {
+"dx": -2.1,
+"dy": 3.64,
+"z": 2.2,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-low-R120": {
+"dx": 3.64,
+"dy": 2.1,
+"z": 2.2,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-low-R150": {
+"dx": 2.1,
+"dy": 3.64,
+"z": 2.2,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-low-B": {
+"dx": 0.0,
+"dy": 4.2,
+"z": 2.2,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-eye-L90": {
+"dx": -4.2,
+"dy": -0.0,
+"z": 4.6,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-eye-L75": {
+"dx": -4.06,
+"dy": -1.09,
+"z": 4.6,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-eye-L60": {
+"dx": -3.64,
+"dy": -2.1,
+"z": 4.6,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-eye-L45": {
+"dx": -2.97,
+"dy": -2.97,
+"z": 4.6,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-eye-L30": {
+"dx": -2.1,
+"dy": -3.64,
+"z": 4.6,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-eye-L15": {
+"dx": -1.09,
+"dy": -4.06,
+"z": 4.6,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-eye-F": {
+"dx": 0.0,
+"dy": -4.2,
+"z": 4.6,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-eye-R15": {
+"dx": 1.09,
+"dy": -4.06,
+"z": 4.6,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-eye-R30": {
+"dx": 2.1,
+"dy": -3.64,
+"z": 4.6,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-eye-R45": {
+"dx": 2.97,
+"dy": -2.97,
+"z": 4.6,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-eye-R60": {
+"dx": 3.64,
+"dy": -2.1,
+"z": 4.6,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-eye-R75": {
+"dx": 4.06,
+"dy": -1.09,
+"z": 4.6,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-eye-R90": {
+"dx": 4.2,
+"dy": -0.0,
+"z": 4.6,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-eye-L120": {
+"dx": -3.64,
+"dy": 2.1,
+"z": 4.6,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-eye-L150": {
+"dx": -2.1,
+"dy": 3.64,
+"z": 4.6,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-eye-R120": {
+"dx": 3.64,
+"dy": 2.1,
+"z": 4.6,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-eye-R150": {
+"dx": 2.1,
+"dy": 3.64,
+"z": 4.6,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-eye-B": {
+"dx": 0.0,
+"dy": 4.2,
+"z": 4.6,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-high-L90": {
+"dx": -4.2,
+"dy": -0.0,
+"z": 6.49,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-high-L75": {
+"dx": -4.06,
+"dy": -1.09,
+"z": 6.49,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-high-L60": {
+"dx": -3.64,
+"dy": -2.1,
+"z": 6.49,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-high-L45": {
+"dx": -2.97,
+"dy": -2.97,
+"z": 6.49,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-high-L30": {
+"dx": -2.1,
+"dy": -3.64,
+"z": 6.49,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-high-L15": {
+"dx": -1.09,
+"dy": -4.06,
+"z": 6.49,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-high-F": {
+"dx": 0.0,
+"dy": -4.2,
+"z": 6.49,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-high-R15": {
+"dx": 1.09,
+"dy": -4.06,
+"z": 6.49,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-high-R30": {
+"dx": 2.1,
+"dy": -3.64,
+"z": 6.49,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-high-R45": {
+"dx": 2.97,
+"dy": -2.97,
+"z": 6.49,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-high-R60": {
+"dx": 3.64,
+"dy": -2.1,
+"z": 6.49,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-high-R75": {
+"dx": 4.06,
+"dy": -1.09,
+"z": 6.49,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-high-R90": {
+"dx": 4.2,
+"dy": -0.0,
+"z": 6.49,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-high-L120": {
+"dx": -3.64,
+"dy": 2.1,
+"z": 6.49,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-high-L150": {
+"dx": -2.1,
+"dy": 3.64,
+"z": 6.49,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-high-R120": {
+"dx": 3.64,
+"dy": 2.1,
+"z": 6.49,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-high-R150": {
+"dx": 2.1,
+"dy": 3.64,
+"z": 6.49,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"ECU-high-B": {
+"dx": 0.0,
+"dy": 4.2,
+"z": 6.49,
+"tz": 4.6,
+"lens": 85,
+"indoor": true
+},
+"BADGE-low-L90": {
+"dx": -5.5,
+"dy": -0.0,
+"z": 2.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-low-L75": {
+"dx": -5.31,
+"dy": -1.42,
+"z": 2.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-low-L60": {
+"dx": -4.76,
+"dy": -2.75,
+"z": 2.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-low-L45": {
+"dx": -3.89,
+"dy": -3.89,
+"z": 2.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-low-L30": {
+"dx": -2.75,
+"dy": -4.76,
+"z": 2.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-low-L15": {
+"dx": -1.42,
+"dy": -5.31,
+"z": 2.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-low-F": {
+"dx": 0.0,
+"dy": -5.5,
+"z": 2.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-low-R15": {
+"dx": 1.42,
+"dy": -5.31,
+"z": 2.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-low-R30": {
+"dx": 2.75,
+"dy": -4.76,
+"z": 2.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-low-R45": {
+"dx": 3.89,
+"dy": -3.89,
+"z": 2.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-low-R60": {
+"dx": 4.76,
+"dy": -2.75,
+"z": 2.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-low-R75": {
+"dx": 5.31,
+"dy": -1.42,
+"z": 2.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-low-R90": {
+"dx": 5.5,
+"dy": -0.0,
+"z": 2.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-low-L120": {
+"dx": -4.76,
+"dy": 2.75,
+"z": 2.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-low-L150": {
+"dx": -2.75,
+"dy": 4.76,
+"z": 2.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-low-R120": {
+"dx": 4.76,
+"dy": 2.75,
+"z": 2.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-low-R150": {
+"dx": 2.75,
+"dy": 4.76,
+"z": 2.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-low-B": {
+"dx": 0.0,
+"dy": 5.5,
+"z": 2.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-eye-L90": {
+"dx": -5.5,
+"dy": -0.0,
+"z": 6.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-eye-L75": {
+"dx": -5.31,
+"dy": -1.42,
+"z": 6.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-eye-L60": {
+"dx": -4.76,
+"dy": -2.75,
+"z": 6.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-eye-L45": {
+"dx": -3.89,
+"dy": -3.89,
+"z": 6.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-eye-L30": {
+"dx": -2.75,
+"dy": -4.76,
+"z": 6.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-eye-L15": {
+"dx": -1.42,
+"dy": -5.31,
+"z": 6.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-eye-F": {
+"dx": 0.0,
+"dy": -5.5,
+"z": 6.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-eye-R15": {
+"dx": 1.42,
+"dy": -5.31,
+"z": 6.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-eye-R30": {
+"dx": 2.75,
+"dy": -4.76,
+"z": 6.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-eye-R45": {
+"dx": 3.89,
+"dy": -3.89,
+"z": 6.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-eye-R60": {
+"dx": 4.76,
+"dy": -2.75,
+"z": 6.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-eye-R75": {
+"dx": 5.31,
+"dy": -1.42,
+"z": 6.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-eye-R90": {
+"dx": 5.5,
+"dy": -0.0,
+"z": 6.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-eye-L120": {
+"dx": -4.76,
+"dy": 2.75,
+"z": 6.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-eye-L150": {
+"dx": -2.75,
+"dy": 4.76,
+"z": 6.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-eye-R120": {
+"dx": 4.76,
+"dy": 2.75,
+"z": 6.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-eye-R150": {
+"dx": 2.75,
+"dy": 4.76,
+"z": 6.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-eye-B": {
+"dx": 0.0,
+"dy": 5.5,
+"z": 6.2,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-high-L90": {
+"dx": -5.5,
+"dy": -0.0,
+"z": 8.68,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-high-L75": {
+"dx": -5.31,
+"dy": -1.42,
+"z": 8.68,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-high-L60": {
+"dx": -4.76,
+"dy": -2.75,
+"z": 8.68,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-high-L45": {
+"dx": -3.89,
+"dy": -3.89,
+"z": 8.68,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-high-L30": {
+"dx": -2.75,
+"dy": -4.76,
+"z": 8.68,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-high-L15": {
+"dx": -1.42,
+"dy": -5.31,
+"z": 8.68,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-high-F": {
+"dx": 0.0,
+"dy": -5.5,
+"z": 8.68,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-high-R15": {
+"dx": 1.42,
+"dy": -5.31,
+"z": 8.68,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-high-R30": {
+"dx": 2.75,
+"dy": -4.76,
+"z": 8.68,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-high-R45": {
+"dx": 3.89,
+"dy": -3.89,
+"z": 8.68,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-high-R60": {
+"dx": 4.76,
+"dy": -2.75,
+"z": 8.68,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-high-R75": {
+"dx": 5.31,
+"dy": -1.42,
+"z": 8.68,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-high-R90": {
+"dx": 5.5,
+"dy": -0.0,
+"z": 8.68,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-high-L120": {
+"dx": -4.76,
+"dy": 2.75,
+"z": 8.68,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-high-L150": {
+"dx": -2.75,
+"dy": 4.76,
+"z": 8.68,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-high-R120": {
+"dx": 4.76,
+"dy": 2.75,
+"z": 8.68,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-high-R150": {
+"dx": 2.75,
+"dy": 4.76,
+"z": 8.68,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"BADGE-high-B": {
+"dx": 0.0,
+"dy": 5.5,
+"z": 8.68,
+"tz": 6.2,
+"lens": 85,
+"indoor": true
+},
+"CU-worm-L90": {
+"dx": -8.5,
+"dy": -0.0,
+"z": 0.9,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-worm-L75": {
+"dx": -8.21,
+"dy": -2.2,
+"z": 0.9,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-worm-L60": {
+"dx": -7.36,
+"dy": -4.25,
+"z": 0.9,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-worm-L45": {
+"dx": -6.01,
+"dy": -6.01,
+"z": 0.9,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-worm-L30": {
+"dx": -4.25,
+"dy": -7.36,
+"z": 0.9,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-worm-L15": {
+"dx": -2.2,
+"dy": -8.21,
+"z": 0.9,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-worm-F": {
+"dx": 0.0,
+"dy": -8.5,
+"z": 0.9,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-worm-R15": {
+"dx": 2.2,
+"dy": -8.21,
+"z": 0.9,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-worm-R30": {
+"dx": 4.25,
+"dy": -7.36,
+"z": 0.9,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-worm-R45": {
+"dx": 6.01,
+"dy": -6.01,
+"z": 0.9,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-worm-R60": {
+"dx": 7.36,
+"dy": -4.25,
+"z": 0.9,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-worm-R75": {
+"dx": 8.21,
+"dy": -2.2,
+"z": 0.9,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-worm-R90": {
+"dx": 8.5,
+"dy": -0.0,
+"z": 0.9,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-worm-L120": {
+"dx": -7.36,
+"dy": 4.25,
+"z": 0.9,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-worm-L150": {
+"dx": -4.25,
+"dy": 7.36,
+"z": 0.9,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-worm-R120": {
+"dx": 7.36,
+"dy": 4.25,
+"z": 0.9,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-worm-R150": {
+"dx": 4.25,
+"dy": 7.36,
+"z": 0.9,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-worm-B": {
+"dx": 0.0,
+"dy": 8.5,
+"z": 0.9,
+"tz": 4.4,
+"lens": 45,
+"indoor": false
+},
+"CU-low-L90": {
+"dx": -8.5,
+"dy": -0.0,
+"z": 2.2,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-low-L75": {
+"dx": -8.21,
+"dy": -2.2,
+"z": 2.2,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-low-L60": {
+"dx": -7.36,
+"dy": -4.25,
+"z": 2.2,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-low-L45": {
+"dx": -6.01,
+"dy": -6.01,
+"z": 2.2,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-low-L30": {
+"dx": -4.25,
+"dy": -7.36,
+"z": 2.2,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-low-L15": {
+"dx": -2.2,
+"dy": -8.21,
+"z": 2.2,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-low-F": {
+"dx": 0.0,
+"dy": -8.5,
+"z": 2.2,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-low-R15": {
+"dx": 2.2,
+"dy": -8.21,
+"z": 2.2,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-low-R30": {
+"dx": 4.25,
+"dy": -7.36,
+"z": 2.2,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-low-R45": {
+"dx": 6.01,
+"dy": -6.01,
+"z": 2.2,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-low-R60": {
+"dx": 7.36,
+"dy": -4.25,
+"z": 2.2,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-low-R75": {
+"dx": 8.21,
+"dy": -2.2,
+"z": 2.2,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-low-R90": {
+"dx": 8.5,
+"dy": -0.0,
+"z": 2.2,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-low-L120": {
+"dx": -7.36,
+"dy": 4.25,
+"z": 2.2,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-low-L150": {
+"dx": -4.25,
+"dy": 7.36,
+"z": 2.2,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-low-R120": {
+"dx": 7.36,
+"dy": 4.25,
+"z": 2.2,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-low-R150": {
+"dx": 4.25,
+"dy": 7.36,
+"z": 2.2,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-low-B": {
+"dx": 0.0,
+"dy": 8.5,
+"z": 2.2,
+"tz": 4.4,
+"lens": 45,
+"indoor": false
+},
+"CU-eye-L90": {
+"dx": -8.5,
+"dy": -0.0,
+"z": 4.4,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-eye-L75": {
+"dx": -8.21,
+"dy": -2.2,
+"z": 4.4,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-eye-L60": {
+"dx": -7.36,
+"dy": -4.25,
+"z": 4.4,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-eye-L45": {
+"dx": -6.01,
+"dy": -6.01,
+"z": 4.4,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-eye-L30": {
+"dx": -4.25,
+"dy": -7.36,
+"z": 4.4,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-eye-L15": {
+"dx": -2.2,
+"dy": -8.21,
+"z": 4.4,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-eye-F": {
+"dx": 0.0,
+"dy": -8.5,
+"z": 4.4,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-eye-R15": {
+"dx": 2.2,
+"dy": -8.21,
+"z": 4.4,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-eye-R30": {
+"dx": 4.25,
+"dy": -7.36,
+"z": 4.4,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-eye-R45": {
+"dx": 6.01,
+"dy": -6.01,
+"z": 4.4,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-eye-R60": {
+"dx": 7.36,
+"dy": -4.25,
+"z": 4.4,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-eye-R75": {
+"dx": 8.21,
+"dy": -2.2,
+"z": 4.4,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-eye-R90": {
+"dx": 8.5,
+"dy": -0.0,
+"z": 4.4,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-eye-L120": {
+"dx": -7.36,
+"dy": 4.25,
+"z": 4.4,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-eye-L150": {
+"dx": -4.25,
+"dy": 7.36,
+"z": 4.4,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-eye-R120": {
+"dx": 7.36,
+"dy": 4.25,
+"z": 4.4,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-eye-R150": {
+"dx": 4.25,
+"dy": 7.36,
+"z": 4.4,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-eye-B": {
+"dx": 0.0,
+"dy": 8.5,
+"z": 4.4,
+"tz": 4.4,
+"lens": 45,
+"indoor": false
+},
+"CU-high-L90": {
+"dx": -8.5,
+"dy": -0.0,
+"z": 8.23,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-high-L75": {
+"dx": -8.21,
+"dy": -2.2,
+"z": 8.23,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-high-L60": {
+"dx": -7.36,
+"dy": -4.25,
+"z": 8.23,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-high-L45": {
+"dx": -6.01,
+"dy": -6.01,
+"z": 8.23,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-high-L30": {
+"dx": -4.25,
+"dy": -7.36,
+"z": 8.23,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-high-L15": {
+"dx": -2.2,
+"dy": -8.21,
+"z": 8.23,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-high-F": {
+"dx": 0.0,
+"dy": -8.5,
+"z": 8.23,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-high-R15": {
+"dx": 2.2,
+"dy": -8.21,
+"z": 8.23,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-high-R30": {
+"dx": 4.25,
+"dy": -7.36,
+"z": 8.23,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-high-R45": {
+"dx": 6.01,
+"dy": -6.01,
+"z": 8.23,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-high-R60": {
+"dx": 7.36,
+"dy": -4.25,
+"z": 8.23,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-high-R75": {
+"dx": 8.21,
+"dy": -2.2,
+"z": 8.23,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-high-R90": {
+"dx": 8.5,
+"dy": -0.0,
+"z": 8.23,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-high-L120": {
+"dx": -7.36,
+"dy": 4.25,
+"z": 8.23,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-high-L150": {
+"dx": -4.25,
+"dy": 7.36,
+"z": 8.23,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-high-R120": {
+"dx": 7.36,
+"dy": 4.25,
+"z": 8.23,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-high-R150": {
+"dx": 4.25,
+"dy": 7.36,
+"z": 8.23,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-high-B": {
+"dx": 0.0,
+"dy": 8.5,
+"z": 8.23,
+"tz": 4.4,
+"lens": 45,
+"indoor": false
+},
+"CU-bird-L90": {
+"dx": -3.83,
+"dy": -0.0,
+"z": 12.05,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-bird-L75": {
+"dx": -3.69,
+"dy": -0.99,
+"z": 12.05,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-bird-L60": {
+"dx": -3.31,
+"dy": -1.91,
+"z": 12.05,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-bird-L45": {
+"dx": -2.7,
+"dy": -2.7,
+"z": 12.05,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-bird-L30": {
+"dx": -1.91,
+"dy": -3.31,
+"z": 12.05,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-bird-L15": {
+"dx": -0.99,
+"dy": -3.69,
+"z": 12.05,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-bird-F": {
+"dx": 0.0,
+"dy": -3.83,
+"z": 12.05,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-bird-R15": {
+"dx": 0.99,
+"dy": -3.69,
+"z": 12.05,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-bird-R30": {
+"dx": 1.91,
+"dy": -3.31,
+"z": 12.05,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-bird-R45": {
+"dx": 2.7,
+"dy": -2.7,
+"z": 12.05,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-bird-R60": {
+"dx": 3.31,
+"dy": -1.91,
+"z": 12.05,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-bird-R75": {
+"dx": 3.69,
+"dy": -0.99,
+"z": 12.05,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-bird-R90": {
+"dx": 3.83,
+"dy": -0.0,
+"z": 12.05,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-bird-L120": {
+"dx": -3.31,
+"dy": 1.91,
+"z": 12.05,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-bird-L150": {
+"dx": -1.91,
+"dy": 3.31,
+"z": 12.05,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-bird-R120": {
+"dx": 3.31,
+"dy": 1.91,
+"z": 12.05,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-bird-R150": {
+"dx": 1.91,
+"dy": 3.31,
+"z": 12.05,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"CU-bird-B": {
+"dx": 0.0,
+"dy": 3.83,
+"z": 12.05,
+"tz": 4.4,
+"lens": 45,
+"indoor": true
+},
+"MCU-worm-L90": {
+"dx": -10.5,
+"dy": -0.0,
+"z": 0.9,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-worm-L75": {
+"dx": -10.14,
+"dy": -2.72,
+"z": 0.9,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-worm-L60": {
+"dx": -9.09,
+"dy": -5.25,
+"z": 0.9,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-worm-L45": {
+"dx": -7.42,
+"dy": -7.42,
+"z": 0.9,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-worm-L30": {
+"dx": -5.25,
+"dy": -9.09,
+"z": 0.9,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-worm-L15": {
+"dx": -2.72,
+"dy": -10.14,
+"z": 0.9,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-worm-F": {
+"dx": 0.0,
+"dy": -10.5,
+"z": 0.9,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-worm-R15": {
+"dx": 2.72,
+"dy": -10.14,
+"z": 0.9,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-worm-R30": {
+"dx": 5.25,
+"dy": -9.09,
+"z": 0.9,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-worm-R45": {
+"dx": 7.42,
+"dy": -7.42,
+"z": 0.9,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-worm-R60": {
+"dx": 9.09,
+"dy": -5.25,
+"z": 0.9,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-worm-R75": {
+"dx": 10.14,
+"dy": -2.72,
+"z": 0.9,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-worm-R90": {
+"dx": 10.5,
+"dy": -0.0,
+"z": 0.9,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-worm-L120": {
+"dx": -9.09,
+"dy": 5.25,
+"z": 0.9,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-worm-L150": {
+"dx": -5.25,
+"dy": 9.09,
+"z": 0.9,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-worm-R120": {
+"dx": 9.09,
+"dy": 5.25,
+"z": 0.9,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-worm-R150": {
+"dx": 5.25,
+"dy": 9.09,
+"z": 0.9,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-worm-B": {
+"dx": 0.0,
+"dy": 10.5,
+"z": 0.9,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-low-L90": {
+"dx": -10.5,
+"dy": -0.0,
+"z": 2.2,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-low-L75": {
+"dx": -10.14,
+"dy": -2.72,
+"z": 2.2,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-low-L60": {
+"dx": -9.09,
+"dy": -5.25,
+"z": 2.2,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-low-L45": {
+"dx": -7.42,
+"dy": -7.42,
+"z": 2.2,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-low-L30": {
+"dx": -5.25,
+"dy": -9.09,
+"z": 2.2,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-low-L15": {
+"dx": -2.72,
+"dy": -10.14,
+"z": 2.2,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-low-F": {
+"dx": 0.0,
+"dy": -10.5,
+"z": 2.2,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-low-R15": {
+"dx": 2.72,
+"dy": -10.14,
+"z": 2.2,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-low-R30": {
+"dx": 5.25,
+"dy": -9.09,
+"z": 2.2,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-low-R45": {
+"dx": 7.42,
+"dy": -7.42,
+"z": 2.2,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-low-R60": {
+"dx": 9.09,
+"dy": -5.25,
+"z": 2.2,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-low-R75": {
+"dx": 10.14,
+"dy": -2.72,
+"z": 2.2,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-low-R90": {
+"dx": 10.5,
+"dy": -0.0,
+"z": 2.2,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-low-L120": {
+"dx": -9.09,
+"dy": 5.25,
+"z": 2.2,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-low-L150": {
+"dx": -5.25,
+"dy": 9.09,
+"z": 2.2,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-low-R120": {
+"dx": 9.09,
+"dy": 5.25,
+"z": 2.2,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-low-R150": {
+"dx": 5.25,
+"dy": 9.09,
+"z": 2.2,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-low-B": {
+"dx": 0.0,
+"dy": 10.5,
+"z": 2.2,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-eye-L90": {
+"dx": -10.5,
+"dy": -0.0,
+"z": 4.0,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-eye-L75": {
+"dx": -10.14,
+"dy": -2.72,
+"z": 4.0,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-eye-L60": {
+"dx": -9.09,
+"dy": -5.25,
+"z": 4.0,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-eye-L45": {
+"dx": -7.42,
+"dy": -7.42,
+"z": 4.0,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-eye-L30": {
+"dx": -5.25,
+"dy": -9.09,
+"z": 4.0,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-eye-L15": {
+"dx": -2.72,
+"dy": -10.14,
+"z": 4.0,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-eye-F": {
+"dx": 0.0,
+"dy": -10.5,
+"z": 4.0,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-eye-R15": {
+"dx": 2.72,
+"dy": -10.14,
+"z": 4.0,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-eye-R30": {
+"dx": 5.25,
+"dy": -9.09,
+"z": 4.0,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-eye-R45": {
+"dx": 7.42,
+"dy": -7.42,
+"z": 4.0,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-eye-R60": {
+"dx": 9.09,
+"dy": -5.25,
+"z": 4.0,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-eye-R75": {
+"dx": 10.14,
+"dy": -2.72,
+"z": 4.0,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-eye-R90": {
+"dx": 10.5,
+"dy": -0.0,
+"z": 4.0,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-eye-L120": {
+"dx": -9.09,
+"dy": 5.25,
+"z": 4.0,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-eye-L150": {
+"dx": -5.25,
+"dy": 9.09,
+"z": 4.0,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-eye-R120": {
+"dx": 9.09,
+"dy": 5.25,
+"z": 4.0,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-eye-R150": {
+"dx": 5.25,
+"dy": 9.09,
+"z": 4.0,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-eye-B": {
+"dx": 0.0,
+"dy": 10.5,
+"z": 4.0,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-high-L90": {
+"dx": -10.5,
+"dy": -0.0,
+"z": 8.73,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-high-L75": {
+"dx": -10.14,
+"dy": -2.72,
+"z": 8.73,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-high-L60": {
+"dx": -9.09,
+"dy": -5.25,
+"z": 8.73,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-high-L45": {
+"dx": -7.42,
+"dy": -7.42,
+"z": 8.73,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-high-L30": {
+"dx": -5.25,
+"dy": -9.09,
+"z": 8.73,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-high-L15": {
+"dx": -2.72,
+"dy": -10.14,
+"z": 8.73,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-high-F": {
+"dx": 0.0,
+"dy": -10.5,
+"z": 8.73,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-high-R15": {
+"dx": 2.72,
+"dy": -10.14,
+"z": 8.73,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-high-R30": {
+"dx": 5.25,
+"dy": -9.09,
+"z": 8.73,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-high-R45": {
+"dx": 7.42,
+"dy": -7.42,
+"z": 8.73,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-high-R60": {
+"dx": 9.09,
+"dy": -5.25,
+"z": 8.73,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-high-R75": {
+"dx": 10.14,
+"dy": -2.72,
+"z": 8.73,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-high-R90": {
+"dx": 10.5,
+"dy": -0.0,
+"z": 8.73,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-high-L120": {
+"dx": -9.09,
+"dy": 5.25,
+"z": 8.73,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-high-L150": {
+"dx": -5.25,
+"dy": 9.09,
+"z": 8.73,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-high-R120": {
+"dx": 9.09,
+"dy": 5.25,
+"z": 8.73,
+"tz": 4.0,
+"lens": 40,
+"indoor": true
+},
+"MCU-high-R150": {
+"dx": 5.25,
+"dy": 9.09,
+"z": 8.73,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-high-B": {
+"dx": 0.0,
+"dy": 10.5,
+"z": 8.73,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-bird-L90": {
+"dx": -4.73,
+"dy": -0.0,
+"z": 13.45,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-bird-L75": {
+"dx": -4.56,
+"dy": -1.22,
+"z": 13.45,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-bird-L60": {
+"dx": -4.09,
+"dy": -2.36,
+"z": 13.45,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-bird-L45": {
+"dx": -3.34,
+"dy": -3.34,
+"z": 13.45,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-bird-L30": {
+"dx": -2.36,
+"dy": -4.09,
+"z": 13.45,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-bird-L15": {
+"dx": -1.22,
+"dy": -4.56,
+"z": 13.45,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-bird-F": {
+"dx": 0.0,
+"dy": -4.73,
+"z": 13.45,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-bird-R15": {
+"dx": 1.22,
+"dy": -4.56,
+"z": 13.45,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-bird-R30": {
+"dx": 2.36,
+"dy": -4.09,
+"z": 13.45,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-bird-R45": {
+"dx": 3.34,
+"dy": -3.34,
+"z": 13.45,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-bird-R60": {
+"dx": 4.09,
+"dy": -2.36,
+"z": 13.45,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-bird-R75": {
+"dx": 4.56,
+"dy": -1.22,
+"z": 13.45,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-bird-R90": {
+"dx": 4.73,
+"dy": -0.0,
+"z": 13.45,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-bird-L120": {
+"dx": -4.09,
+"dy": 2.36,
+"z": 13.45,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-bird-L150": {
+"dx": -2.36,
+"dy": 4.09,
+"z": 13.45,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-bird-R120": {
+"dx": 4.09,
+"dy": 2.36,
+"z": 13.45,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-bird-R150": {
+"dx": 2.36,
+"dy": 4.09,
+"z": 13.45,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MCU-bird-B": {
+"dx": 0.0,
+"dy": 4.73,
+"z": 13.45,
+"tz": 4.0,
+"lens": 40,
+"indoor": false
+},
+"MS-worm-L90": {
+"dx": -12.5,
+"dy": -0.0,
+"z": 0.9,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-worm-L75": {
+"dx": -12.07,
+"dy": -3.24,
+"z": 0.9,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-worm-L60": {
+"dx": -10.83,
+"dy": -6.25,
+"z": 0.9,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-worm-L45": {
+"dx": -8.84,
+"dy": -8.84,
+"z": 0.9,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-worm-L30": {
+"dx": -6.25,
+"dy": -10.83,
+"z": 0.9,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-worm-L15": {
+"dx": -3.24,
+"dy": -12.07,
+"z": 0.9,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-worm-F": {
+"dx": 0.0,
+"dy": -12.5,
+"z": 0.9,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-worm-R15": {
+"dx": 3.24,
+"dy": -12.07,
+"z": 0.9,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-worm-R30": {
+"dx": 6.25,
+"dy": -10.83,
+"z": 0.9,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-worm-R45": {
+"dx": 8.84,
+"dy": -8.84,
+"z": 0.9,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-worm-R60": {
+"dx": 10.83,
+"dy": -6.25,
+"z": 0.9,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-worm-R75": {
+"dx": 12.07,
+"dy": -3.24,
+"z": 0.9,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-worm-R90": {
+"dx": 12.5,
+"dy": -0.0,
+"z": 0.9,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-worm-L120": {
+"dx": -10.83,
+"dy": 6.25,
+"z": 0.9,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-worm-L150": {
+"dx": -6.25,
+"dy": 10.83,
+"z": 0.9,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-worm-R120": {
+"dx": 10.83,
+"dy": 6.25,
+"z": 0.9,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-worm-R150": {
+"dx": 6.25,
+"dy": 10.83,
+"z": 0.9,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-worm-B": {
+"dx": 0.0,
+"dy": 12.5,
+"z": 0.9,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-low-L90": {
+"dx": -12.5,
+"dy": -0.0,
+"z": 2.2,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-low-L75": {
+"dx": -12.07,
+"dy": -3.24,
+"z": 2.2,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-low-L60": {
+"dx": -10.83,
+"dy": -6.25,
+"z": 2.2,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-low-L45": {
+"dx": -8.84,
+"dy": -8.84,
+"z": 2.2,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-low-L30": {
+"dx": -6.25,
+"dy": -10.83,
+"z": 2.2,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-low-L15": {
+"dx": -3.24,
+"dy": -12.07,
+"z": 2.2,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-low-F": {
+"dx": 0.0,
+"dy": -12.5,
+"z": 2.2,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-low-R15": {
+"dx": 3.24,
+"dy": -12.07,
+"z": 2.2,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-low-R30": {
+"dx": 6.25,
+"dy": -10.83,
+"z": 2.2,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-low-R45": {
+"dx": 8.84,
+"dy": -8.84,
+"z": 2.2,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-low-R60": {
+"dx": 10.83,
+"dy": -6.25,
+"z": 2.2,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-low-R75": {
+"dx": 12.07,
+"dy": -3.24,
+"z": 2.2,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-low-R90": {
+"dx": 12.5,
+"dy": -0.0,
+"z": 2.2,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-low-L120": {
+"dx": -10.83,
+"dy": 6.25,
+"z": 2.2,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-low-L150": {
+"dx": -6.25,
+"dy": 10.83,
+"z": 2.2,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-low-R120": {
+"dx": 10.83,
+"dy": 6.25,
+"z": 2.2,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-low-R150": {
+"dx": 6.25,
+"dy": 10.83,
+"z": 2.2,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-low-B": {
+"dx": 0.0,
+"dy": 12.5,
+"z": 2.2,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-eye-L90": {
+"dx": -12.5,
+"dy": -0.0,
+"z": 3.6,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-eye-L75": {
+"dx": -12.07,
+"dy": -3.24,
+"z": 3.6,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-eye-L60": {
+"dx": -10.83,
+"dy": -6.25,
+"z": 3.6,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-eye-L45": {
+"dx": -8.84,
+"dy": -8.84,
+"z": 3.6,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-eye-L30": {
+"dx": -6.25,
+"dy": -10.83,
+"z": 3.6,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-eye-L15": {
+"dx": -3.24,
+"dy": -12.07,
+"z": 3.6,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-eye-F": {
+"dx": 0.0,
+"dy": -12.5,
+"z": 3.6,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-eye-R15": {
+"dx": 3.24,
+"dy": -12.07,
+"z": 3.6,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-eye-R30": {
+"dx": 6.25,
+"dy": -10.83,
+"z": 3.6,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-eye-R45": {
+"dx": 8.84,
+"dy": -8.84,
+"z": 3.6,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-eye-R60": {
+"dx": 10.83,
+"dy": -6.25,
+"z": 3.6,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-eye-R75": {
+"dx": 12.07,
+"dy": -3.24,
+"z": 3.6,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-eye-R90": {
+"dx": 12.5,
+"dy": -0.0,
+"z": 3.6,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-eye-L120": {
+"dx": -10.83,
+"dy": 6.25,
+"z": 3.6,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-eye-L150": {
+"dx": -6.25,
+"dy": 10.83,
+"z": 3.6,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-eye-R120": {
+"dx": 10.83,
+"dy": 6.25,
+"z": 3.6,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-eye-R150": {
+"dx": 6.25,
+"dy": 10.83,
+"z": 3.6,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-eye-B": {
+"dx": 0.0,
+"dy": 12.5,
+"z": 3.6,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-high-L90": {
+"dx": -12.5,
+"dy": -0.0,
+"z": 9.22,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-high-L75": {
+"dx": -12.07,
+"dy": -3.24,
+"z": 9.22,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-high-L60": {
+"dx": -10.83,
+"dy": -6.25,
+"z": 9.22,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-high-L45": {
+"dx": -8.84,
+"dy": -8.84,
+"z": 9.22,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-high-L30": {
+"dx": -6.25,
+"dy": -10.83,
+"z": 9.22,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-high-L15": {
+"dx": -3.24,
+"dy": -12.07,
+"z": 9.22,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-high-F": {
+"dx": 0.0,
+"dy": -12.5,
+"z": 9.22,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-high-R15": {
+"dx": 3.24,
+"dy": -12.07,
+"z": 9.22,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-high-R30": {
+"dx": 6.25,
+"dy": -10.83,
+"z": 9.22,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-high-R45": {
+"dx": 8.84,
+"dy": -8.84,
+"z": 9.22,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-high-R60": {
+"dx": 10.83,
+"dy": -6.25,
+"z": 9.22,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-high-R75": {
+"dx": 12.07,
+"dy": -3.24,
+"z": 9.22,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-high-R90": {
+"dx": 12.5,
+"dy": -0.0,
+"z": 9.22,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-high-L120": {
+"dx": -10.83,
+"dy": 6.25,
+"z": 9.22,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-high-L150": {
+"dx": -6.25,
+"dy": 10.83,
+"z": 9.22,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-high-R120": {
+"dx": 10.83,
+"dy": 6.25,
+"z": 9.22,
+"tz": 3.6,
+"lens": 35,
+"indoor": true
+},
+"MS-high-R150": {
+"dx": 6.25,
+"dy": 10.83,
+"z": 9.22,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-high-B": {
+"dx": 0.0,
+"dy": 12.5,
+"z": 9.22,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-bird-L90": {
+"dx": -5.62,
+"dy": -0.0,
+"z": 14.85,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-bird-L75": {
+"dx": -5.43,
+"dy": -1.46,
+"z": 14.85,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-bird-L60": {
+"dx": -4.87,
+"dy": -2.81,
+"z": 14.85,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-bird-L45": {
+"dx": -3.98,
+"dy": -3.98,
+"z": 14.85,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-bird-L30": {
+"dx": -2.81,
+"dy": -4.87,
+"z": 14.85,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-bird-L15": {
+"dx": -1.46,
+"dy": -5.43,
+"z": 14.85,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-bird-F": {
+"dx": 0.0,
+"dy": -5.62,
+"z": 14.85,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-bird-R15": {
+"dx": 1.46,
+"dy": -5.43,
+"z": 14.85,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-bird-R30": {
+"dx": 2.81,
+"dy": -4.87,
+"z": 14.85,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-bird-R45": {
+"dx": 3.98,
+"dy": -3.98,
+"z": 14.85,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-bird-R60": {
+"dx": 4.87,
+"dy": -2.81,
+"z": 14.85,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-bird-R75": {
+"dx": 5.43,
+"dy": -1.46,
+"z": 14.85,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-bird-R90": {
+"dx": 5.62,
+"dy": -0.0,
+"z": 14.85,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-bird-L120": {
+"dx": -4.87,
+"dy": 2.81,
+"z": 14.85,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-bird-L150": {
+"dx": -2.81,
+"dy": 4.87,
+"z": 14.85,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-bird-R120": {
+"dx": 4.87,
+"dy": 2.81,
+"z": 14.85,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-bird-R150": {
+"dx": 2.81,
+"dy": 4.87,
+"z": 14.85,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"MS-bird-B": {
+"dx": 0.0,
+"dy": 5.62,
+"z": 14.85,
+"tz": 3.6,
+"lens": 35,
+"indoor": false
+},
+"FS-worm-L90": {
+"dx": -16.0,
+"dy": -0.0,
+"z": 0.9,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-worm-L75": {
+"dx": -15.45,
+"dy": -4.14,
+"z": 0.9,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-worm-L60": {
+"dx": -13.86,
+"dy": -8.0,
+"z": 0.9,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-worm-L45": {
+"dx": -11.31,
+"dy": -11.31,
+"z": 0.9,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-worm-L30": {
+"dx": -8.0,
+"dy": -13.86,
+"z": 0.9,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-worm-L15": {
+"dx": -4.14,
+"dy": -15.45,
+"z": 0.9,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-worm-F": {
+"dx": 0.0,
+"dy": -16.0,
+"z": 0.9,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-worm-R15": {
+"dx": 4.14,
+"dy": -15.45,
+"z": 0.9,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-worm-R30": {
+"dx": 8.0,
+"dy": -13.86,
+"z": 0.9,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-worm-R45": {
+"dx": 11.31,
+"dy": -11.31,
+"z": 0.9,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-worm-R60": {
+"dx": 13.86,
+"dy": -8.0,
+"z": 0.9,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-worm-R75": {
+"dx": 15.45,
+"dy": -4.14,
+"z": 0.9,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-worm-R90": {
+"dx": 16.0,
+"dy": -0.0,
+"z": 0.9,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-worm-L120": {
+"dx": -13.86,
+"dy": 8.0,
+"z": 0.9,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-worm-L150": {
+"dx": -8.0,
+"dy": 13.86,
+"z": 0.9,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-worm-R120": {
+"dx": 13.86,
+"dy": 8.0,
+"z": 0.9,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-worm-R150": {
+"dx": 8.0,
+"dy": 13.86,
+"z": 0.9,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-worm-B": {
+"dx": 0.0,
+"dy": 16.0,
+"z": 0.9,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-low-L90": {
+"dx": -16.0,
+"dy": -0.0,
+"z": 2.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-low-L75": {
+"dx": -15.45,
+"dy": -4.14,
+"z": 2.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-low-L60": {
+"dx": -13.86,
+"dy": -8.0,
+"z": 2.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-low-L45": {
+"dx": -11.31,
+"dy": -11.31,
+"z": 2.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-low-L30": {
+"dx": -8.0,
+"dy": -13.86,
+"z": 2.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-low-L15": {
+"dx": -4.14,
+"dy": -15.45,
+"z": 2.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-low-F": {
+"dx": 0.0,
+"dy": -16.0,
+"z": 2.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-low-R15": {
+"dx": 4.14,
+"dy": -15.45,
+"z": 2.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-low-R30": {
+"dx": 8.0,
+"dy": -13.86,
+"z": 2.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-low-R45": {
+"dx": 11.31,
+"dy": -11.31,
+"z": 2.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-low-R60": {
+"dx": 13.86,
+"dy": -8.0,
+"z": 2.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-low-R75": {
+"dx": 15.45,
+"dy": -4.14,
+"z": 2.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-low-R90": {
+"dx": 16.0,
+"dy": -0.0,
+"z": 2.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-low-L120": {
+"dx": -13.86,
+"dy": 8.0,
+"z": 2.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-low-L150": {
+"dx": -8.0,
+"dy": 13.86,
+"z": 2.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-low-R120": {
+"dx": 13.86,
+"dy": 8.0,
+"z": 2.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-low-R150": {
+"dx": 8.0,
+"dy": 13.86,
+"z": 2.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-low-B": {
+"dx": 0.0,
+"dy": 16.0,
+"z": 2.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-eye-L90": {
+"dx": -16.0,
+"dy": -0.0,
+"z": 3.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-eye-L75": {
+"dx": -15.45,
+"dy": -4.14,
+"z": 3.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-eye-L60": {
+"dx": -13.86,
+"dy": -8.0,
+"z": 3.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-eye-L45": {
+"dx": -11.31,
+"dy": -11.31,
+"z": 3.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-eye-L30": {
+"dx": -8.0,
+"dy": -13.86,
+"z": 3.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-eye-L15": {
+"dx": -4.14,
+"dy": -15.45,
+"z": 3.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-eye-F": {
+"dx": 0.0,
+"dy": -16.0,
+"z": 3.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-eye-R15": {
+"dx": 4.14,
+"dy": -15.45,
+"z": 3.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-eye-R30": {
+"dx": 8.0,
+"dy": -13.86,
+"z": 3.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-eye-R45": {
+"dx": 11.31,
+"dy": -11.31,
+"z": 3.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-eye-R60": {
+"dx": 13.86,
+"dy": -8.0,
+"z": 3.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-eye-R75": {
+"dx": 15.45,
+"dy": -4.14,
+"z": 3.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-eye-R90": {
+"dx": 16.0,
+"dy": -0.0,
+"z": 3.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-eye-L120": {
+"dx": -13.86,
+"dy": 8.0,
+"z": 3.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-eye-L150": {
+"dx": -8.0,
+"dy": 13.86,
+"z": 3.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-eye-R120": {
+"dx": 13.86,
+"dy": 8.0,
+"z": 3.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-eye-R150": {
+"dx": 8.0,
+"dy": 13.86,
+"z": 3.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-eye-B": {
+"dx": 0.0,
+"dy": 16.0,
+"z": 3.2,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-high-L90": {
+"dx": -16.0,
+"dy": -0.0,
+"z": 10.4,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-high-L75": {
+"dx": -15.45,
+"dy": -4.14,
+"z": 10.4,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-high-L60": {
+"dx": -13.86,
+"dy": -8.0,
+"z": 10.4,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-high-L45": {
+"dx": -11.31,
+"dy": -11.31,
+"z": 10.4,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-high-L30": {
+"dx": -8.0,
+"dy": -13.86,
+"z": 10.4,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-high-L15": {
+"dx": -4.14,
+"dy": -15.45,
+"z": 10.4,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-high-F": {
+"dx": 0.0,
+"dy": -16.0,
+"z": 10.4,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-high-R15": {
+"dx": 4.14,
+"dy": -15.45,
+"z": 10.4,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-high-R30": {
+"dx": 8.0,
+"dy": -13.86,
+"z": 10.4,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-high-R45": {
+"dx": 11.31,
+"dy": -11.31,
+"z": 10.4,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-high-R60": {
+"dx": 13.86,
+"dy": -8.0,
+"z": 10.4,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-high-R75": {
+"dx": 15.45,
+"dy": -4.14,
+"z": 10.4,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-high-R90": {
+"dx": 16.0,
+"dy": -0.0,
+"z": 10.4,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-high-L120": {
+"dx": -13.86,
+"dy": 8.0,
+"z": 10.4,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-high-L150": {
+"dx": -8.0,
+"dy": 13.86,
+"z": 10.4,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-high-R120": {
+"dx": 13.86,
+"dy": 8.0,
+"z": 10.4,
+"tz": 3.2,
+"lens": 30,
+"indoor": true
+},
+"FS-high-R150": {
+"dx": 8.0,
+"dy": 13.86,
+"z": 10.4,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-high-B": {
+"dx": 0.0,
+"dy": 16.0,
+"z": 10.4,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-bird-L90": {
+"dx": -7.2,
+"dy": -0.0,
+"z": 17.6,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-bird-L75": {
+"dx": -6.95,
+"dy": -1.86,
+"z": 17.6,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-bird-L60": {
+"dx": -6.24,
+"dy": -3.6,
+"z": 17.6,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-bird-L45": {
+"dx": -5.09,
+"dy": -5.09,
+"z": 17.6,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-bird-L30": {
+"dx": -3.6,
+"dy": -6.24,
+"z": 17.6,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-bird-L15": {
+"dx": -1.86,
+"dy": -6.95,
+"z": 17.6,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-bird-F": {
+"dx": 0.0,
+"dy": -7.2,
+"z": 17.6,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-bird-R15": {
+"dx": 1.86,
+"dy": -6.95,
+"z": 17.6,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-bird-R30": {
+"dx": 3.6,
+"dy": -6.24,
+"z": 17.6,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-bird-R45": {
+"dx": 5.09,
+"dy": -5.09,
+"z": 17.6,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-bird-R60": {
+"dx": 6.24,
+"dy": -3.6,
+"z": 17.6,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-bird-R75": {
+"dx": 6.95,
+"dy": -1.86,
+"z": 17.6,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-bird-R90": {
+"dx": 7.2,
+"dy": -0.0,
+"z": 17.6,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-bird-L120": {
+"dx": -6.24,
+"dy": 3.6,
+"z": 17.6,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-bird-L150": {
+"dx": -3.6,
+"dy": 6.24,
+"z": 17.6,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-bird-R120": {
+"dx": 6.24,
+"dy": 3.6,
+"z": 17.6,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-bird-R150": {
+"dx": 3.6,
+"dy": 6.24,
+"z": 17.6,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"FS-bird-B": {
+"dx": 0.0,
+"dy": 7.2,
+"z": 17.6,
+"tz": 3.2,
+"lens": 30,
+"indoor": false
+},
+"WS-worm-L90": {
+"dx": -21.0,
+"dy": -0.0,
+"z": 0.9,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-worm-L75": {
+"dx": -20.28,
+"dy": -5.44,
+"z": 0.9,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-worm-L60": {
+"dx": -18.19,
+"dy": -10.5,
+"z": 0.9,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-worm-L45": {
+"dx": -14.85,
+"dy": -14.85,
+"z": 0.9,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-worm-L30": {
+"dx": -10.5,
+"dy": -18.19,
+"z": 0.9,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-worm-L15": {
+"dx": -5.44,
+"dy": -20.28,
+"z": 0.9,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-worm-F": {
+"dx": 0.0,
+"dy": -21.0,
+"z": 0.9,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-worm-R15": {
+"dx": 5.44,
+"dy": -20.28,
+"z": 0.9,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-worm-R30": {
+"dx": 10.5,
+"dy": -18.19,
+"z": 0.9,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-worm-R45": {
+"dx": 14.85,
+"dy": -14.85,
+"z": 0.9,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-worm-R60": {
+"dx": 18.19,
+"dy": -10.5,
+"z": 0.9,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-worm-R75": {
+"dx": 20.28,
+"dy": -5.44,
+"z": 0.9,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-worm-R90": {
+"dx": 21.0,
+"dy": -0.0,
+"z": 0.9,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-low-L90": {
+"dx": -21.0,
+"dy": -0.0,
+"z": 2.2,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-low-L75": {
+"dx": -20.28,
+"dy": -5.44,
+"z": 2.2,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-low-L60": {
+"dx": -18.19,
+"dy": -10.5,
+"z": 2.2,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-low-L45": {
+"dx": -14.85,
+"dy": -14.85,
+"z": 2.2,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-low-L30": {
+"dx": -10.5,
+"dy": -18.19,
+"z": 2.2,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-low-L15": {
+"dx": -5.44,
+"dy": -20.28,
+"z": 2.2,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-low-F": {
+"dx": 0.0,
+"dy": -21.0,
+"z": 2.2,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-low-R15": {
+"dx": 5.44,
+"dy": -20.28,
+"z": 2.2,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-low-R30": {
+"dx": 10.5,
+"dy": -18.19,
+"z": 2.2,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-low-R45": {
+"dx": 14.85,
+"dy": -14.85,
+"z": 2.2,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-low-R60": {
+"dx": 18.19,
+"dy": -10.5,
+"z": 2.2,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-low-R75": {
+"dx": 20.28,
+"dy": -5.44,
+"z": 2.2,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-low-R90": {
+"dx": 21.0,
+"dy": -0.0,
+"z": 2.2,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-eye-L90": {
+"dx": -21.0,
+"dy": -0.0,
+"z": 3.4,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-eye-L75": {
+"dx": -20.28,
+"dy": -5.44,
+"z": 3.4,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-eye-L60": {
+"dx": -18.19,
+"dy": -10.5,
+"z": 3.4,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-eye-L45": {
+"dx": -14.85,
+"dy": -14.85,
+"z": 3.4,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-eye-L30": {
+"dx": -10.5,
+"dy": -18.19,
+"z": 3.4,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-eye-L15": {
+"dx": -5.44,
+"dy": -20.28,
+"z": 3.4,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-eye-F": {
+"dx": 0.0,
+"dy": -21.0,
+"z": 3.4,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-eye-R15": {
+"dx": 5.44,
+"dy": -20.28,
+"z": 3.4,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-eye-R30": {
+"dx": 10.5,
+"dy": -18.19,
+"z": 3.4,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-eye-R45": {
+"dx": 14.85,
+"dy": -14.85,
+"z": 3.4,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-eye-R60": {
+"dx": 18.19,
+"dy": -10.5,
+"z": 3.4,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-eye-R75": {
+"dx": 20.28,
+"dy": -5.44,
+"z": 3.4,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-eye-R90": {
+"dx": 21.0,
+"dy": -0.0,
+"z": 3.4,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-high-L90": {
+"dx": -21.0,
+"dy": -0.0,
+"z": 12.85,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-high-L75": {
+"dx": -20.28,
+"dy": -5.44,
+"z": 12.85,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-high-L60": {
+"dx": -18.19,
+"dy": -10.5,
+"z": 12.85,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-high-L45": {
+"dx": -14.85,
+"dy": -14.85,
+"z": 12.85,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-high-L30": {
+"dx": -10.5,
+"dy": -18.19,
+"z": 12.85,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-high-L15": {
+"dx": -5.44,
+"dy": -20.28,
+"z": 12.85,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-high-F": {
+"dx": 0.0,
+"dy": -21.0,
+"z": 12.85,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-high-R15": {
+"dx": 5.44,
+"dy": -20.28,
+"z": 12.85,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-high-R30": {
+"dx": 10.5,
+"dy": -18.19,
+"z": 12.85,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-high-R45": {
+"dx": 14.85,
+"dy": -14.85,
+"z": 12.85,
+"tz": 3.4,
+"lens": 28,
+"indoor": true
+},
+"WS-high-R60": {
+"dx": 18.19,
+"dy": -10.5,
+"z": 12.85,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-high-R75": {
+"dx": 20.28,
+"dy": -5.44,
+"z": 12.85,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-high-R90": {
+"dx": 21.0,
+"dy": -0.0,
+"z": 12.85,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-bird-L90": {
+"dx": -9.45,
+"dy": -0.0,
+"z": 22.3,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-bird-L75": {
+"dx": -9.13,
+"dy": -2.45,
+"z": 22.3,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-bird-L60": {
+"dx": -8.18,
+"dy": -4.73,
+"z": 22.3,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-bird-L45": {
+"dx": -6.68,
+"dy": -6.68,
+"z": 22.3,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-bird-L30": {
+"dx": -4.72,
+"dy": -8.18,
+"z": 22.3,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-bird-L15": {
+"dx": -2.45,
+"dy": -9.13,
+"z": 22.3,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-bird-F": {
+"dx": 0.0,
+"dy": -9.45,
+"z": 22.3,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-bird-R15": {
+"dx": 2.45,
+"dy": -9.13,
+"z": 22.3,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-bird-R30": {
+"dx": 4.72,
+"dy": -8.18,
+"z": 22.3,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-bird-R45": {
+"dx": 6.68,
+"dy": -6.68,
+"z": 22.3,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-bird-R60": {
+"dx": 8.18,
+"dy": -4.73,
+"z": 22.3,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-bird-R75": {
+"dx": 9.13,
+"dy": -2.45,
+"z": 22.3,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"WS-bird-R90": {
+"dx": 9.45,
+"dy": -0.0,
+"z": 22.3,
+"tz": 3.4,
+"lens": 28,
+"indoor": false
+},
+"EWS-worm-L90": {
+"dx": -28.0,
+"dy": -0.0,
+"z": 0.9,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-worm-L75": {
+"dx": -27.05,
+"dy": -7.25,
+"z": 0.9,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-worm-L60": {
+"dx": -24.25,
+"dy": -14.0,
+"z": 0.9,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-worm-L45": {
+"dx": -19.8,
+"dy": -19.8,
+"z": 0.9,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-worm-L30": {
+"dx": -14.0,
+"dy": -24.25,
+"z": 0.9,
+"tz": 3.6,
+"lens": 24,
+"indoor": true
+},
+"EWS-worm-L15": {
+"dx": -7.25,
+"dy": -27.05,
+"z": 0.9,
+"tz": 3.6,
+"lens": 24,
+"indoor": true
+},
+"EWS-worm-F": {
+"dx": 0.0,
+"dy": -28.0,
+"z": 0.9,
+"tz": 3.6,
+"lens": 24,
+"indoor": true
+},
+"EWS-worm-R15": {
+"dx": 7.25,
+"dy": -27.05,
+"z": 0.9,
+"tz": 3.6,
+"lens": 24,
+"indoor": true
+},
+"EWS-worm-R30": {
+"dx": 14.0,
+"dy": -24.25,
+"z": 0.9,
+"tz": 3.6,
+"lens": 24,
+"indoor": true
+},
+"EWS-worm-R45": {
+"dx": 19.8,
+"dy": -19.8,
+"z": 0.9,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-worm-R60": {
+"dx": 24.25,
+"dy": -14.0,
+"z": 0.9,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-worm-R75": {
+"dx": 27.05,
+"dy": -7.25,
+"z": 0.9,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-worm-R90": {
+"dx": 28.0,
+"dy": -0.0,
+"z": 0.9,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-low-L90": {
+"dx": -28.0,
+"dy": -0.0,
+"z": 2.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-low-L75": {
+"dx": -27.05,
+"dy": -7.25,
+"z": 2.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-low-L60": {
+"dx": -24.25,
+"dy": -14.0,
+"z": 2.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-low-L45": {
+"dx": -19.8,
+"dy": -19.8,
+"z": 2.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-low-L30": {
+"dx": -14.0,
+"dy": -24.25,
+"z": 2.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": true
+},
+"EWS-low-L15": {
+"dx": -7.25,
+"dy": -27.05,
+"z": 2.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": true
+},
+"EWS-low-F": {
+"dx": 0.0,
+"dy": -28.0,
+"z": 2.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": true
+},
+"EWS-low-R15": {
+"dx": 7.25,
+"dy": -27.05,
+"z": 2.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": true
+},
+"EWS-low-R30": {
+"dx": 14.0,
+"dy": -24.25,
+"z": 2.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": true
+},
+"EWS-low-R45": {
+"dx": 19.8,
+"dy": -19.8,
+"z": 2.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-low-R60": {
+"dx": 24.25,
+"dy": -14.0,
+"z": 2.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-low-R75": {
+"dx": 27.05,
+"dy": -7.25,
+"z": 2.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-low-R90": {
+"dx": 28.0,
+"dy": -0.0,
+"z": 2.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-eye-L90": {
+"dx": -28.0,
+"dy": -0.0,
+"z": 3.6,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-eye-L75": {
+"dx": -27.05,
+"dy": -7.25,
+"z": 3.6,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-eye-L60": {
+"dx": -24.25,
+"dy": -14.0,
+"z": 3.6,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-eye-L45": {
+"dx": -19.8,
+"dy": -19.8,
+"z": 3.6,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-eye-L30": {
+"dx": -14.0,
+"dy": -24.25,
+"z": 3.6,
+"tz": 3.6,
+"lens": 24,
+"indoor": true
+},
+"EWS-eye-L15": {
+"dx": -7.25,
+"dy": -27.05,
+"z": 3.6,
+"tz": 3.6,
+"lens": 24,
+"indoor": true
+},
+"EWS-eye-F": {
+"dx": 0.0,
+"dy": -28.0,
+"z": 3.6,
+"tz": 3.6,
+"lens": 24,
+"indoor": true
+},
+"EWS-eye-R15": {
+"dx": 7.25,
+"dy": -27.05,
+"z": 3.6,
+"tz": 3.6,
+"lens": 24,
+"indoor": true
+},
+"EWS-eye-R30": {
+"dx": 14.0,
+"dy": -24.25,
+"z": 3.6,
+"tz": 3.6,
+"lens": 24,
+"indoor": true
+},
+"EWS-eye-R45": {
+"dx": 19.8,
+"dy": -19.8,
+"z": 3.6,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-eye-R60": {
+"dx": 24.25,
+"dy": -14.0,
+"z": 3.6,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-eye-R75": {
+"dx": 27.05,
+"dy": -7.25,
+"z": 3.6,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-eye-R90": {
+"dx": 28.0,
+"dy": -0.0,
+"z": 3.6,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-high-L90": {
+"dx": -28.0,
+"dy": -0.0,
+"z": 16.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-high-L75": {
+"dx": -27.05,
+"dy": -7.25,
+"z": 16.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-high-L60": {
+"dx": -24.25,
+"dy": -14.0,
+"z": 16.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-high-L45": {
+"dx": -19.8,
+"dy": -19.8,
+"z": 16.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-high-L30": {
+"dx": -14.0,
+"dy": -24.25,
+"z": 16.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-high-L15": {
+"dx": -7.25,
+"dy": -27.05,
+"z": 16.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-high-F": {
+"dx": 0.0,
+"dy": -28.0,
+"z": 16.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-high-R15": {
+"dx": 7.25,
+"dy": -27.05,
+"z": 16.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-high-R30": {
+"dx": 14.0,
+"dy": -24.25,
+"z": 16.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-high-R45": {
+"dx": 19.8,
+"dy": -19.8,
+"z": 16.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-high-R60": {
+"dx": 24.25,
+"dy": -14.0,
+"z": 16.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-high-R75": {
+"dx": 27.05,
+"dy": -7.25,
+"z": 16.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-high-R90": {
+"dx": 28.0,
+"dy": -0.0,
+"z": 16.2,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-bird-L90": {
+"dx": -12.6,
+"dy": -0.0,
+"z": 28.8,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-bird-L75": {
+"dx": -12.17,
+"dy": -3.26,
+"z": 28.8,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-bird-L60": {
+"dx": -10.91,
+"dy": -6.3,
+"z": 28.8,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-bird-L45": {
+"dx": -8.91,
+"dy": -8.91,
+"z": 28.8,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-bird-L30": {
+"dx": -6.3,
+"dy": -10.91,
+"z": 28.8,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-bird-L15": {
+"dx": -3.26,
+"dy": -12.17,
+"z": 28.8,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-bird-F": {
+"dx": 0.0,
+"dy": -12.6,
+"z": 28.8,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-bird-R15": {
+"dx": 3.26,
+"dy": -12.17,
+"z": 28.8,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-bird-R30": {
+"dx": 6.3,
+"dy": -10.91,
+"z": 28.8,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-bird-R45": {
+"dx": 8.91,
+"dy": -8.91,
+"z": 28.8,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-bird-R60": {
+"dx": 10.91,
+"dy": -6.3,
+"z": 28.8,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-bird-R75": {
+"dx": 12.17,
+"dy": -3.26,
+"z": 28.8,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"EWS-bird-R90": {
+"dx": 12.6,
+"dy": -0.0,
+"z": 28.8,
+"tz": 3.6,
+"lens": 24,
+"indoor": false
+},
+"OTS-wide-low-L": {
+"dx": -8.6,
+"dy": -2.4,
+"z": 4.4,
+"tz": 4.4,
+"lens": 32,
+"indoor": true
+},
+"OTS-mid-low-L": {
+"dx": -10.1,
+"dy": -2.4,
+"z": 4.4,
+"tz": 4.4,
+"lens": 42,
+"indoor": true
+},
+"OTS-tight-low-L": {
+"dx": -11.6,
+"dy": -2.4,
+"z": 4.4,
+"tz": 4.4,
+"lens": 55,
+"indoor": true
+},
+"OTS-wide-eye-L": {
+"dx": -8.6,
+"dy": -2.4,
+"z": 5.8,
+"tz": 4.4,
+"lens": 32,
+"indoor": true
+},
+"OTS-mid-eye-L": {
+"dx": -10.1,
+"dy": -2.4,
+"z": 5.8,
+"tz": 4.4,
+"lens": 42,
+"indoor": true
+},
+"OTS-tight-eye-L": {
+"dx": -11.6,
+"dy": -2.4,
+"z": 5.8,
+"tz": 4.4,
+"lens": 55,
+"indoor": true
+},
+"OTS-wide-high-L": {
+"dx": -8.6,
+"dy": -2.4,
+"z": 7.6,
+"tz": 4.4,
+"lens": 32,
+"indoor": true
+},
+"OTS-mid-high-L": {
+"dx": -10.1,
+"dy": -2.4,
+"z": 7.6,
+"tz": 4.4,
+"lens": 42,
+"indoor": true
+},
+"OTS-tight-high-L": {
+"dx": -11.6,
+"dy": -2.4,
+"z": 7.6,
+"tz": 4.4,
+"lens": 55,
+"indoor": true
+},
+"OTS-wide-low-R": {
+"dx": 8.6,
+"dy": -2.4,
+"z": 4.4,
+"tz": 4.4,
+"lens": 32,
+"indoor": true
+},
+"OTS-mid-low-R": {
+"dx": 10.1,
+"dy": -2.4,
+"z": 4.4,
+"tz": 4.4,
+"lens": 42,
+"indoor": true
+},
+"OTS-tight-low-R": {
+"dx": 11.6,
+"dy": -2.4,
+"z": 4.4,
+"tz": 4.4,
+"lens": 55,
+"indoor": true
+},
+"OTS-wide-eye-R": {
+"dx": 8.6,
+"dy": -2.4,
+"z": 5.8,
+"tz": 4.4,
+"lens": 32,
+"indoor": true
+},
+"OTS-mid-eye-R": {
+"dx": 10.1,
+"dy": -2.4,
+"z": 5.8,
+"tz": 4.4,
+"lens": 42,
+"indoor": true
+},
+"OTS-tight-eye-R": {
+"dx": 11.6,
+"dy": -2.4,
+"z": 5.8,
+"tz": 4.4,
+"lens": 55,
+"indoor": true
+},
+"OTS-wide-high-R": {
+"dx": 8.6,
+"dy": -2.4,
+"z": 7.6,
+"tz": 4.4,
+"lens": 32,
+"indoor": true
+},
+"OTS-mid-high-R": {
+"dx": 10.1,
+"dy": -2.4,
+"z": 7.6,
+"tz": 4.4,
+"lens": 42,
+"indoor": true
+},
+"OTS-tight-high-R": {
+"dx": 11.6,
+"dy": -2.4,
+"z": 7.6,
+"tz": 4.4,
+"lens": 55,
+"indoor": true
+}
+}

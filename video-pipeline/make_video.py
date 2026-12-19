@@ -251,7 +251,9 @@ class Comp:
     def encode(self, a, b, out):
         p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                               '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
-        for f in range(a, b): p.stdin.write(bytes(self.frame(f / FPS).get_data()))
+        for f in range(a, b):
+            sf = self.frame(f / FPS); sf.flush()  # keep the surface alive while copying (avoids a cairocffi segfault)
+            p.stdin.write(bytes(sf.get_data()))
         p.stdin.close(); return p.wait()
 
 def render(story_path, work, out):

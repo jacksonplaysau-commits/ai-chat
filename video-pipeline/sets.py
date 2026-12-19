@@ -130,6 +130,8 @@ def set_treehouse(night):
 
 
 SETS = dict(street=set_street, school=set_school, cafe=set_cafe, bedroom=set_bedroom, mirror=set_mirror, field=set_field, treehouse=set_treehouse)
+from places import PLACES
+SETS.update(PLACES)
 OUTFITS = dict(ME=ME, LEO=LEO, JAY=JAY, COOL0=COOL[0], COOL1=COOL[1], **{f"CROWD{i}": c for i, c in enumerate(CR)})
 
 def outfit(o):
@@ -145,7 +147,11 @@ def build(shot, path, res, samples):
         r, _ = avatar(c["key"], c.get("x", 0), c.get("y", 0), c.get("rz", 0), outfit(c["outfit"]),
                       c.get("face", "neutral"), c.get("pose", "idle"), c.get("z", 0))
         roots[c["key"]] = r
-    cl, ct, lens = shot["cam"]
+    cs = shot["cam"]
+    if isinstance(cs, dict):
+        from angles import cam_for
+        cs = cam_for(cs)
+    cl, ct, lens = cs
     cam = camera(cl, ct, lens)
     s = bpy.context.scene
     s.render.resolution_x, s.render.resolution_y = res
