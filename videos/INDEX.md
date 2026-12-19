@@ -151,7 +151,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 015 — laugh-timer
 - file: videos/015-laugh-timer.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/015-laugh-timer.mp4)
-- status: ready to publish
+- status: scheduled https://www.youtube.com/watch?v=m09xF8zyaA8 (goes public Sun 27 Dec 17:00 Tokyo, via vidIQ)
 - length: 2:21
 - title: In this town, a timer shows when you'll laugh next… mine says 7 days 😐 #shorts
 - description: Comedy show, or help your best friend search all night? 🌧️ Everyone's timer says seconds. Mine said seven days. And the answer was hiding under my bed. #inthistown #storytime #animation #shorts
