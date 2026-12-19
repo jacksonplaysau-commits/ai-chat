@@ -73,7 +73,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 007 — secret-count
 - file: videos/007-secret-count.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/007-secret-count.mp4)
-- status: scheduled https://www.youtube.com/watch?v=IcmHPh0bbw8 (goes public Sat 19 Dec 17:00 Tokyo, via vidIQ)
+- status: published https://www.youtube.com/watch?v=IcmHPh0bbw8
 - length: 2:26
 - title: In this town, a number shows how many secrets you keep… 🤫 #shorts
 - description: Would YOU have peeked? 👀 One day, everyone's secret number went up by one. Everyone except me. #inthistown #storytime #animation #shorts
@@ -142,7 +142,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 014 — lucky-number
 - file: videos/014-lucky-number.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/014-lucky-number.mp4)
-- status: ready to publish
+- status: scheduled https://www.youtube.com/watch?v=K4gWK8TlhQA (goes public Sat 26 Dec 17:00 Tokyo, via Windsor.ai)
 - length: 2:21
 - title: In this town, a number shows how lucky you are… mine says 1 🍀 #shorts
 - description: Keep the prize, or give it to your best friend? 🎟️ Leo's number always says ten. Mine has said one for a whole year. #inthistown #storytime #animation #shorts
