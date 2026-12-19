@@ -10,13 +10,13 @@
   "012": 35,
   "013": 35
  },
- "updated": "2026-12-19T09:53:14+09:00",
+ "updated": "2026-12-19T10:00:35+09:00",
  "run": "2026-12-19",
  "current": {
   "id": "014",
   "title": "Lucky number",
   "stage": "rendering shots",
-  "done": 8,
+  "done": 15,
   "total": 35
  }
 }
