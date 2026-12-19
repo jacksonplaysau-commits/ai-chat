@@ -12,13 +12,13 @@
   "014": 35,
   "015": 35
  },
- "updated": "2026-12-19T10:50:06+09:00",
+ "updated": "2026-12-19T10:58:37+09:00",
  "run": "2026-12-19",
  "current": {
   "id": "016",
   "title": "Wish count",
   "stage": "rendering shots",
-  "done": 16,
+  "done": 31,
   "total": 36
  }
 }
