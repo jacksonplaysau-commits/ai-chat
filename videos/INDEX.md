@@ -19,6 +19,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 13. Number over your head = how many people are secretly copying you (mine jumped from 0 to 1 — it was Jayden, the coolest kid with 40 copiers, since the Monday I told him to stop teasing Leo; I kept his secret by wearing matching hoodies; now I copy his laugh, so his says 1)
 14. Number over your head = how lucky you are (mine 1 for a year, Leo always 10; I won the raffle and gave Leo the space-museum trip; walking home in the rain I noticed good things and hit 10 — it counts the good things you notice)
 15. Timer over your head counts down to your next laugh (mine said 7 days, Leo's always 0; Leo's dog Biscuit ran away; I skipped the comedy show to search; Biscuit was living under MY bed eating my snacks, following Leo's smell — I laughed for real and both timers hit 0 together)
+16. Number over your head = wishes left, everyone gets 3 (mine 0 though I never wished; Leo's kept dropping on my lucky days; old video: at three I spent all 3 wishes on crying little Leo — the thief was me; Leo used his on me back, and his last wish gave me one)
 
 ## 001 — friend-number
 - file: videos/001-friend-number.mp4
@@ -156,3 +157,12 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 - description: Comedy show, or help your best friend search all night? 🌧️ Everyone's timer says seconds. Mine said seven days. And the answer was hiding under my bed. #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, mystery, best friends, dog
 - pinned comment: Comedy show or search all night? Which would YOU pick? 👇 I'm replying to everyone today.
+
+## 016 — wish-count
+- file: videos/016-wish-count.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/016-wish-count.mp4)
+- status: ready to publish
+- length: 2:19
+- title: In this town, everyone gets 3 wishes… mine says 0 ✨ #shorts
+- description: What would YOU wish for with your last wish? ✨ Everyone gets three wishes. I never made one. So who used mine? #inthistown #storytime #animation #shorts
+- tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, wishes, best friends
+- pinned comment: What would YOU wish for with your last wish? ✨ 👇 I'm replying to everyone today.

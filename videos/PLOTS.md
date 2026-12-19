@@ -2,6 +2,11 @@
 
 Short plot of every video, newest first. Full scripts are in `video-pipeline/stories/`.
 
+## 016 Wish count
+**In this town, everyone gets three wishes and a number shows how many are left. Mine says 0, and I've never made a wish.**
+So someone stole them. Suspect one, Jayden (used all his on pizza at six). Suspect two, the old wishing well (a duck stares back). Then the narrator notices Leo's number dropping: to 2 the day their lost cat came home, to 1 the day they won the spelling bee (they can't even spell "spelling"). Mom digs out an old video: the narrator at three in a sandbox next to a tiny spiky-haired boy crying over a broken sandcastle. Little Leo.
+**Twist:** little narrator wished his castle back, that he'd stop crying, and that he'd be their best friend forever: 3, 2, 1, 0. The thief was the narrator, and every wish came true. Leo already knew and had been spending his wishes on the narrator ("Seemed fair"). **Choice:** the narrator begs Leo to use his last wish on himself. Leo whispers it, and the narrator's number goes 0 → 1: he wished them a wish back. They already know who it's for.
+
 ## 015 Laugh timer
 **In this town, a timer above your head shows when you'll laugh next. Mine said seven days.**
 Leo's always says zero (he laughs at spoons). He takes it personally: a whoopee cushion, a banana costume, Jayden's famous duck joke. Nothing, and fake laughs make the timer flash FAKE. Meanwhile tiny muddy footprints appear on the narrator's carpet and snacks keep vanishing (little brother blames a ghost). On day four Leo's timer jumps to match the narrator's: his dog Biscuit has run away. **Choice: the big comedy show (last chance to beat the timer) or search for Biscuit all night?** The narrator gives the ticket to Jayden and searches with Leo for days.
