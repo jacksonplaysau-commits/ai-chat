@@ -13,12 +13,12 @@
   "015": 35,
   "016": 36
  },
- "updated": "2026-12-19T11:02:47+09:00",
+ "updated": "2026-12-19T11:09:58+09:00",
  "run": "2026-12-19",
  "current": {
   "id": "016",
   "title": "Wish count",
-  "stage": "compositing",
+  "stage": "done",
   "done": 36,
   "total": 36
  }
