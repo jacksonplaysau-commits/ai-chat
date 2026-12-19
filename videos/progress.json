@@ -10,13 +10,13 @@
   "012": 35,
   "013": 35
  },
- "updated": "2026-12-18T11:57:32+09:00",
- "run": "2026-12-18",
+ "updated": "2026-12-19T09:39:10+09:00",
+ "run": "2026-12-19",
  "current": {
-  "id": "013",
-  "title": "Copy count",
-  "stage": "done",
-  "done": 35,
+  "id": "014",
+  "title": "Lucky number",
+  "stage": "writing story",
+  "done": 0,
   "total": 35
  }
 }
