@@ -2,6 +2,11 @@
 
 Short plot of every video, newest first. Full scripts are in `video-pipeline/stories/`.
 
+## 014 Lucky number
+**In this town, a number above your head shows how lucky you are. Mine has said 1 for a whole year.**
+Leo's always says 10. The narrator's toast falls butter side down, a bird picks their head, and copying Leo (same breakfast, same shoes, even his lucky orange socks) changes nothing. The class raffle's prize is a trip to the space museum, which Leo has dreamed of since he was four. The narrator follows Leo with a notebook: he stares at dinosaur clouds, thanks the lunch lady for soggy fries, cheers at puddles. "That's not luck, that's just weird." Then the narrator's ticket wins, and Leo's number drops to 2. **Choice: keep the trip or give it to Leo?** They give it away.
+**Twist:** walking home in the rain, the narrator starts noticing things (a heart-shaped puddle, a rocket cloud, hot soup) and the number climbs to **10**. It never counted luck. It counts the good things you notice. Leo comes back with a tiny rocket for the narrator.
+
 ## 010 Feel age
 **In this town, a number above your head shows your age. Mine says 80. I'm eleven.**
 Everyone in class is 11, so they call the narrator "Grandpa". Honestly, the narrator acts like one: in bed at eight, worrying about tests weeks early, skipping the summer fair to study. Then their real grandpa (75) comes to stay, and *his* number says **11**. He climbs treehouses, races Jayden and eats ice cream for breakfast. One night he explains it: the number shows how old you *feel*. The night before the big test is the last night of the fair. **Choice: study or go?** The narrator goes, screams on the biggest ride, and the number drops: 80… 50… 20… **11**.

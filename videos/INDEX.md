@@ -17,6 +17,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 11. Number over your head counts down to the best day of your life (mine said 1 — tomorrow; water park closed, rain; I picked Leo's leaky treehouse over Jayden's pool party; Leo's number had said 1 all week too — his best day was the day someone picked him)
 12. Number over your head counts every time you've been brave (mine 0 because I'm never scared; it only counts if you're scared first; I sang at the talent show for Leo when he lost his voice; Leo's 847 = every day he walked past the big dog to visit me)
 13. Number over your head = how many people are secretly copying you (mine jumped from 0 to 1 — it was Jayden, the coolest kid with 40 copiers, since the Monday I told him to stop teasing Leo; I kept his secret by wearing matching hoodies; now I copy his laugh, so his says 1)
+14. Number over your head = how lucky you are (mine 1 for a year, Leo always 10; I won the raffle and gave Leo the space-museum trip; walking home in the rain I noticed good things and hit 10 — it counts the good things you notice)
 
 ## 001 — friend-number
 - file: videos/001-friend-number.mp4
@@ -136,3 +137,12 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 - description: Tell the whole school, or keep his secret? 🤫 My number was zero my whole life. Then on Monday, somebody started copying me. #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, mystery, copycat
 - pinned comment: Did you guess who it was before the reveal? 👀 Tell or keep the secret? 👇 I'm replying to everyone today.
+
+## 014 — lucky-number
+- file: videos/014-lucky-number.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/014-lucky-number.mp4)
+- status: ready to publish
+- length: 2:21
+- title: In this town, a number shows how lucky you are… mine says 1 🍀 #shorts
+- description: Keep the prize, or give it to your best friend? 🎟️ Leo's number always says ten. Mine has said one for a whole year. #inthistown #storytime #animation #shorts
+- tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, lucky, best friends
+- pinned comment: Keep the trip or give it to Leo? What would YOU do? 👇 I'm replying to everyone today.
