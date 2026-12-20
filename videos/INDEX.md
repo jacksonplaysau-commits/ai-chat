@@ -85,7 +85,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 008 — sorry-counter
 - file: videos/008-sorry-counter.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/008-sorry-counter.mp4)
-- status: scheduled https://www.youtube.com/watch?v=q0KQqIL3Dso (goes public Sun 20 Dec 17:00 Tokyo, via Windsor.ai)
+- status: published https://www.youtube.com/watch?v=q0KQqIL3Dso
 - duplicate: https://www.youtube.com/watch?v=wzaD82oTr5g was also uploaded via vidIQ on 17 Dec 17:11 Tokyo by mistake — Jackson to delete it in YouTube Studio
 - length: 2:21
 - title: In this town, a number counts every sorry you say… 😶 #shorts
@@ -172,7 +172,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 017 — candle-at-nine
 - file: videos/017-candle-at-nine.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/017-candle-at-nine.mp4)
-- status: ready to publish
+- status: scheduled https://www.youtube.com/watch?v=7VNKXt8ApIc (goes public Tue 29 Dec 17:00 Tokyo, via Windsor.ai)
 - length: 2:18
 - title: In this town, a candle shows who misses you… mine: 100 🕯️ #shorts
 - description: Would YOU have called, or just written a letter? 🕯️ Everyone's candle glows a little. Mine blazes every night at exactly nine o'clock. #inthistown #storytime #animation #shorts
