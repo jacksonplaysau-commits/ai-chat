@@ -11,15 +11,16 @@
   "013": 35,
   "014": 35,
   "015": 35,
-  "016": 36
+  "016": 36,
+  "017": 36
  },
- "updated": "2026-12-20T10:08:03+09:00",
+ "updated": "2026-12-20T10:18:00+09:00",
  "run": "2026-12-20",
  "current": {
   "id": "017",
   "title": "Candle at nine",
-  "stage": "rendering shots",
-  "done": 22,
+  "stage": "compositing",
+  "done": 36,
   "total": 36
  }
 }
