@@ -14,13 +14,13 @@
   "016": 36,
   "017": 36
  },
- "updated": "2026-12-20T10:18:00+09:00",
+ "updated": "2026-12-20T10:28:22+09:00",
  "run": "2026-12-20",
  "current": {
-  "id": "017",
-  "title": "Candle at nine",
-  "stage": "compositing",
-  "done": 36,
+  "id": "018",
+  "title": "Sneeze bar",
+  "stage": "rendering shots",
+  "done": 15,
   "total": 36
  }
 }
