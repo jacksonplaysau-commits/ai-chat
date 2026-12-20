@@ -16,12 +16,12 @@
   "018": 36,
   "019": 36
  },
- "updated": "2026-12-20T11:04:01+09:00",
+ "updated": "2026-12-20T11:11:08+09:00",
  "run": "2026-12-20",
  "current": {
   "id": "019",
   "title": "Three seventeen",
-  "stage": "compositing",
+  "stage": "done",
   "done": 36,
   "total": 36
  }
