@@ -190,7 +190,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 019 — three-seventeen
 - file: videos/019-three-seventeen.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/019-three-seventeen.mp4)
-- status: ready to publish
+- status: scheduled https://www.youtube.com/watch?v=TZ_vEttDgQM (goes public Thu 31 Dec 17:00 Tokyo, via vidIQ)
 - length: 2:19
 - title: In this town, every clock stopped at 3:17… even mine ⏰ #shorts
 - description: Would YOU have rung the bell? 🔔 Everyone has a clock above their head. Today every single one froze at 3:17. #inthistown #storytime #animation #shorts
