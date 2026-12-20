@@ -181,7 +181,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 018 — sneeze-bar
 - file: videos/018-sneeze-bar.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/018-sneeze-bar.mp4)
-- status: ready to publish
+- status: scheduled https://www.youtube.com/watch?v=rQ1pvewIGqY (goes public Wed 30 Dec 17:00 Tokyo, via vidIQ)
 - length: 2:20
 - title: In this town, you can see a sneeze coming… except mine 🤧 #shorts
 - description: Stay silent and safe, or help him? 🤧 In the middle of a silent test, my whole class hit 99%. Mine stayed at 2%. #inthistown #storytime #animation #shorts
