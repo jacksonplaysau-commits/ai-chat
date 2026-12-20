@@ -22,6 +22,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 16. Number over your head = wishes left, everyone gets 3 (mine 0 though I never wished; Leo's kept dropping on my lucky days; old video: at three I spent all 3 wishes on crying little Leo — the thief was me; Leo used his on me back, and his last wish gave me one)
 17. Candle above your head glows brighter the more someone misses you (mine blazes 100 every night at 9 — Grandpa across the ocean lights a candle at breakfast; I called instead of writing; twist: his candle blazes too — Mom reads his letters every night at nine)
 18. Percent over your head = how close you are to sneezing (mine stuck at 2%, 'the Statue'; whole class hit 99% in the silent test, one sound = everyone fails; my 3 fixes made it worse; teacher Mr. Pell was at 99% too — I counted him down with my pencil, he sneezed first and took the fail himself; my bar finally moved to 3%)
+19. Clock over your head shows your own time (mine 7:30, breakfast; one day every clock in town froze at 3:17; Mrs. Abbot from the bakery gave me the old clock tower key; Leo and I rang the bell when the whole town waited and every clock ticked again; twist: now only MY clock says 3:17 — tomorrow — and the note's back says 'Your turn now'; Part 2 hook)
 
 ## 001 — friend-number
 - file: videos/001-friend-number.mp4
@@ -186,3 +187,12 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 - description: Stay silent and safe, or help him? 🤧 In the middle of a silent test, my whole class hit 99%. Mine stayed at 2%. #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, sneeze, school, funny
 - pinned comment: Stay silent and safe, or help Mr. Pell? What would YOU do? 🤧 👇 I'm replying to everyone today.
+
+## 019 — three-seventeen
+- file: videos/019-three-seventeen.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/019-three-seventeen.mp4)
+- status: ready to publish
+- length: 2:20
+- title: In this town, every clock stopped at 3:17… even mine ⏰ #shorts
+- description: Would YOU have rung the bell? 🔔 Everyone has a clock above their head. Today every single one froze at 3:17. #inthistown #storytime #animation #shorts
+- tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, mystery, clock tower
+- pinned comment: Would YOU have rung the bell? And what happens at 3:17 tomorrow? 🔔 👇 I'm replying to everyone today.
