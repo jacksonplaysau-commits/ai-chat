@@ -20,6 +20,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 14. Number over your head = how lucky you are (mine 1 for a year, Leo always 10; I won the raffle and gave Leo the space-museum trip; walking home in the rain I noticed good things and hit 10 — it counts the good things you notice)
 15. Timer over your head counts down to your next laugh (mine said 7 days, Leo's always 0; Leo's dog Biscuit ran away; I skipped the comedy show to search; Biscuit was living under MY bed eating my snacks, following Leo's smell — I laughed for real and both timers hit 0 together)
 16. Number over your head = wishes left, everyone gets 3 (mine 0 though I never wished; Leo's kept dropping on my lucky days; old video: at three I spent all 3 wishes on crying little Leo — the thief was me; Leo used his on me back, and his last wish gave me one)
+17. Candle above your head glows brighter the more someone misses you (mine blazes 100 every night at 9 — Grandpa across the ocean lights a candle at breakfast; I called instead of writing; twist: his candle blazes too — Mom reads his letters every night at nine)
 
 ## 001 — friend-number
 - file: videos/001-friend-number.mp4
@@ -166,3 +167,12 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 - description: What would YOU wish for with your last wish? ✨ Everyone gets three wishes. I never made one. So who used mine? #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, wishes, best friends
 - pinned comment: What would YOU wish for with your last wish? ✨ 👇 I'm replying to everyone today.
+
+## 017 — candle-at-nine
+- file: videos/017-candle-at-nine.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/017-candle-at-nine.mp4)
+- status: ready to publish
+- length: 2:18
+- title: In this town, a candle shows who misses you… mine: 100 🕯️ #shorts
+- description: Would YOU have called, or just written a letter? 🕯️ Everyone's candle glows a little. Mine blazes every night at exactly nine o'clock. #inthistown #storytime #animation #shorts
+- tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, grandpa, family
+- pinned comment: Call him or write a letter? What would YOU have done? 🕯️ 👇 I'm replying to everyone today.
