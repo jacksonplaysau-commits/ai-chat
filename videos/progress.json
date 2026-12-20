@@ -12,15 +12,16 @@
   "014": 35,
   "015": 35,
   "016": 36,
-  "017": 36
+  "017": 36,
+  "018": 36
  },
- "updated": "2026-12-20T10:37:47+09:00",
+ "updated": "2026-12-20T10:40:44+09:00",
  "run": "2026-12-20",
  "current": {
   "id": "018",
   "title": "Sneeze bar",
-  "stage": "rendering shots",
-  "done": 32,
+  "stage": "compositing",
+  "done": 36,
   "total": 36
  }
 }
