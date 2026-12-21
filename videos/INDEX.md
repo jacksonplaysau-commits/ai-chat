@@ -211,7 +211,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 021 — pancake-dream
 - file: videos/021-pancake-dream.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/021-pancake-dream.mp4)
-- status: ready to publish
+- status: scheduled https://www.youtube.com/watch?v=08w0x6ZfnuU (goes public Sat 02 Jan 17:00 Tokyo, via vidIQ)
 - length: 2:19
 - title: In this town, your dreams float above your head… 🥞 #shorts
 - description: Would YOU go and look? 🥞 My whole class woke up with the same word above their heads: PANCAKES. Everyone except me. #inthistown #storytime #animation #shorts
