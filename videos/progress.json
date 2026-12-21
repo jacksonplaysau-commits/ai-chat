@@ -18,13 +18,13 @@
   "020": 36,
   "021": 36
  },
- "updated": "2026-12-21T11:21:06+09:00",
+ "updated": "2026-12-21T11:21:17+09:00",
  "run": "2026-12-21",
  "current": {
-  "id": "021",
-  "title": "Pancake dream",
-  "stage": "compositing",
-  "done": 36,
+  "id": "022",
+  "title": "Paper boat",
+  "stage": "rendering shots",
+  "done": 0,
   "total": 36
  }
 }
