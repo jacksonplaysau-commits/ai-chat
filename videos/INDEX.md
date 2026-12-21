@@ -220,7 +220,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 022 — paper-boat
 - file: videos/022-paper-boat.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/022-paper-boat.mp4)
-- status: ready to publish
+- status: scheduled https://www.youtube.com/watch?v=YWivRlwlfmo (goes public Sun 03 Jan 17:00 Tokyo, via vidIQ)
 - length: 2:18
 - title: In this town, a paper boat shows what you're hiding… ⛵ #shorts
 - description: Keep asking, or give her space? ⛵ My best friend says she's fine. Every single day. But her boat is almost underwater. #inthistown #storytime #animation #shorts
