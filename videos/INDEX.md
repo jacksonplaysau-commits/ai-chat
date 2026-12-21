@@ -100,7 +100,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 009 — sleep-hours
 - file: videos/009-sleep-hours.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/009-sleep-hours.mp4)
-- status: scheduled https://www.youtube.com/watch?v=fPdNTY9Pp5E (goes public Mon 21 Dec 17:00 Tokyo, via vidIQ)
+- status: published https://www.youtube.com/watch?v=fPdNTY9Pp5E
 - length: 2:22
 - title: In this town, a number shows your sleep… mine says 2 😴 #shorts
 - description: Would YOU tell the town, or keep the legend alive? 🍪 I sleep eleven hours. My number says two. Every morning. #inthistown #storytime #animation #shorts
@@ -202,7 +202,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 020 — hidden-veggies
 - file: videos/020-hidden-veggies.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/020-hidden-veggies.mp4)
-- status: ready to publish
+- status: scheduled https://www.youtube.com/watch?v=MknDPAVbjzM (goes public Fri 01 Jan 17:00 Tokyo, via Windsor.ai)
 - length: 2:22
 - title: In this town, a number counts every veggie you hide… 🥦 #shorts
 - description: Own up, or blame the dog? 🥦 I've secretly hidden 312 vegetables. Tonight, my mum was finally going to look up. #inthistown #storytime #animation #shorts
