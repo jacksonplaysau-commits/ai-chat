@@ -134,6 +134,23 @@ class Comp:
         self.text(c, lab, 0, 1, 50, (1, 1, 1), tuple(v * 0.4 for v in col), 7, alpha=alpha)
         c.restore()
 
+    def boat(self, c, x, y, s, lev, t, scale=1, alpha=1):
+        """Paper boat in a little pool. lev 1 = floating high, 0 = completely under water."""
+        c.save(); c.translate(x, y - 30 * s); c.scale(s * scale, s * scale)
+        w, h, wl = 190, 170, 28 + math.sin(t * 2) * 2
+        self.rpath(c, -w / 2, -h / 2, w, h, 34); c.set_source_rgba(0.75, 0.9, 1, 0.55 * alpha); c.fill()
+        c.save(); self.rpath(c, -w / 2, -h / 2, w, h, 34); c.clip()
+        c.save(); c.translate(0, wl + 14 + (1 - lev) * 112 - 14 * lev); c.rotate(math.sin(t * 1.7) * 0.05)
+        def poly(pts, col):
+            c.move_to(*pts[0]); [c.line_to(*p) for p in pts[1:]]; c.close_path()
+            c.set_source_rgba(*col, alpha); c.fill_preserve(); c.set_source_rgba(0.2, 0.25, 0.4, alpha); c.set_line_width(4); c.set_line_join(self.cairo.LINE_JOIN_ROUND); c.stroke()
+        poly([(-34, -22), (0, -88), (0, -22)], (1, 1, 1)); poly([(34, -22), (0, -88), (0, -22)], (0.86, 0.9, 0.97))
+        poly([(-70, -34), (0, -14), (70, -34), (42, 20), (-42, 20)], (1, 1, 1)); c.restore()
+        c.move_to(-w / 2, h)
+        for i in range(21): px = -w / 2 + w * i / 20; c.line_to(px, wl + math.sin(px * 0.07 + t * 3) * 4)
+        c.line_to(w / 2, h); c.close_path(); c.set_source_rgba(0.1, 0.45, 0.9, 0.62 * alpha); c.fill(); c.restore()
+        self.rpath(c, -w / 2, -h / 2, w, h, 34); c.set_source_rgba(1, 1, 1, 0.95 * alpha); c.set_line_width(7); c.stroke(); c.restore()
+
     def badge_state(self, b, lt, dur, t):
         """b: {label, color, glow, anim, color2}. anim: none|pop|pulse|fade|dashed|flicker:A:B|count:A:B|change:A:B"""
         p = lambda a, z: ease((lt - a) / max(z - a, 1e-3))
@@ -207,6 +224,10 @@ class Comp:
         for key, b in shot.get("badges", {}).items():
             if key not in self.HEADS.get(str(i), {}): continue
             hx, hy, d = self.HEADS[str(i)][key]
+            if "boat" in b:  # {"boat": level} or {"boat": [from, to]}
+                a, z2 = b["boat"] if isinstance(b["boat"], list) else (b["boat"], b["boat"])
+                self.boat(c, W / 2 + ox + (hx - W / 2) * z, H / 2 + oy + (hy - H / 2) * z, max(0.75, min(1.7, 14 / d)) * z, lerp(a, z2, ease((lt - dur * 0.2) / (dur * 0.6))), t)
+                continue
             lab, col, glow, scale, alpha, dashed, shake = self.badge_state(b, lt, dur, t)
             bx = W / 2 + ox + (hx - W / 2) * z + (math.sin(t * 50) * 6 if shake else 0)
             by = H / 2 + oy + (hy - H / 2) * z + math.sin(t * 2.4 + hx) * 6

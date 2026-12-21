@@ -147,6 +147,9 @@ def build(shot, path, res, samples):
         r, _ = avatar(c["key"], c.get("x", 0), c.get("y", 0), c.get("rz", 0), outfit(c["outfit"]),
                       c.get("face", "neutral"), c.get("pose", "idle"), c.get("z", 0))
         roots[c["key"]] = r
+    if shot.get("props"):
+        import props; props.add(shot["props"])
+    tops = {c["key"]: c.get("badge_z", 6.1) for c in shot.get("chars", [])}  # badge_z: raise a badge (e.g. above a hat)
     cs = shot["cam"]
     if isinstance(cs, dict):
         from angles import cam_for
@@ -162,11 +165,11 @@ def build(shot, path, res, samples):
         prefs.compute_device_type = os.environ["GPU"]; prefs.get_devices()
         for d in prefs.devices: d.use = True
         s.cycles.device = 'GPU'
-    s.view_settings.view_transform = 'Standard'; s.view_settings.look = 'None'
+    s.view_settings.view_transform = 'Standard'; s.view_settings.look = 'None'; s.view_settings.exposure = shot.get("exposure", 0)  # e.g. -0.8 keeps outdoor colours from washing out
     bpy.context.view_layer.update()
     pos = {}
     for k, r in roots.items():
-        top = r.matrix_world @ Vector((0, 0, 6.1))
+        top = r.matrix_world @ Vector((0, 0, tops[k]))
         v = world_to_camera_view(s, cam, top)
         pos[k] = [v.x * 1080, (1 - v.y) * 1920, (cam.matrix_world.translation - top).length]
     s.render.filepath = path

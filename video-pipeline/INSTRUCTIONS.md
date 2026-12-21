@@ -79,6 +79,15 @@ Shot: `{"set", "args", "chars", "cam", "badges", optional "card", "ask" (comment
   character standing at x,y), or [[loc],[target],lens]: close-up [[±1,-8.5,4.4],[x,0,4.4],45]; two-shot [[0,-12,4],[0,0,3.6],40];
   cafe pair [[0,-12,6],[0,0,3.8],38]; wide [[0,-16,5],[0,0,3.6],32]
 
+- **Props, hats, paper boats, exposure** (added 21 Dec):
+  - shot `"props": [{"type":"dining","at":[0,0,0],"xs":[0]}]`: types in props.py (dining, plate, broccoli, pea, carrot,
+    cake, lamp, dog, pancakes, bell, paperboat, letter, cafe shop front, boxes, text, hat, tree, lighthouse).
+    `dining` puts a table in front of people seated at y 0.2, z 0.1 (pose sit). A held prop goes at about [1.5,-2.2,3.5] with pose point.
+  - outfit extras: `"locks":1` (long hair visible from the front), `"beanie":"e63946","beanie_h":1.7` (woolly hat).
+    char `"badge_z"` raises that character's badge (default 6.1; use 7.2+ to stagger wide word badges or clear a hat).
+  - badge `{"boat": level}` or `{"boat": [from, to]}` draws a paper boat in a pool (1 floats, 0 is under water).
+  - shot `"exposure"`: use -0.9 for street/playground/park/field/beach/funfair (they wash out at 0), about -1.7 for snowstreet.
+
 ## 3b. Shot bot: plan varied shots (REQUIRED before writing shots[])
 Old videos reuse the same 3 framings (two-shot and ±close-up) for most lines. Before writing shots[],
 plan them as a shot list (line → set, framing, angle, who, why) and follow these rules:

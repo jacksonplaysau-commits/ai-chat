@@ -1,0 +1,2261 @@
+{
+ "slug": "020-hidden-veggies",
+ "title": "In this town, a number counts every veggie you hide… 🥦 #shorts",
+ "description": "Own up, or blame the dog? 🥦\nI've secretly hidden 312 vegetables. Tonight, my mum was finally going to look up.\n\n#inthistown #storytime #animation #shorts",
+ "tags": [
+  "in this town",
+  "story time",
+  "animation",
+  "shorts",
+  "animated story",
+  "plot twist",
+  "blocky animation",
+  "vegetables",
+  "funny",
+  "family"
+ ],
+ "mood": "happy",
+ "outro": [
+  "OWN UP OR HIDE?",
+  "FOLLOW FOR MORE"
+ ],
+ "speed": 0.95,
+ "lines": [
+  "In this town, a number counts every vegetable you've secretly hidden.",
+  "Mine says three hundred and twelve. That's a school record.",
+  "And tonight, my mum was finally going to look up.",
+  "But the biggest number in town wasn't mine. It wasn't even close.",
+  "Peas under the plate. Carrots in my socks. One entire broccoli tree.",
+  "Mum never noticed. She's always too busy fixing her big woolly hat.",
+  "Then she said, \"Family dinner tonight. Phones away. Eyes up.\"",
+  "Eyes up? If she looked up, I'd eat sprouts until I'm forty.",
+  "I had one hour. So I made a plan.",
+  "Idea one. Hide the number under my winter hat.",
+  "The number just floated up and sat on top. Like a cherry.",
+  "Idea two. Stand under the big lamp, so it's too bright.",
+  "The lamp lit me up like a scoreboard. Three hundred and twelve!",
+  "Idea three. Eat vegetables really fast, so the number goes down.",
+  "I ate nine whole carrots. Nine! The number didn't move at all.",
+  "That's when I learned. It never goes down. It only goes up.",
+  "Then I panicked, and hid a pea. Three hundred and thirteen.",
+  "\"Dinner!\" Mum sat down. She smiled. And slowly, she looked up.",
+  "She stared at my number for a very long time.",
+  "I had one chance. Own up, or blame the dog.",
+  "I closed my eyes. \"It was me. All three hundred and thirteen.\"",
+  "Silence. No shouting. No lecture. Just a tiny little giggle.",
+  "I opened one eye. Mum was holding on to her hat. Tightly.",
+  "Wait. Why does Mum always wear that hat?",
+  "She sighed, and slowly pulled it off.",
+  "One thousand and forty. My own mum. One thousand and forty!",
+  "\"Your grandma cooked sprouts every Sunday,\" Mum whispered. \"I had big pockets.\"",
+  "We laughed so hard, the peas rolled right off the table.",
+  "Then the door opened. Grandma. With a cake. And a look.",
+  "She looked at Mum's number. She looked at mine. Nobody breathed.",
+  "\"Extra-thick wool. Hides everything,\" said Grandma. \"Who do you think knitted it?\"",
+  "And then, she took off her own hat.",
+  "Two thousand, five hundred and six. The queen of hidden vegetables.",
+  "Now, whoever hides the fewest vegetables gets the biggest slice of cake.",
+  "Grandma has never won. Not once. We think she's still hiding them.",
+  "But last Sunday, the dog walked in. Wearing a tiny woolly hat."
+ ],
+ "shots": [
+  {
+   "set": "kitchen",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0.2,
+     "rz": 0,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -9.6,
+     5.6
+    ],
+    [
+     0,
+     0,
+     4.5
+    ],
+    44
+   ],
+   "badges": {
+    "me": {
+     "label": "312",
+     "color": "green",
+     "anim": "count:0:312",
+     "glow": 0.5
+    }
+   },
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": [
+      0
+     ]
+    }
+   ],
+   "card": "312 VEGGIES"
+  },
+  {
+   "set": "school",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "c0",
+     "outfit": "CROWD0",
+     "x": -3.4,
+     "y": 0.6,
+     "rz": 25,
+     "face": "shock",
+     "pose": "point"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "hands_hips"
+    },
+    {
+     "key": "c3",
+     "outfit": "CROWD3",
+     "x": 3.4,
+     "y": 0.6,
+     "rz": -25,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -15,
+     2
+    ],
+    [
+     0,
+     0,
+     4.2
+    ],
+    36
+   ],
+   "badges": {
+    "c0": {
+     "label": "4",
+     "color": "grey",
+     "anim": "none",
+     "glow": 0
+    },
+    "me": {
+     "label": "312",
+     "color": "green",
+     "anim": "pulse",
+     "glow": 0
+    },
+    "c3": {
+     "label": "9",
+     "color": "grey",
+     "anim": "none",
+     "glow": 0
+    }
+   }
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.9,
+     "y": -0.5,
+     "rz": 20,
+     "face": "shock",
+     "pose": "idle"
+    },
+    {
+     "key": "mum",
+     "outfit": {
+      "shirt": "d81b60",
+      "pants": "37474f",
+      "hair": "6d4c41",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff",
+      "beanie": "e63946",
+      "beanie_h": 1.7
+     },
+     "x": 1.9,
+     "y": 0.5,
+     "rz": -10,
+     "face": "happy",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -14,
+     5.2
+    ],
+    [
+     0,
+     0,
+     3.9
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "label": "312",
+     "color": "green",
+     "anim": "none",
+     "glow": 0
+    }
+   }
+  },
+  {
+   "set": "street",
+   "args": [
+    0.5
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": -1,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "idle"
+    },
+    {
+     "key": "c1",
+     "outfit": "CROWD1",
+     "x": -3.4,
+     "y": 1.5,
+     "rz": 20,
+     "face": "neutral",
+     "pose": "walk"
+    },
+    {
+     "key": "c4",
+     "outfit": "CROWD4",
+     "x": 3.4,
+     "y": 1.5,
+     "rz": -20,
+     "face": "neutral",
+     "pose": "walk"
+    },
+    {
+     "key": "c5",
+     "outfit": "CROWD5",
+     "x": -1.8,
+     "y": 4.6,
+     "rz": 10,
+     "face": "neutral",
+     "pose": "idle"
+    },
+    {
+     "key": "c6",
+     "outfit": "CROWD6",
+     "x": 5.2,
+     "y": 4.6,
+     "rz": -10,
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -15,
+     11
+    ],
+    [
+     0,
+     0.5,
+     3
+    ],
+    36
+   ],
+   "badges": {
+    "me": {
+     "label": "312",
+     "color": "green",
+     "anim": "none",
+     "glow": 0
+    },
+    "c1": {
+     "label": "7",
+     "color": "grey",
+     "anim": "none",
+     "glow": 0
+    },
+    "c4": {
+     "label": "23",
+     "color": "grey",
+     "anim": "none",
+     "glow": 0
+    },
+    "c5": {
+     "label": "0",
+     "color": "grey",
+     "anim": "none",
+     "glow": 0
+    },
+    "c6": {
+     "label": "15",
+     "color": "grey",
+     "anim": "none",
+     "glow": 0
+    }
+   },
+   "tint": "dark",
+   "exposure": -0.3,
+   "card": "WHOSE WAS IT?"
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    0,
+    1
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0.2,
+     "rz": 15,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     2.2,
+     -7.5,
+     6.6
+    ],
+    [
+     0.2,
+     -0.9,
+     3.5
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "312",
+     "color": "green",
+     "anim": "none",
+     "glow": 0
+    }
+   },
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": [
+      -0.9
+     ]
+    },
+    {
+     "type": "broccoli",
+     "at": [
+      1.2,
+      -1.8,
+      2.92
+     ],
+     "s": 1.1
+    },
+    {
+     "type": "carrot",
+     "at": [
+      0.1,
+      -2.8,
+      2.92
+     ]
+    },
+    {
+     "type": "pea",
+     "at": [
+      -0.3,
+      -3.1,
+      2.92
+     ]
+    },
+    {
+     "type": "pea",
+     "at": [
+      -0.04999999999999999,
+      -3.0,
+      2.92
+     ]
+    },
+    {
+     "type": "pea",
+     "at": [
+      0.2,
+      -3.1,
+      2.92
+     ]
+    },
+    {
+     "type": "pea",
+     "at": [
+      0.45,
+      -3.0,
+      2.92
+     ]
+    }
+   ]
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [
+    {
+     "key": "mum",
+     "outfit": {
+      "shirt": "d81b60",
+      "pants": "37474f",
+      "hair": "6d4c41",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff",
+      "beanie": "e63946",
+      "beanie_h": 1.7
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "goalie"
+    }
+   ],
+   "cam": [
+    [
+     -2.6,
+     -10.5,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.7
+    ],
+    40
+   ],
+   "badges": {}
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [
+    {
+     "key": "mum",
+     "outfit": {
+      "shirt": "d81b60",
+      "pants": "37474f",
+      "hair": "6d4c41",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff",
+      "beanie": "e63946",
+      "beanie_h": 1.7
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     1.6,
+     -11,
+     2
+    ],
+    [
+     0,
+     0,
+     4.6
+    ],
+    38
+   ],
+   "badges": {},
+   "card": "EYES UP?!"
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": {
+    "angle": "CU-high-L15",
+    "on": [
+     0,
+     0
+    ]
+   },
+   "badges": {
+    "me": {
+     "label": "312",
+     "color": "green",
+     "anim": "pulse",
+     "glow": 0.4
+    }
+   },
+   "shake": 3
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    false
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "pose"
+    }
+   ],
+   "cam": {
+    "angle": "MS-low-R15",
+    "on": [
+     0,
+     0
+    ]
+   },
+   "badges": {
+    "me": {
+     "label": "312",
+     "color": "green",
+     "anim": "none",
+     "glow": 0
+    }
+   },
+   "card": "1 HOUR LEFT"
+  },
+  {
+   "set": "mirror",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": {
+      "base": "ME",
+      "beanie": "06d6a0"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": {
+    "angle": "MCU-eye-F",
+    "on": [
+     0,
+     0
+    ]
+   },
+   "badges": {},
+   "card": "IDEA 1"
+  },
+  {
+   "set": "mirror",
+   "args": [],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": {
+      "base": "ME",
+      "beanie": "06d6a0"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "idle",
+     "badge_z": 7.5
+    }
+   ],
+   "cam": [
+    [
+     -1.8,
+     -9.5,
+     5.6
+    ],
+    [
+     0,
+     0,
+     5.3
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "312",
+     "color": "green",
+     "anim": "pop",
+     "glow": 0
+    }
+   }
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    2,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     4,
+     -15,
+     4.5
+    ],
+    [
+     0,
+     0,
+     4.6
+    ],
+    34
+   ],
+   "badges": {
+    "me": {
+     "label": "312",
+     "color": "green",
+     "anim": "fade",
+     "glow": 0
+    }
+   },
+   "props": [
+    {
+     "type": "lamp",
+     "at": [
+      0,
+      -0.4,
+      8.6
+     ]
+    }
+   ],
+   "card": "IDEA 2"
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    2,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -9,
+     1.6
+    ],
+    [
+     0,
+     0,
+     5.2
+    ],
+    36
+   ],
+   "badges": {
+    "me": {
+     "label": "312",
+     "color": "gold",
+     "anim": "pulse",
+     "glow": 1
+    }
+   },
+   "props": [
+    {
+     "type": "lamp",
+     "at": [
+      0,
+      -0.4,
+      8.6
+     ]
+    }
+   ],
+   "shake": 4
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0.2,
+     "rz": -10,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     -3.2,
+     -9,
+     5.4
+    ],
+    [
+     0,
+     -0.4,
+     4
+    ],
+    42
+   ],
+   "badges": {
+    "me": {
+     "label": "312",
+     "color": "green",
+     "anim": "none",
+     "glow": 0
+    }
+   },
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": []
+    },
+    {
+     "type": "plate",
+     "at": [
+      0,
+      -1.75,
+      2.92
+     ],
+     "food": "carrots"
+    },
+    {
+     "type": "plate",
+     "at": [
+      -1.7,
+      -1.9,
+      2.92
+     ],
+     "food": "carrots"
+    },
+    {
+     "type": "plate",
+     "at": [
+      1.7,
+      -1.9,
+      2.92
+     ],
+     "food": "carrots"
+    }
+   ],
+   "card": "IDEA 3"
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0.2,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sitsad",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0.8,
+     -8,
+     4.6
+    ],
+    [
+     0,
+     0,
+     4.7
+    ],
+    45
+   ],
+   "badges": {
+    "me": {
+     "label": "312",
+     "color": "green",
+     "anim": "none",
+     "glow": 0
+    }
+   },
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": []
+    },
+    {
+     "type": "plate",
+     "at": [
+      0,
+      -1.75,
+      2.92
+     ],
+     "food": "none"
+    },
+    {
+     "type": "plate",
+     "at": [
+      -1.7,
+      -1.9,
+      2.92
+     ],
+     "food": "none"
+    },
+    {
+     "type": "plate",
+     "at": [
+      1.7,
+      -1.9,
+      2.92
+     ],
+     "food": "none"
+    }
+   ]
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -5.5,
+     5.6
+    ],
+    [
+     0,
+     0,
+     5.5
+    ],
+    55
+   ],
+   "badges": {
+    "me": {
+     "label": "312",
+     "color": "green",
+     "anim": "pulse",
+     "glow": 0.6
+    }
+   },
+   "tint": "dark"
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0.2,
+     "rz": 0,
+     "face": "shock",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -7.2,
+     8.4
+    ],
+    [
+     0,
+     -0.7,
+     3.9
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "label": "313",
+     "color": "green",
+     "anim": "change:312:313",
+     "glow": 0,
+     "color2": "red"
+    }
+   },
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": []
+    },
+    {
+     "type": "pea",
+     "at": [
+      0.5,
+      -2.0,
+      2.92
+     ],
+     "r": 0.24
+    },
+    {
+     "type": "plate",
+     "at": [
+      -0.7,
+      -1.75,
+      2.92
+     ],
+     "food": "none"
+    }
+   ],
+   "shake": 4
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0.2,
+     "rz": 10,
+     "face": "shock",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "mum",
+     "outfit": {
+      "shirt": "d81b60",
+      "pants": "37474f",
+      "hair": "6d4c41",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff",
+      "beanie": "e63946",
+      "beanie_h": 1.7
+     },
+     "x": 1.8,
+     "y": 0.2,
+     "rz": -15,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -14,
+     6
+    ],
+    [
+     0,
+     0,
+     4.1
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "label": "313",
+     "color": "red",
+     "anim": "pulse",
+     "glow": 0
+    }
+   },
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": [
+      -1.8,
+      1.8
+     ]
+    }
+   ],
+   "card": "DINNER TIME"
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "mum",
+     "outfit": {
+      "shirt": "d81b60",
+      "pants": "37474f",
+      "hair": "6d4c41",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff",
+      "beanie": "e63946",
+      "beanie_h": 1.7
+     },
+     "x": 0,
+     "y": 0.2,
+     "rz": -25,
+     "face": "neutral",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     -2.4,
+     -8.6,
+     3.8
+    ],
+    [
+     0,
+     0,
+     4.9
+    ],
+    42
+   ],
+   "badges": {},
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": [
+      0
+     ]
+    }
+   ],
+   "tint": "dark"
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0.2,
+     "rz": 0,
+     "face": "shock",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     1.4,
+     -8.6,
+     5.2
+    ],
+    [
+     0,
+     0,
+     5.5
+    ],
+    44
+   ],
+   "badges": {
+    "me": {
+     "label": "313",
+     "color": "red",
+     "anim": "pulse",
+     "glow": 0
+    }
+   },
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": [
+      0
+     ]
+    }
+   ],
+   "ask": "Own up or blame the dog?"
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0.2,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sitsad",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     -1.5,
+     -8.5,
+     8.2
+    ],
+    [
+     0,
+     -0.3,
+     4
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "313",
+     "color": "red",
+     "anim": "none",
+     "glow": 0
+    }
+   },
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0.2,
+     "rz": 10,
+     "face": "sad",
+     "pose": "sitsad",
+     "z": 0.1
+    },
+    {
+     "key": "mum",
+     "outfit": {
+      "shirt": "d81b60",
+      "pants": "37474f",
+      "hair": "6d4c41",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff",
+      "beanie": "e63946",
+      "beanie_h": 1.7
+     },
+     "x": 1.8,
+     "y": 0.2,
+     "rz": -15,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -11.8,
+     7.5
+    ],
+    [
+     0,
+     0,
+     3.4
+    ],
+    21
+   ],
+   "badges": {
+    "me": {
+     "label": "313",
+     "color": "red",
+     "anim": "none",
+     "glow": 0
+    }
+   },
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": [
+      -1.8,
+      1.8
+     ]
+    }
+   ],
+   "tint": "dark"
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "mum",
+     "outfit": {
+      "shirt": "d81b60",
+      "pants": "37474f",
+      "hair": "6d4c41",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff",
+      "beanie": "e63946",
+      "beanie_h": 1.7
+     },
+     "x": 0,
+     "y": 0.2,
+     "rz": 0,
+     "face": "shock",
+     "pose": "goalie",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     1.8,
+     -10,
+     3.4
+    ],
+    [
+     0,
+     0,
+     4.8
+    ],
+    40
+   ],
+   "badges": {},
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 25,
+     "face": "neutral",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": {
+    "angle": "CU-low-R30",
+    "on": [
+     0,
+     0
+    ]
+   },
+   "badges": {
+    "me": {
+     "label": "313",
+     "color": "green",
+     "anim": "none",
+     "glow": 0
+    }
+   },
+   "card": "WAIT…"
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "mum",
+     "outfit": {
+      "shirt": "d81b60",
+      "pants": "37474f",
+      "hair": "6d4c41",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     -2,
+     -11.5,
+     4.8
+    ],
+    [
+     0.3,
+     0,
+     4.2
+    ],
+    38
+   ],
+   "badges": {},
+   "props": [
+    {
+     "type": "hat",
+     "at": [
+      1.5,
+      -2.1,
+      3.7
+     ]
+    }
+   ]
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "mum",
+     "outfit": {
+      "shirt": "d81b60",
+      "pants": "37474f",
+      "hair": "6d4c41",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -7.5,
+     2.6
+    ],
+    [
+     0,
+     0,
+     5.3
+    ],
+    40
+   ],
+   "badges": {
+    "mum": {
+     "label": "1040",
+     "color": "gold",
+     "anim": "count:0:1040",
+     "glow": 1
+    }
+   },
+   "shake": 4,
+   "card": "1,040?!"
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    1,
+    1
+   ],
+   "chars": [
+    {
+     "key": "kid",
+     "outfit": {
+      "shirt": "ffb74d",
+      "pants": "37474f",
+      "hair": "6d4c41",
+      "style": "pony",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": -1.8,
+     "y": 0.2,
+     "rz": 10,
+     "face": "sad",
+     "pose": "sitsad",
+     "z": 0.1
+    },
+    {
+     "key": "gran",
+     "outfit": {
+      "shirt": "7e57c2",
+      "pants": "5d4037",
+      "hair": "8d6e63",
+      "style": "long",
+      "locks": 1,
+      "shoes": "4e342e"
+     },
+     "x": 1.8,
+     "y": 0.2,
+     "rz": -15,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -13.5,
+     6.4
+    ],
+    [
+     0,
+     0,
+     3.9
+    ],
+    38
+   ],
+   "badges": {
+    "kid": {
+     "label": "88",
+     "color": "gold",
+     "anim": "none",
+     "glow": 0
+    }
+   },
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": [
+      -1.8,
+      1.8
+     ]
+    }
+   ],
+   "tint": "sepia",
+   "card": "MUM, AGE 10"
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0.2,
+     "rz": 20,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "mum",
+     "outfit": {
+      "shirt": "d81b60",
+      "pants": "37474f",
+      "hair": "6d4c41",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 1.8,
+     "y": 0.2,
+     "rz": -20,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     1.5,
+     -13,
+     4
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "label": "313",
+     "color": "green",
+     "anim": "none",
+     "glow": 0
+    },
+    "mum": {
+     "label": "1040",
+     "color": "gold",
+     "anim": "none",
+     "glow": 0
+    }
+   },
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": [
+      -1.8,
+      1.8
+     ]
+    },
+    {
+     "type": "pea",
+     "at": [
+      -1.0,
+      -3.2,
+      2.92
+     ],
+     "r": 0.17
+    },
+    {
+     "type": "pea",
+     "at": [
+      -0.6,
+      -3.45,
+      2.92
+     ],
+     "r": 0.17
+    },
+    {
+     "type": "pea",
+     "at": [
+      -0.19999999999999996,
+      -3.2,
+      2.92
+     ],
+     "r": 0.17
+    },
+    {
+     "type": "pea",
+     "at": [
+      0.20000000000000018,
+      -3.45,
+      2.92
+     ],
+     "r": 0.17
+    },
+    {
+     "type": "pea",
+     "at": [
+      0.6000000000000001,
+      -3.2,
+      2.3
+     ],
+     "r": 0.17
+    },
+    {
+     "type": "pea",
+     "at": [
+      1.0,
+      -3.45,
+      1.7999999999999998
+     ],
+     "r": 0.17
+    },
+    {
+     "type": "pea",
+     "at": [
+      1.4000000000000004,
+      -3.2,
+      1.2999999999999998
+     ],
+     "r": 0.17
+    }
+   ],
+   "shake": 3
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    1,
+    2
+   ],
+   "chars": [
+    {
+     "key": "gran",
+     "outfit": {
+      "shirt": "7e57c2",
+      "pants": "5d4037",
+      "hair": "e8e8e8",
+      "style": "long",
+      "locks": 1,
+      "shoes": "4e342e",
+      "beanie": "ffb703",
+      "beanie_h": 2.0
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -11.6,
+     2.4
+    ],
+    [
+     0,
+     0,
+     4.3
+    ],
+    30
+   ],
+   "badges": {},
+   "props": [
+    {
+     "type": "cake",
+     "at": [
+      1.5,
+      -2.3,
+      3.2
+     ],
+     "s": 0.85
+    }
+   ],
+   "card": "GRANDMA"
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    1,
+    2
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -3.5,
+     "y": 0,
+     "rz": 25,
+     "face": "shock",
+     "pose": "shock"
+    },
+    {
+     "key": "gran",
+     "outfit": {
+      "shirt": "7e57c2",
+      "pants": "5d4037",
+      "hair": "e8e8e8",
+      "style": "long",
+      "locks": 1,
+      "shoes": "4e342e",
+      "beanie": "ffb703",
+      "beanie_h": 2.0
+     },
+     "x": 0,
+     "y": 0.8,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "hands_hips"
+    },
+    {
+     "key": "mum",
+     "outfit": {
+      "shirt": "d81b60",
+      "pants": "37474f",
+      "hair": "6d4c41",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 3.5,
+     "y": 0,
+     "rz": -25,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -11.8,
+     5.6
+    ],
+    [
+     0,
+     0,
+     4
+    ],
+    23
+   ],
+   "badges": {
+    "me": {
+     "label": "313",
+     "color": "red",
+     "anim": "pulse",
+     "glow": 0
+    },
+    "mum": {
+     "label": "1040",
+     "color": "red",
+     "anim": "pulse",
+     "glow": 0
+    }
+   }
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    1,
+    2
+   ],
+   "chars": [
+    {
+     "key": "gran",
+     "outfit": {
+      "shirt": "7e57c2",
+      "pants": "5d4037",
+      "hair": "e8e8e8",
+      "style": "long",
+      "locks": 1,
+      "shoes": "4e342e",
+      "beanie": "ffb703",
+      "beanie_h": 2.0
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": {
+    "angle": "MCU-low-L30",
+    "on": [
+     0,
+     0
+    ]
+   },
+   "badges": {}
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    1,
+    2
+   ],
+   "chars": [
+    {
+     "key": "gran",
+     "outfit": {
+      "shirt": "7e57c2",
+      "pants": "5d4037",
+      "hair": "e8e8e8",
+      "style": "long",
+      "locks": 1,
+      "shoes": "4e342e"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     2.2,
+     -11,
+     5.6
+    ],
+    [
+     -0.4,
+     0,
+     4.4
+    ],
+    38
+   ],
+   "badges": {},
+   "props": [
+    {
+     "type": "hat",
+     "at": [
+      1.8,
+      -2.1,
+      3.5
+     ],
+     "col": "ffb703",
+     "h": 2.0
+    }
+   ],
+   "tint": "dark"
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    1,
+    2
+   ],
+   "chars": [
+    {
+     "key": "gran",
+     "outfit": {
+      "shirt": "7e57c2",
+      "pants": "5d4037",
+      "hair": "e8e8e8",
+      "style": "long",
+      "locks": 1,
+      "shoes": "4e342e"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -8.2,
+     1.4
+    ],
+    [
+     0,
+     0,
+     5.2
+    ],
+    36
+   ],
+   "badges": {
+    "gran": {
+     "label": "2506",
+     "color": "purple",
+     "anim": "count:0:2506",
+     "glow": 1
+    }
+   },
+   "shake": 6,
+   "card": "2,506!!!"
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -3.4,
+     "y": 0.2,
+     "rz": 15,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "gran",
+     "outfit": {
+      "shirt": "7e57c2",
+      "pants": "5d4037",
+      "hair": "e8e8e8",
+      "style": "long",
+      "locks": 1,
+      "shoes": "4e342e"
+     },
+     "x": 0,
+     "y": 0.2,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "mum",
+     "outfit": {
+      "shirt": "d81b60",
+      "pants": "37474f",
+      "hair": "6d4c41",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 3.4,
+     "y": 0.2,
+     "rz": -15,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -17.5,
+     7
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    35
+   ],
+   "badges": {
+    "me": {
+     "label": "313",
+     "color": "green",
+     "anim": "none",
+     "glow": 0
+    },
+    "gran": {
+     "label": "2506",
+     "color": "purple",
+     "anim": "none",
+     "glow": 0
+    },
+    "mum": {
+     "label": "1040",
+     "color": "gold",
+     "anim": "none",
+     "glow": 0
+    }
+   },
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "w": 12,
+     "xs": [
+      -3.4,
+      3.4
+     ]
+    },
+    {
+     "type": "cake",
+     "at": [
+      0,
+      -2.1,
+      2.92
+     ]
+    }
+   ],
+   "card": "NEW RULE"
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [
+    {
+     "key": "gran",
+     "outfit": {
+      "shirt": "7e57c2",
+      "pants": "5d4037",
+      "hair": "e8e8e8",
+      "style": "long",
+      "locks": 1,
+      "shoes": "4e342e"
+     },
+     "x": 0,
+     "y": 0.2,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sitsad",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -8.8,
+     5.8
+    ],
+    [
+     0,
+     0,
+     4.5
+    ],
+    42
+   ],
+   "badges": {
+    "gran": {
+     "label": "2507",
+     "color": "purple",
+     "anim": "change:2506:2507",
+     "glow": 0,
+     "color2": "red"
+    }
+   },
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": []
+    },
+    {
+     "type": "plate",
+     "at": [
+      0,
+      -1.75,
+      2.92
+     ],
+     "food": "none"
+    },
+    {
+     "type": "broccoli",
+     "at": [
+      1.1,
+      -2.2,
+      2.92
+     ],
+     "s": 0.7
+    }
+   ]
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -3.3,
+     "y": 1.4,
+     "rz": 20,
+     "face": "shock",
+     "pose": "point"
+    },
+    {
+     "key": "mum",
+     "outfit": {
+      "shirt": "d81b60",
+      "pants": "37474f",
+      "hair": "6d4c41",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 3.3,
+     "y": 1.4,
+     "rz": -20,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -13.5,
+     3.2
+    ],
+    [
+     0,
+     0,
+     3.5
+    ],
+    38
+   ],
+   "badges": {},
+   "props": [
+    {
+     "type": "dog",
+     "at": [
+      0,
+      -1.5,
+      0
+     ]
+    }
+   ],
+   "card": "WAIT. WHAT?"
+  }
+ ]
+}

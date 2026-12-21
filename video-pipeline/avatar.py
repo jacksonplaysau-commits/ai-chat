@@ -23,7 +23,7 @@ def mat(col, rough=0.55, emit=0):
 def box(name, size, loc, col, bevel=0.08, parent=None, rough=0.55, emit=0):
     bpy.ops.mesh.primitive_cube_add(size=1, location=loc)
     o = bpy.context.object; o.name = name; o.scale = size
-    bpy.ops.object.transform_apply(scale=True)
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)  # keep the origin at the box, so later rotations pivot in place
     if bevel:
         mdf = o.modifiers.new("b", 'BEVEL'); mdf.width = bevel; mdf.segments = 3
     bpy.ops.object.shade_smooth()
@@ -70,12 +70,19 @@ def avatar(name, x, y, rotz, outfit, face='neutral', pose='idle', z=0):
     box("hair", (1.38, 1.3, 0.45), (0, 0.05, 5.32), hair, 0.18, parent=neck)
     if style in ('long', 'pony'):
         box("hairback", (1.36, 0.4, 1.1), (0, 0.5, 4.8), hair, 0.15, parent=neck)
+    if outfit.get('locks'):  # long hair that also shows from the front
+        for side in (-1, 1): box("lock", (0.24, 0.9, 1.55), (side * 0.72, 0.12, 4.65), hair, 0.1, parent=neck)
     if style == 'spike':
         for i in range(-1, 2):
             box("spk", (0.35, 0.35, 0.5), (i * 0.4, 0.1, 5.6), hair, 0.1, parent=neck).rotation_euler = (0, R(i * 15), 0)
     if outfit.get('cap'):
         box("cap", (1.4, 1.35, 0.35), (0, 0, 5.4), outfit['cap'], 0.12, parent=neck)
         box("brim", (1.3, 0.6, 0.12), (0, -0.85, 5.25), outfit['cap'], 0.05, parent=neck)
+    if outfit.get('beanie'):  # woolly hat; beanie_h = height (tall ones hide a badge)
+        bh = outfit.get('beanie_h', 0.8); bc = outfit['beanie']
+        box("rib", (1.5, 1.42, 0.38), (0, 0, 5.3), 'fff3e0', 0.14, parent=neck)
+        box("beanie", (1.36, 1.3, bh), (0, 0, 5.4 + bh / 2), bc, 0.3, parent=neck, rough=0.95)
+        sphere((0, 0, 5.5 + bh), 0.3, 'fff3e0', neck)
     # face (front is -Y)
     fy = -0.61
     ey = 4.82
@@ -92,7 +99,7 @@ def avatar(name, x, y, rotz, outfit, face='neutral', pose='idle', z=0):
     elif face == 'sad':
         arcdots(0, 4.3, 0.22, 35, 145, 18, 0.05)
         for side in (-1, 1):
-            b = box("brow", (0.28, 0.05, 0.06), (side * 0.25, fy, 5.05), '3a2a1a', 0.01, parent=neck); b.rotation_euler = (0, R(side * -18), 0)
+            b = box("brow", (0.28, 0.05, 0.06), (side * 0.25, fy, 5.05), '3a2a1a', 0.01, parent=neck); b.rotation_euler = (0, R(side * 18), 0)
     elif face == 'shock':
         sphere((0, fy, 4.42), 0.13, '3a1a1a', neck, (1, 0.4, 1.3))
         for side in (-1, 1):
