@@ -17,13 +17,13 @@
   "019": 36,
   "020": 36
  },
- "updated": "2026-12-21T10:37:36+09:00",
+ "updated": "2026-12-21T10:52:40+09:00",
  "run": "2026-12-21",
  "current": {
   "id": "021",
   "title": "Pancake dream",
   "stage": "rendering shots",
-  "done": 0,
+  "done": 10,
   "total": 36
  }
 }
