@@ -231,6 +231,10 @@ class Comp:
             lab, col, glow, scale, alpha, dashed, shake = self.badge_state(b, lt, dur, t)
             bx = W / 2 + ox + (hx - W / 2) * z + (math.sin(t * 50) * 6 if shake else 0)
             by = H / 2 + oy + (hy - H / 2) * z + math.sin(t * 2.4 + hx) * 6
+            if 0 <= hx <= W:  # keep wide word badges fully in frame
+                c.select_font_face(FONT); c.set_font_size(50)
+                half = max(c.text_extents(str(lab))[4] + 48, 92) / 2 * max(0.75, min(1.7, 14 / d)) * z + 14
+                if half < W / 2: bx = max(half, min(W - half, bx))
             self.badge(c, bx, by, max(0.75, min(1.7, 14 / d)) * z, lab, col, glow, scale, alpha, dashed)
         g = cairo.LinearGradient(0, H * 0.68, 0, H); g.add_color_stop_rgba(0, 0, 0, 0, 0); g.add_color_stop_rgba(1, 0, 0, 0, 0.45)
         c.set_source(g); c.rectangle(0, 0, W, H); c.fill()
