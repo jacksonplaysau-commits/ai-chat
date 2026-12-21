@@ -136,11 +136,11 @@ class Comp:
 
     def boat(self, c, x, y, s, lev, t, scale=1, alpha=1):
         """Paper boat in a little pool. lev 1 = floating high, 0 = completely under water."""
-        c.save(); c.translate(x, y - 30 * s); c.scale(s * scale, s * scale)
-        w, h, wl = 190, 170, 28 + math.sin(t * 2) * 2
+        c.save(); c.translate(x, y - 48 * s); c.scale(s * scale, s * scale)
+        w, h, wl = 190, 190, -4 + math.sin(t * 2) * 2
         self.rpath(c, -w / 2, -h / 2, w, h, 34); c.set_source_rgba(0.75, 0.9, 1, 0.55 * alpha); c.fill()
         c.save(); self.rpath(c, -w / 2, -h / 2, w, h, 34); c.clip()
-        c.save(); c.translate(0, wl + 14 + (1 - lev) * 112 - 14 * lev); c.rotate(math.sin(t * 1.7) * 0.05)
+        c.save(); c.translate(0, wl + (1 - lev) * 80); c.scale(0.86, 0.86); c.rotate(math.sin(t * 1.7) * 0.05)
         def poly(pts, col):
             c.move_to(*pts[0]); [c.line_to(*p) for p in pts[1:]]; c.close_path()
             c.set_source_rgba(*col, alpha); c.fill_preserve(); c.set_source_rgba(0.2, 0.25, 0.4, alpha); c.set_line_width(4); c.set_line_join(self.cairo.LINE_JOIN_ROUND); c.stroke()
@@ -264,7 +264,7 @@ class Comp:
             c.set_source_rgba(1, 1, 1, 0.3 * (1 - lt / 0.1)); c.paint()
         if t > self.END - 2.6:
             a = ease((t - (self.END - 2.6)) / 0.5)
-            c.set_source_rgba(0, 0, 0, 0.6 * a); c.paint()
+            c.set_source_rgba(0, 0, 0, self.S.get("outro_dim", 0.6) * a); c.paint()
             o1, o2 = self.S.get("outro", ["WHAT WOULD YOU DO?", "FOLLOW FOR MORE"])
             c.save(); c.translate(W / 2, 820); sc = 0.85 + 0.15 * a; c.scale(sc, sc)
             self.text(c, o1, 0, -70, 82 if len(o1) < 20 else 64, (1, 1, 1), (0, 0, 0), 14, alpha=a)

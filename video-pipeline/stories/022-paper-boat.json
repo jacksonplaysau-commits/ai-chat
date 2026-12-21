@@ -1,0 +1,1975 @@
+{
+ "slug": "022-paper-boat",
+ "title": "In this town, a paper boat shows what you're hiding… ⛵ #shorts",
+ "description": "Keep asking, or give her space? ⛵\nMy best friend says she's fine. Every single day. But her boat is almost underwater.\n\n#inthistown #storytime #animation #shorts",
+ "tags": [
+  "in this town",
+  "story time",
+  "animation",
+  "shorts",
+  "animated story",
+  "plot twist",
+  "blocky animation",
+  "best friends",
+  "friendship",
+  "paper boat"
+ ],
+ "mood": "sad",
+ "outro_dim": 0.85,
+ "outro": [
+  "ASK OR GIVE SPACE?",
+  "FOLLOW FOR MORE"
+ ],
+ "speed": 0.95,
+ "lines": [
+  "In this town, every worry you hide sinks your paper boat.",
+  "Everyone has one. It floats right above your head, all day long.",
+  "And my best friend Lily's boat? It was almost completely underwater.",
+  "She was hiding something. And it was about me.",
+  "Mine floats high. I tell everyone everything. Even the bus driver.",
+  "But Lily just smiles. \"I'm fine,\" she says. Every single day.",
+  "And every single day, her boat sinks a little bit lower.",
+  "They say if it goes under, your smile goes with it.",
+  "I wasn't going to let that happen. Not to my best friend.",
+  "Idea one. I just had to make her laugh again.",
+  "I did my chicken dance, in front of the whole lunch line.",
+  "She laughed. Everyone laughed. But her boat didn't move at all.",
+  "Idea two. I just asked her, straight out. \"Lily, what's wrong?\"",
+  "\"Nothing,\" she said, smiling. And her boat sank a bit more.",
+  "Idea three. I went to our teacher, and asked for help.",
+  "\"I'm fine,\" Lily told her. Now, only the sail was showing.",
+  "Should I keep asking her? Or should I leave her alone?",
+  "\"Don't push,\" said my teacher. \"Just show her you're staying.\"",
+  "So that night, I folded a paper boat. A real one, this time.",
+  "Inside, I wrote, \"You can tell me. I'll still be here.\"",
+  "In the morning, before anyone came, I left it on her desk.",
+  "She opened it. She read it twice. She said nothing.",
+  "Nothing, all morning long. I thought I'd made everything so much worse.",
+  "Then at lunch, she sat beside me, under the big tree.",
+  "\"We're moving away,\" she whispered. \"At the end of term.\"",
+  "\"I didn't tell you, because I didn't want to sink your boat.\"",
+  "I was sad. I won't pretend I wasn't. My boat dipped, too.",
+  "But then I looked up. And slowly, her boat was rising.",
+  "First the sail. Then the whole boat. Like one deep breath.",
+  "She told me everything. The new town. The new school. The scary parts.",
+  "And with every worry she said out loud, it floated higher.",
+  "So we made a promise, right there, under that big old tree.",
+  "Every week, we each fold a boat, and post it.",
+  "One worry inside every boat. So nobody ever has to carry it alone.",
+  "Lily moved last month. And today, her very first boat arrived.",
+  "It said, \"New friend. Sinking boat. I know what to do.\""
+ ],
+ "shots": [
+  {
+   "set": "street",
+   "args": [
+    0.45
+   ],
+   "chars": [
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -7.4,
+     5.4
+    ],
+    [
+     0,
+     0,
+     5.4
+    ],
+    42
+   ],
+   "badges": {
+    "li": {
+     "boat": [
+      1,
+      0.42
+     ]
+    }
+   },
+   "card": "SHE'S SINKING",
+   "exposure": -0.9
+  },
+  {
+   "set": "street",
+   "args": [
+    0.35
+   ],
+   "chars": [
+    {
+     "key": "c1",
+     "outfit": "CROWD1",
+     "x": -3.5,
+     "y": -0.5,
+     "rz": 15,
+     "face": "happy",
+     "pose": "walk"
+    },
+    {
+     "key": "jay",
+     "outfit": "JAY",
+     "x": 0,
+     "y": 0.8,
+     "rz": 0,
+     "face": "happy",
+     "pose": "wave"
+    },
+    {
+     "key": "c5",
+     "outfit": "CROWD5",
+     "x": 3.5,
+     "y": -0.5,
+     "rz": -15,
+     "face": "neutral",
+     "pose": "walk"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -15,
+     8.5
+    ],
+    [
+     0,
+     0,
+     4
+    ],
+    30
+   ],
+   "badges": {
+    "c1": {
+     "boat": 0.9
+    },
+    "jay": {
+     "boat": 1
+    },
+    "c5": {
+     "boat": 0.7
+    }
+   },
+   "exposure": -0.9
+  },
+  {
+   "set": "classroom",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": {
+    "angle": "MCU-low-L15",
+    "on": [
+     0,
+     0
+    ]
+   },
+   "badges": {
+    "li": {
+     "boat": [
+      0.42,
+      0.38
+     ]
+    }
+   }
+  },
+  {
+   "set": "school",
+   "args": [
+    0.6
+   ],
+   "chars": [
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 1.9,
+     "y": 0.8,
+     "rz": -20,
+     "face": "sad",
+     "pose": "idle"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.9,
+     "y": -0.6,
+     "rz": 20,
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     -3.4,
+     -13,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4
+    ],
+    36
+   ],
+   "badges": {
+    "me": {
+     "boat": 1
+    },
+    "li": {
+     "boat": 0.38
+    }
+   },
+   "tint": "dark",
+   "card": "ABOUT ME?"
+  },
+  {
+   "set": "bus",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 25,
+     "face": "happy",
+     "pose": "pose"
+    },
+    {
+     "key": "dr",
+     "outfit": {
+      "shirt": "1e88e5",
+      "pants": "1a237e",
+      "hair": "455a64",
+      "style": "flat",
+      "cap": "1a237e"
+     },
+     "x": 1.8,
+     "y": 0,
+     "rz": -25,
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -13,
+     4.4
+    ],
+    [
+     0,
+     0,
+     4.1
+    ],
+    36
+   ],
+   "badges": {
+    "me": {
+     "boat": 1.1
+    },
+    "dr": {
+     "boat": 0.7
+    }
+   }
+  },
+  {
+   "set": "playground",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "wave"
+    }
+   ],
+   "cam": [
+    [
+     2,
+     -9.5,
+     4.6
+    ],
+    [
+     0,
+     0,
+     4.6
+    ],
+    40
+   ],
+   "badges": {
+    "li": {
+     "boat": 0.38
+    }
+   },
+   "card": "\"I'M FINE\"",
+   "exposure": -0.9
+  },
+  {
+   "set": "snowstreet",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": -50,
+     "face": "neutral",
+     "pose": "walk"
+    }
+   ],
+   "cam": [
+    [
+     -3.5,
+     -15,
+     8.6
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    34
+   ],
+   "badges": {
+    "li": {
+     "boat": [
+      0.38,
+      0.3
+     ]
+    }
+   },
+   "exposure": -1.7
+  },
+  {
+   "set": "park",
+   "args": [
+    2,
+    0
+   ],
+   "chars": [
+    {
+     "key": "c4",
+     "outfit": "CROWD4",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sad"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -14,
+     10
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    36
+   ],
+   "badges": {
+    "c4": {
+     "boat": [
+      0.15,
+      -0.1
+     ]
+    }
+   },
+   "tint": "dark",
+   "exposure": 0.6
+  },
+  {
+   "set": "playground",
+   "args": [
+    1,
+    1
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": [
+    [
+     0.8,
+     -9,
+     1.3
+    ],
+    [
+     0,
+     0,
+     4.9
+    ],
+    36
+   ],
+   "badges": {
+    "me": {
+     "boat": 1
+    }
+   },
+   "exposure": -0.9
+  },
+  {
+   "set": "school",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 20,
+     "face": "happy",
+     "pose": "point"
+    }
+   ],
+   "cam": {
+    "angle": "CU-eye-L30",
+    "on": [
+     0,
+     0
+    ]
+   },
+   "badges": {
+    "me": {
+     "boat": 1
+    }
+   },
+   "card": "IDEA 1"
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "c0",
+     "outfit": "CROWD0",
+     "x": -3.5,
+     "y": 4,
+     "rz": 10,
+     "face": "shock",
+     "pose": "idle"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": -4.6,
+     "rz": 0,
+     "face": "happy",
+     "pose": "goalie"
+    },
+    {
+     "key": "c6",
+     "outfit": "CROWD6",
+     "x": 3.5,
+     "y": 4,
+     "rz": -10,
+     "face": "happy",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -15.5,
+     3
+    ],
+    [
+     0,
+     -4.6,
+     4
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "boat": 1
+    }
+   },
+   "shake": 5
+  },
+  {
+   "set": "cafe",
+   "args": [],
+   "chars": [
+    {
+     "key": "leo",
+     "outfit": "LEO",
+     "x": -3.3,
+     "y": 0.2,
+     "rz": 10,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 0,
+     "y": 0.2,
+     "rz": 0,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    },
+    {
+     "key": "c3",
+     "outfit": "CROWD3",
+     "x": 3.3,
+     "y": 0.2,
+     "rz": -10,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -15,
+     6
+    ],
+    [
+     0,
+     0,
+     4
+    ],
+    32
+   ],
+   "badges": {
+    "li": {
+     "boat": 0.3
+    }
+   }
+  },
+  {
+   "set": "park",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 40,
+     "face": "neutral",
+     "pose": "point"
+    },
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 1.8,
+     "y": 0,
+     "rz": -40,
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     -5.5,
+     -11.5,
+     4.8
+    ],
+    [
+     0,
+     0,
+     4
+    ],
+    36
+   ],
+   "badges": {
+    "me": {
+     "boat": 1
+    },
+    "li": {
+     "boat": 0.3
+    }
+   },
+   "card": "IDEA 2",
+   "exposure": -0.9
+  },
+  {
+   "set": "park",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -7.2,
+     5
+    ],
+    [
+     0,
+     0,
+     5.3
+    ],
+    44
+   ],
+   "badges": {
+    "li": {
+     "boat": [
+      0.3,
+      0.2
+     ]
+    }
+   },
+   "shake": 2,
+   "exposure": -0.9
+  },
+  {
+   "set": "classroom",
+   "args": [
+    0,
+    1
+   ],
+   "chars": [
+    {
+     "key": "t",
+     "outfit": {
+      "shirt": "00897b",
+      "pants": "37474f",
+      "hair": "a1552a",
+      "style": "long",
+      "locks": 1,
+      "shoes": "222222"
+     },
+     "x": 1.8,
+     "y": 0.5,
+     "rz": -30,
+     "face": "neutral",
+     "pose": "idle"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 30,
+     "face": "sad",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -13.5,
+     6.5
+    ],
+    [
+     0,
+     0,
+     3.9
+    ],
+    36
+   ],
+   "badges": {
+    "me": {
+     "boat": 1
+    },
+    "t": {
+     "boat": 0.85
+    }
+   },
+   "card": "IDEA 3"
+  },
+  {
+   "set": "classroom",
+   "args": [
+    1,
+    1
+   ],
+   "chars": [
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -9.5,
+     8.6
+    ],
+    [
+     0,
+     0,
+     4.6
+    ],
+    42
+   ],
+   "badges": {
+    "li": {
+     "boat": [
+      0.2,
+      0.12
+     ]
+    }
+   },
+   "tint": "dark"
+  },
+  {
+   "set": "rooftop",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sad"
+    }
+   ],
+   "cam": [
+    [
+     -2,
+     -12.5,
+     4.6
+    ],
+    [
+     0,
+     0,
+     4.4
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "boat": 0.9
+    }
+   },
+   "exposure": -0.7,
+   "ask": "Keep asking or give space?"
+  },
+  {
+   "set": "classroom",
+   "args": [
+    0,
+    1
+   ],
+   "chars": [
+    {
+     "key": "t",
+     "outfit": {
+      "shirt": "00897b",
+      "pants": "37474f",
+      "hair": "a1552a",
+      "style": "long",
+      "locks": 1,
+      "shoes": "222222"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": {
+    "angle": "CU-low-L30",
+    "on": [
+     0,
+     0
+    ]
+   },
+   "badges": {
+    "t": {
+     "boat": 0.85
+    }
+   }
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0.2,
+     "rz": 0,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     1.8,
+     -9,
+     6
+    ],
+    [
+     0,
+     -0.8,
+     3.9
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "boat": 0.9
+    }
+   },
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": [],
+     "cloth": "4fc3f7"
+    },
+    {
+     "type": "paperboat",
+     "at": [
+      0,
+      -2.0,
+      2.95
+     ],
+     "s": 1.0,
+     "rz": 15
+    }
+   ]
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [],
+   "cam": [
+    [
+     0.6,
+     -9,
+     4.8
+    ],
+    [
+     0,
+     -3,
+     4.4
+    ],
+    44
+   ],
+   "badges": {},
+   "props": [
+    {
+     "type": "letter",
+     "at": [
+      0,
+      -3,
+      4.6
+     ],
+     "s": 1.0
+    },
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": [],
+     "cloth": "4fc3f7"
+    },
+    {
+     "type": "paperboat",
+     "at": [
+      0.1,
+      -2.9,
+      2.95
+     ],
+     "s": 0.8,
+     "rz": -12
+    }
+   ]
+  },
+  {
+   "set": "classroom",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 1.2,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     -3,
+     -12,
+     6.2
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "boat": 0.9
+    }
+   },
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": [],
+     "cloth": "ffffff"
+    },
+    {
+     "type": "paperboat",
+     "at": [
+      0.6,
+      -2.1,
+      2.95
+     ],
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "set": "classroom",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 0,
+     "y": 0.2,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "sitsad",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -8.6,
+     6.6
+    ],
+    [
+     0,
+     -0.5,
+     4.2
+    ],
+    42
+   ],
+   "badges": {
+    "li": {
+     "boat": 0.12
+    }
+   },
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": [],
+     "cloth": "ffffff"
+    },
+    {
+     "type": "paperboat",
+     "at": [
+      0,
+      -2.0,
+      2.95
+     ],
+     "s": 1.0,
+     "rz": 10
+    }
+   ]
+  },
+  {
+   "set": "school",
+   "args": [
+    0.7
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sad"
+    }
+   ],
+   "cam": [
+    [
+     1,
+     -15,
+     11
+    ],
+    [
+     0,
+     0,
+     3
+    ],
+    36
+   ],
+   "badges": {
+    "me": {
+     "boat": [
+      0.8,
+      0.7
+     ]
+    }
+   },
+   "tint": "dark"
+  },
+  {
+   "set": "park",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 10,
+     "face": "neutral",
+     "pose": "sit",
+     "z": -1.5
+    },
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 1.8,
+     "y": 0,
+     "rz": -10,
+     "face": "sad",
+     "pose": "sitsad",
+     "z": -1.5
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -14.5,
+     4.4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    36
+   ],
+   "badges": {
+    "me": {
+     "boat": 0.8
+    },
+    "li": {
+     "boat": 0.12
+    }
+   },
+   "props": [
+    {
+     "type": "tree",
+     "at": [
+      0,
+      4.2,
+      0
+     ]
+    }
+   ],
+   "exposure": -0.9
+  },
+  {
+   "set": "park",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 15,
+     "face": "sad",
+     "pose": "sitsad",
+     "z": -1.5
+    }
+   ],
+   "cam": [
+    [
+     -1.4,
+     -8.4,
+     3.2
+    ],
+    [
+     0,
+     0,
+     3.5
+    ],
+    44
+   ],
+   "badges": {
+    "li": {
+     "boat": [
+      0.12,
+      0.16
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "tree",
+     "at": [
+      0,
+      4.2,
+      0
+     ]
+    }
+   ],
+   "exposure": -0.9
+  },
+  {
+   "set": "park",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "idle",
+     "z": -1.5
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -5.6,
+     3.6
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    48
+   ],
+   "badges": {
+    "li": {
+     "boat": [
+      0.16,
+      0.22
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "tree",
+     "at": [
+      0,
+      4.2,
+      0
+     ]
+    }
+   ],
+   "tint": "dark",
+   "exposure": -0.9
+  },
+  {
+   "set": "park",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": -10,
+     "face": "sad",
+     "pose": "sitsad",
+     "z": -1.5
+    }
+   ],
+   "cam": [
+    [
+     1.6,
+     -9,
+     3.4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    42
+   ],
+   "badges": {
+    "me": {
+     "boat": [
+      0.8,
+      0.45
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "tree",
+     "at": [
+      0,
+      4.2,
+      0
+     ]
+    }
+   ],
+   "exposure": -0.9
+  },
+  {
+   "set": "park",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "sit",
+     "z": -1.5
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -8,
+     1.6
+    ],
+    [
+     0,
+     0,
+     4
+    ],
+    40
+   ],
+   "badges": {
+    "li": {
+     "boat": [
+      0.2,
+      0.6
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "tree",
+     "at": [
+      0,
+      4.2,
+      0
+     ]
+    }
+   ],
+   "card": "LOOK UP",
+   "exposure": -0.9
+  },
+  {
+   "set": "park",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "sit",
+     "z": -1.5
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -6.4,
+     4.4
+    ],
+    [
+     0,
+     0,
+     3.7
+    ],
+    46
+   ],
+   "badges": {
+    "li": {
+     "boat": [
+      0.6,
+      1
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "tree",
+     "at": [
+      0,
+      4.2,
+      0
+     ]
+    }
+   ],
+   "exposure": -0.9
+  },
+  {
+   "set": "street",
+   "args": [
+    0.6
+   ],
+   "chars": [
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": -1.6,
+     "y": -0.6,
+     "rz": 20,
+     "face": "neutral",
+     "pose": "point"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 2.0,
+     "y": -0.6,
+     "rz": -20,
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -15,
+     5.5
+    ],
+    [
+     0,
+     0,
+     4.2
+    ],
+    36
+   ],
+   "badges": {
+    "li": {
+     "boat": [
+      0.9,
+      1
+     ]
+    },
+    "me": {
+     "boat": [
+      0.6,
+      0.8
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "boxes",
+     "at": [
+      -6.0,
+      2.6,
+      0
+     ]
+    },
+    {
+     "type": "boxes",
+     "at": [
+      3.4,
+      3.2,
+      0
+     ]
+    }
+   ],
+   "exposure": -0.9
+  },
+  {
+   "set": "beach",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     -2,
+     -11,
+     2
+    ],
+    [
+     0,
+     0,
+     5
+    ],
+    36
+   ],
+   "badges": {
+    "li": {
+     "boat": [
+      1,
+      1.25
+     ]
+    }
+   },
+   "exposure": -0.9
+  },
+  {
+   "set": "park",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 25,
+     "face": "happy",
+     "pose": "cheer"
+    },
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 1.8,
+     "y": 0,
+     "rz": -25,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -15,
+     8.6
+    ],
+    [
+     0,
+     0,
+     4.2
+    ],
+    34
+   ],
+   "badges": {
+    "me": {
+     "boat": 1
+    },
+    "li": {
+     "boat": 1.15
+    }
+   },
+   "props": [
+    {
+     "type": "tree",
+     "at": [
+      0,
+      4.2,
+      0
+     ]
+    }
+   ],
+   "card": "THE PROMISE",
+   "exposure": -0.9
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    false
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0.2,
+     "rz": 0,
+     "face": "happy",
+     "pose": "sit",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -10.5,
+     7.4
+    ],
+    [
+     0,
+     -0.6,
+     3.8
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "boat": 1
+    }
+   },
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "xs": [],
+     "cloth": "ffd166"
+    },
+    {
+     "type": "paperboat",
+     "at": [
+      -1.9,
+      -2.0,
+      2.95
+     ],
+     "s": 0.8,
+     "rz": -20,
+     "col": "ffffff"
+    },
+    {
+     "type": "paperboat",
+     "at": [
+      0.0,
+      -2.3,
+      2.95
+     ],
+     "s": 0.8,
+     "rz": 5,
+     "col": "ffd166"
+    },
+    {
+     "type": "paperboat",
+     "at": [
+      1.9,
+      -2.0,
+      2.95
+     ],
+     "s": 0.8,
+     "rz": 30,
+     "col": "80deea"
+    }
+   ],
+   "card": "EVERY WEEK"
+  },
+  {
+   "set": "harbour",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 160,
+     "face": "happy",
+     "pose": "wave"
+    },
+    {
+     "key": "li",
+     "outfit": {
+      "shirt": "f06292",
+      "pants": "5c6bc0",
+      "hair": "b5651d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 1.8,
+     "y": 0,
+     "rz": 200,
+     "face": "happy",
+     "pose": "wave"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -15,
+     6
+    ],
+    [
+     0,
+     0,
+     4.2
+    ],
+    34
+   ],
+   "badges": {
+    "me": {
+     "boat": 1
+    },
+    "li": {
+     "boat": 1
+    }
+   },
+   "exposure": -0.5
+  },
+  {
+   "set": "street",
+   "args": [
+    0.4
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     -2.6,
+     -11.5,
+     4.6
+    ],
+    [
+     0.4,
+     0,
+     4.2
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "boat": 0.9
+    }
+   },
+   "props": [
+    {
+     "type": "paperboat",
+     "at": [
+      1.5,
+      -2.3,
+      3.6
+     ],
+     "s": 0.9,
+     "col": "f8bbd0",
+     "rz": 20
+    }
+   ],
+   "card": "1 MONTH LATER",
+   "exposure": -0.9
+  },
+  {
+   "set": "street",
+   "args": [
+    0.5
+   ],
+   "chars": [],
+   "cam": [
+    [
+     -0.4,
+     -9,
+     4.7
+    ],
+    [
+     0,
+     -3,
+     4.4
+    ],
+    44
+   ],
+   "badges": {},
+   "props": [
+    {
+     "type": "letter",
+     "at": [
+      0,
+      -3,
+      4.8
+     ],
+     "s": 1.0,
+     "fs": 0.31,
+     "lines": [
+      "New friend.",
+      "Sinking boat.",
+      "I know what to do."
+     ]
+    },
+    {
+     "type": "paperboat",
+     "at": [
+      0,
+      -3.6,
+      2.5
+     ],
+     "s": 0.9,
+     "col": "f8bbd0",
+     "rz": -12
+    }
+   ],
+   "exposure": -0.9
+  }
+ ]
+}

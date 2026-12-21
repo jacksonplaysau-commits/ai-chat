@@ -25,6 +25,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 19. Clock over your head shows your own time (mine 7:30, breakfast; one day every clock in town froze at 3:17; Mrs. Abbot from the bakery gave me the old clock tower key; Leo and I rang the bell when the whole town waited and every clock ticked again; twist: now only MY clock says 3:17 — tomorrow — and the note's back says 'Your turn now'; Part 2 hook)
 20. Number over your head = how many vegetables you've secretly hidden (mine 312; Mum said 'eyes up' at dinner; hat, lamp and speed-eating all failed, I hid one more pea and owned up; Mum's tall woolly hat was hiding 1,040; Grandma knitted it and took off her own: 2,506; then the dog walked in wearing a tiny hat)
 21. Word over your head = what you dreamed last night (mine always '...'; the whole class woke up with PANCAKES; they all dreamed the same café on Maple Lane; old Mrs. Bell's wish to be remembered sent it, and she needed someone wide awake to come looking; the class reopened the café; then my first ever word was LIGHTHOUSE, and the town has no lighthouse; Part 2 hook)
+22. Paper boat over your head sinks when you keep a worry to yourself (best friend Lily's was almost underwater; chicken dance, asking and the teacher didn't work; I left her a real paper boat saying 'You can tell me'; she was moving away and hid it so she wouldn't sink MY boat; telling me made hers float; now we post worry boats, and her first one says she's helping a new friend whose boat is sinking)
 
 ## 001 — friend-number
 - file: videos/001-friend-number.mp4
@@ -216,3 +217,12 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 - description: Would YOU go and look? 🥞 My whole class woke up with the same word above their heads: PANCAKES. Everyone except me. #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, mystery, dreams, pancakes
 - pinned comment: Would YOU have gone to Maple Lane? And who wished for the lighthouse? 🥞 👇 I'm replying to everyone today.
+
+## 022 — paper-boat
+- file: videos/022-paper-boat.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/022-paper-boat.mp4)
+- status: ready to publish
+- length: 2:18
+- title: In this town, a paper boat shows what you're hiding… ⛵ #shorts
+- description: Keep asking, or give her space? ⛵ My best friend says she's fine. Every single day. But her boat is almost underwater. #inthistown #storytime #animation #shorts
+- tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, best friends, friendship, paper boat
+- pinned comment: Keep asking, or give her space? What would YOU have done? ⛵ 👇 I'm replying to everyone today.
