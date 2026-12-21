@@ -56,7 +56,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 004 — question-marks
 - file: videos/004-question-marks.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/004-question-marks.mp4)
-- status: published https://www.youtube.com/watch?v=H2Db8uUCrX4
+- status: published https://www.youtube.com/watch?v=8hlxzv97JBk
 - title: In this town, your future job appears above your head… mine was ??? 😳 #shorts
 - description: Everyone got a job at ten. Astronaut. Chef. Pilot. I got three question marks… until I found out what they REALLY meant. ✨ #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation
@@ -111,13 +111,13 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 010 — feel-age
 - file: videos/010-feel-age.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/010-feel-age.mp4)
-- status: scheduled https://www.youtube.com/watch?v=zOYot5dT7nQ (uploaded via vidIQ 17 Dec 17:10 Tokyo by an earlier run that didn't record it; go-public time NOT confirmed — Jackson to check in YouTube Studio, intended slot Tue 22 Dec 17:00 Tokyo. Do not re-upload.)
+- status: scheduled https://www.youtube.com/watch?v=zOYot5dT7nQ (goes public Tue 22 Dec 17:00 Tokyo, via vidIQ)
 - length: 2:19
 - title: In this town, your age floats above your head… mine says 80 👴 #shorts
 - description: Study for the test, or go to the fair with Grandpa? 🎡 Everyone in my class is eleven. My number says eighty. #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, grandpa
 - pinned comment: Study for the test, or go to the fair with Grandpa? 👇 I'm replying to everyone today.
-- vidiq draft: 29dfdfe3-440a-4143-b75c-8aebbb86c834 (in vidIQ, not posted) — a stray PRIVATE copy is on YouTube (zOYot5dT7nQ, no publish time): delete it in Studio
+- vidiq draft: 29dfdfe3-440a-4143-b75c-8aebbb86c834 (old vidIQ draft — do not post; zOYot5dT7nQ is the real upload, do NOT delete it)
 
 ## 011 — best-day
 - file: videos/011-best-day.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/011-best-day.mp4)
