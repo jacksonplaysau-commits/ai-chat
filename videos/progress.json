@@ -14,15 +14,16 @@
   "016": 36,
   "017": 36,
   "018": 36,
-  "019": 36
+  "019": 36,
+  "020": 36
  },
- "updated": "2026-12-21T10:30:36+09:00",
+ "updated": "2026-12-21T10:37:26+09:00",
  "run": "2026-12-21",
  "current": {
   "id": "020",
   "title": "Hidden veggies",
-  "stage": "rendering shots",
-  "done": 30,
+  "stage": "compositing",
+  "done": 36,
   "total": 36
  }
 }
