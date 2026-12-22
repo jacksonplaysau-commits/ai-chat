@@ -250,7 +250,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 025 — thank-you-balloon
 - file: videos/025-thank-you-balloon.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/025-thank-you-balloon.mp4)
-- status: ready to publish
+- status: scheduled https://www.youtube.com/watch?v=65wfg_w0OPs (goes public Wed 06 Jan 17:00 Tokyo, via vidIQ)
 - length: 2:18
 - title: In this town, forgetting "thank you" makes you float… 🎈 #shorts
 - description: Who would YOU thank first? 🎈 Everyone's balloon is the size of a grape. Mine is the size of a car. And this morning, it lifted me off the ground. #inthistown #storytime #animation #shorts
