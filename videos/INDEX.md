@@ -114,7 +114,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 010 — feel-age
 - file: videos/010-feel-age.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/010-feel-age.mp4)
-- status: scheduled https://www.youtube.com/watch?v=zOYot5dT7nQ (goes public Tue 22 Dec 17:00 Tokyo, via vidIQ)
+- status: published https://www.youtube.com/watch?v=zOYot5dT7nQ
 - length: 2:19
 - title: In this town, your age floats above your head… mine says 80 👴 #shorts
 - description: Study for the test, or go to the fair with Grandpa? 🎡 Everyone in my class is eleven. My number says eighty. #inthistown #storytime #animation #shorts
@@ -232,7 +232,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 023 — blackout-bulb
 - file: videos/023-blackout-bulb.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/023-blackout-bulb.mp4)
-- status: ready to publish
+- status: scheduled https://www.youtube.com/watch?v=Dw0y7pMLVTQ (goes public Mon 04 Jan 17:00 Tokyo, via Windsor.ai)
 - length: 2:18
 - title: In this town, a bulb lights up for good ideas… not mine 💡 #shorts
 - description: Stay hidden in the dark, or go and help him? 💡 Everyone's bulb lights up for good ideas. Mine never has. Not once. Until the blackout. #inthistown #storytime #animation #shorts
