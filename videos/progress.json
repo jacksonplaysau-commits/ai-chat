@@ -21,13 +21,13 @@
   "023": 36,
   "024": 35
  },
- "updated": "2026-12-22T11:34:54+09:00",
+ "updated": "2026-12-22T11:43:39+09:00",
  "run": "2026-12-22",
  "current": {
   "id": "025",
   "title": "Thank-you balloon",
   "stage": "rendering shots",
-  "done": 10,
+  "done": 26,
   "total": 35
  }
 }
