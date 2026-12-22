@@ -241,7 +241,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 024 — number-forty-four
 - file: videos/024-number-forty-four.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/024-number-forty-four.mp4)
-- status: ready to publish
+- status: scheduled https://www.youtube.com/watch?v=vur-4YLc5Lw (goes public Tue 05 Jan 17:00 Tokyo, via vidIQ)
 - length: 2:18
 - title: In this town, everyone's house number is 44… except mine 🏠 #shorts
 - description: Would YOU have knocked on that door? 🚪 Everyone in town has the same number floating above their head. Forty-four. Mine is blank. And my street stops at forty-three. #inthistown #storytime #animation #shorts
