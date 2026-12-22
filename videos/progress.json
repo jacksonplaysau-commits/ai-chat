@@ -21,13 +21,13 @@
   "023": 36,
   "024": 35
  },
- "updated": "2026-12-22T11:34:44+09:00",
+ "updated": "2026-12-22T11:34:54+09:00",
  "run": "2026-12-22",
  "current": {
-  "id": "024",
-  "title": "Number forty-four",
-  "stage": "compositing done",
-  "done": 35,
+  "id": "025",
+  "title": "Thank-you balloon",
+  "stage": "rendering shots",
+  "done": 10,
   "total": 35
  }
 }
