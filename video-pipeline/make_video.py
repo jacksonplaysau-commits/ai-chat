@@ -151,6 +151,45 @@ class Comp:
         c.line_to(w / 2, h); c.close_path(); c.set_source_rgba(0.1, 0.45, 0.9, 0.62 * alpha); c.fill(); c.restore()
         self.rpath(c, -w / 2, -h / 2, w, h, 34); c.set_source_rgba(1, 1, 1, 0.95 * alpha); c.set_line_width(7); c.stroke(); c.restore()
 
+    def bulb(self, c, x, y, s, lev, t, col=(1, 0.85, 0.35), scale=1, alpha=1):
+        """Light bulb above the head. lev 0 = dark grey glass, 1 = fully lit (col = glow colour)."""
+        c.save(); c.translate(x, y - 40 * s); c.scale(s * scale, s * scale)
+        lev = max(0.0, min(1.0, lev)); fl = 1 + 0.04 * math.sin(t * 9) * lev
+        if lev > 0.02:
+            g = self.cairo.RadialGradient(0, -20, 10, 0, -20, 170 * fl)
+            g.add_color_stop_rgba(0, *col, 0.75 * lev * alpha); g.add_color_stop_rgba(0.45, *col, 0.25 * lev * alpha); g.add_color_stop_rgba(1, *col, 0)
+            c.set_source(g); c.arc(0, -20, 170 * fl, 0, 2 * math.pi); c.fill()
+        dark = (0.42, 0.44, 0.5); glass = mix(dark, mix(col, (1, 1, 1), 0.45), lev)
+        c.move_to(-24, 32); c.curve_to(-30, 10, -52, -2, -52, -30); c.arc(0, -30, 52, math.pi, 2 * math.pi)
+        c.curve_to(52, -2, 30, 10, 24, 32); c.close_path()
+        c.set_source_rgba(*glass, alpha); c.fill_preserve(); c.set_source_rgba(0.15, 0.15, 0.22, alpha); c.set_line_width(5); c.stroke()
+        c.arc(-20, -46, 13, 0, 2 * math.pi); c.set_source_rgba(1, 1, 1, (0.35 + 0.45 * lev) * alpha); c.fill()
+        c.move_to(-12, 30); c.line_to(-12, -2); c.line_to(-4, -14); c.line_to(4, -2); c.line_to(12, -14); c.line_to(12, 30)
+        c.set_source_rgba(*mix((0.3, 0.3, 0.35), (1, 1, 0.9), lev), alpha); c.set_line_width(4); c.stroke()
+        if lev < 0.1:  # a bit of dust
+            for dx, dy in ((-30, -10), (18, -52), (30, -20), (-8, -62)):
+                c.arc(dx, dy, 3, 0, 2 * math.pi); c.set_source_rgba(0.3, 0.3, 0.32, 0.7 * alpha); c.fill()
+        for k in range(3):
+            self.rpath(c, -26, 34 + k * 13, 52, 11, 5); c.set_source_rgba(*((0.78, 0.78, 0.82) if k % 2 == 0 else (0.6, 0.6, 0.66)), alpha); c.fill()
+        c.arc(0, 76, 9, 0, math.pi); c.set_source_rgba(0.2, 0.2, 0.25, alpha); c.fill()
+        c.restore()
+
+    def balloon(self, c, x, y, s, size, t, col=(0.94, 0.23, 0.23), alpha=1):
+        """Balloon tied above the head; size 0.3 = grape, 1 = normal, 3+ = huge."""
+        if size <= 0.02: return
+        c.save(); c.translate(x, y + 30 * s); c.scale(s, s)
+        r = 60 * size; sway = math.sin(t * 1.6) * 0.06; c.rotate(sway)
+        top = -min(40 + r * 0.3, 110)
+        c.move_to(0, 0)
+        c.curve_to(10, top * 0.35, -10, top * 0.7, 0, top); c.set_source_rgba(0.95, 0.95, 0.95, alpha); c.set_line_width(4); c.stroke()
+        cy = top - r * 1.12
+        c.move_to(-9, top + 2); c.line_to(9, top + 2); c.line_to(0, top - 12); c.close_path(); c.set_source_rgba(*[v * 0.7 for v in col], alpha); c.fill()
+        c.save(); c.translate(0, cy); c.scale(1, 1.15); c.arc(0, 0, r, 0, 2 * math.pi); c.restore()
+        c.set_source_rgba(*col, alpha); c.fill_preserve(); c.set_source_rgba(*[v * 0.5 for v in col], alpha); c.set_line_width(max(4, r * 0.06)); c.stroke()
+        c.save(); c.translate(-r * 0.38, cy - r * 0.5); c.rotate(-0.6); c.scale(1, 1.7); c.arc(0, 0, r * 0.16, 0, 2 * math.pi); c.restore()
+        c.set_source_rgba(1, 1, 1, 0.5 * alpha); c.fill()
+        c.restore()
+
     def badge_state(self, b, lt, dur, t):
         """b: {label, color, glow, anim, color2}. anim: none|pop|pulse|fade|dashed|flicker:A:B|count:A:B|change:A:B"""
         p = lambda a, z: ease((lt - a) / max(z - a, 1e-3))
@@ -224,6 +263,15 @@ class Comp:
         for key, b in shot.get("badges", {}).items():
             if key not in self.HEADS.get(str(i), {}): continue
             hx, hy, d = self.HEADS[str(i)][key]
+            if "bulb" in b or "balloon" in b:  # {"bulb": lit 0..1 or [from, to], "color": glow} / {"balloon": size or [from, to], "color": ...}
+                kk = "bulb" if "bulb" in b else "balloon"
+                a, z2 = b[kk] if isinstance(b[kk], list) else (b[kk], b[kk])
+                f = lerp(a, z2, ease((lt - dur * float(b.get("at", 0.2))) / (dur * float(b.get("over", 0.6)))))
+                if "flicker" in b and lt > dur * 0.3: f = f * (0.25 if int(lt * 9) % 3 == 0 else 1)
+                bx, by, bs = W / 2 + ox + (hx - W / 2) * z, H / 2 + oy + (hy - H / 2) * z, max(0.75, min(1.7, 14 / d)) * z
+                if kk == "bulb": self.bulb(c, bx, by, bs, f, t, hexc(b.get("color", "ffd84a")))
+                else: self.balloon(c, bx, by, min(bs, 1.15 * z), f, t, hexc(b.get("color", "red")))
+                continue
             if "boat" in b:  # {"boat": level} or {"boat": [from, to]}
                 a, z2 = b["boat"] if isinstance(b["boat"], list) else (b["boat"], b["boat"])
                 self.boat(c, W / 2 + ox + (hx - W / 2) * z, H / 2 + oy + (hy - H / 2) * z, max(0.75, min(1.7, 14 / d)) * z, lerp(a, z2, ease((lt - dur * 0.2) / (dur * 0.6))), t)

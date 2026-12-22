@@ -86,6 +86,10 @@ Shot: `{"set", "args", "chars", "cam", "badges", optional "card", "ask" (comment
   - outfit extras: `"locks":1` (long hair visible from the front), `"beanie":"e63946","beanie_h":1.7` (woolly hat).
     char `"badge_z"` raises that character's badge (default 6.1; use 7.2+ to stagger wide word badges or clear a hat).
   - badge `{"boat": level}` or `{"boat": [from, to]}` draws a paper boat in a pool (1 floats, 0 is under water).
+  - badge `{"bulb": lit}` / `{"bulb": [from, to]}` draws a light bulb (0 dark dusty glass, 1 lit; `"color"` = glow colour,
+    `"flicker": 1` makes it blink, `"at"`/`"over"` = when the change starts / how long it takes, as fractions of the shot).
+    badge `{"balloon": size}` / `{"balloon": [from, to], "color": "red"}` draws a balloon tied above the head (0.35 grape, 3 huge).
+    Big balloons need headroom: aim the camera ~1.5 higher so the head sits mid-frame. (added 22 Dec)
   - shot `"exposure"`: use -0.9 for street/playground/park/field/beach/funfair (they wash out at 0), about -1.7 for snowstreet.
 
 ## 3b. Shot bot: plan varied shots (REQUIRED before writing shots[])

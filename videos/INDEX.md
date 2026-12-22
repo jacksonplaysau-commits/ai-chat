@@ -26,6 +26,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 20. Number over your head = how many vegetables you've secretly hidden (mine 312; Mum said 'eyes up' at dinner; hat, lamp and speed-eating all failed, I hid one more pea and owned up; Mum's tall woolly hat was hiding 1,040; Grandma knitted it and took off her own: 2,506; then the dog walked in wearing a tiny hat)
 21. Word over your head = what you dreamed last night (mine always '...'; the whole class woke up with PANCAKES; they all dreamed the same café on Maple Lane; old Mrs. Bell's wish to be remembered sent it, and she needed someone wide awake to come looking; the class reopened the café; then my first ever word was LIGHTHOUSE, and the town has no lighthouse; Part 2 hook)
 22. Paper boat over your head sinks when you keep a worry to yourself (best friend Lily's was almost underwater; chicken dance, asking and the teacher didn't work; I left her a real paper boat saying 'You can tell me'; she was moving away and hid it so she wouldn't sink MY boat; telling me made hers float; now we post worry boats, and her first one says she's helping a new friend whose boat is sinking)
+23. Light bulb over your head switches on when you have a good idea (mine never lit — 'Lights Out'; soup hat, 40 books and a torch hat failed; at Bright Night the power went out and every bulb went dark from fear; I went to a crying little boy and said 'Hold my hand' — my bulb lit warm white; I led the whole town home holding hands; now scared kids knock on my door)
 
 ## 001 — friend-number
 - file: videos/001-friend-number.mp4
@@ -226,3 +227,12 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 - description: Keep asking, or give her space? ⛵ My best friend says she's fine. Every single day. But her boat is almost underwater. #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, best friends, friendship, paper boat
 - pinned comment: Keep asking, or give her space? What would YOU have done? ⛵ 👇 I'm replying to everyone today.
+
+## 023 — blackout-bulb
+- file: videos/023-blackout-bulb.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/023-blackout-bulb.mp4)
+- status: ready to publish
+- length: 2:18
+- title: In this town, a bulb lights up for good ideas… not mine 💡 #shorts
+- description: Stay hidden in the dark, or go and help him? 💡 Everyone's bulb lights up for good ideas. Mine never has. Not once. Until the blackout. #inthistown #storytime #animation #shorts
+- tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, light bulb, good idea, blackout
+- pinned comment: Stay hidden at the back, or go and help him? What would YOU have done? 💡 👇 I'm replying to everyone today.
