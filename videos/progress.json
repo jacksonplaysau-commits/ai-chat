@@ -19,14 +19,15 @@
   "021": 36,
   "022": 36,
   "023": 36,
-  "024": 35
+  "024": 35,
+  "025": 35
  },
- "updated": "2026-12-22T11:51:01+09:00",
+ "updated": "2026-12-22T11:58:24+09:00",
  "run": "2026-12-22",
  "current": {
   "id": "025",
   "title": "Thank-you balloon",
-  "stage": "compositing",
+  "stage": "compositing done",
   "done": 35,
   "total": 35
  }

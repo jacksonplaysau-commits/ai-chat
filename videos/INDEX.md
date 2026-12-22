@@ -28,6 +28,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 22. Paper boat over your head sinks when you keep a worry to yourself (best friend Lily's was almost underwater; chicken dance, asking and the teacher didn't work; I left her a real paper boat saying 'You can tell me'; she was moving away and hid it so she wouldn't sink MY boat; telling me made hers float; now we post worry boats, and her first one says she's helping a new friend whose boat is sinking)
 23. Light bulb over your head switches on when you have a good idea (mine never lit — 'Lights Out'; soup hat, 40 books and a torch hat failed; at Bright Night the power went out and every bulb went dark from fear; I went to a crying little boy and said 'Hold my hand' — my bulb lit warm white; I led the whole town home holding hands; now scared kids knock on my door)
 24. House number over your head, and everyone's is 44 (mine is blank; my street stops at 43 next to an empty patch of grass; cut-out map, the postman's yearly letter, a night watch; in the fog a blue door marked 44 appeared — a house with a chair for everyone in town and a girl with a blank sign like mine; old letters asking 'keep a place for us if we ever get lost'; the town came in the fog, someone has to open the door, my sign became WELCOME; I kept a brass key and it's foggy again; Part 2 hook)
+25. Balloon over your head grows every time you forget to say thank you (mine was car-sized and lifted me off the ground toward the sea; acorns, the flagpole and a fast 'thankyouthankyou' failed; Mrs. Plum on her roof: say who it's for and what they did; I thanked the bus driver, door kid Oliver, the cook, the guard and the squirrel and sank down; my sister was last — I thanked her for every morning, popped onto the grass, and she thanked me first and kept my cape)
 
 ## 001 — friend-number
 - file: videos/001-friend-number.mp4
@@ -246,3 +247,12 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 - description: Would YOU have knocked on that door? 🚪 Everyone in town has the same number floating above their head. Forty-four. Mine is blank. And my street stops at forty-three. #inthistown #storytime #animation #shorts
 - tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, mystery, house 44, fog
 - pinned comment: Would YOU have knocked on the door? And who do you think the girl is? 🚪 👇 I'm replying to everyone today.
+
+## 025 — thank-you-balloon
+- file: videos/025-thank-you-balloon.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/025-thank-you-balloon.mp4)
+- status: ready to publish
+- length: 2:18
+- title: In this town, forgetting "thank you" makes you float… 🎈 #shorts
+- description: Who would YOU thank first? 🎈 Everyone's balloon is the size of a grape. Mine is the size of a car. And this morning, it lifted me off the ground. #inthistown #storytime #animation #shorts
+- tags: in this town, story time, animation, shorts, animated story, plot twist, blocky animation, balloon, thank you, funny
+- pinned comment: Who would YOU thank first, and what for? 🎈 👇 I'm replying to everyone today.
