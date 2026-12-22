@@ -1,0 +1,1635 @@
+{
+ "slug": "024-number-forty-four",
+ "title": "In this town, everyone's house number is 44… except mine 🏠 #shorts",
+ "description": "Would YOU have knocked on that door? 🚪\nEveryone in town has the same number floating above their head. Forty-four. Mine is blank. And my street stops at forty-three.\n\n#inthistown #storytime #animation #shorts",
+ "tags": [
+  "in this town",
+  "story time",
+  "animation",
+  "shorts",
+  "animated story",
+  "plot twist",
+  "blocky animation",
+  "mystery",
+  "house 44",
+  "fog"
+ ],
+ "mood": "mystery",
+ "outro_dim": 0.85,
+ "outro": [
+  "WOULD YOU KNOCK?",
+  "FOLLOW FOR PART 2"
+ ],
+ "speed": 0.95,
+ "lines": [
+  "In this town, a house number floats above everyone's head. Always forty-four.",
+  "But my street is the longest in town, and it stops at forty-three.",
+  "I should know. I've lived at forty-three my whole life.",
+  "Next door, there's no house. Just an empty patch of grass.",
+  "And my number isn't forty-four. Mine is blank.",
+  "Just an empty little sign, floating there. I'm the only one.",
+  "Grown-ups never talk about it. They just walk past the grass a bit faster.",
+  "Then last night, every forty-four in town started to blink.",
+  "So I made a plan. I had to know why.",
+  "First, I checked the old town map in the library.",
+  "Somebody had cut out a small square, right next to my house.",
+  "Next, I asked the postman. He went pale.",
+  "\"Every year, one letter comes for forty-four. I never know where to put it.\"",
+  "Then I stayed up all night, watching the grass from my window.",
+  "Midnight, nothing. Three o'clock, nothing. At five o'clock, I finally fell asleep.",
+  "When I woke up, the whole street was full of fog.",
+  "And in the fog, there was a front door.",
+  "A blue door, with a shiny brass forty-four on it.",
+  "I knocked, very quietly. And it opened, all by itself.",
+  "Inside, it was warm. A long table, with a chair for every person in town.",
+  "Every chair had a name on it. I found my mum's. I found the postman's.",
+  "I looked at every single chair. I couldn't find mine.",
+  "Then a girl my age walked out of the kitchen, carrying a teapot.",
+  "Above her head was a blank sign. Just like mine.",
+  "\"You're early,\" she said. \"The guests don't come until the fog is thick.\"",
+  "\"Wait. I'm not a guest?\" I asked her.",
+  "She shook her head, and handed me a stack of old letters.",
+  "They all said, \"Dear Forty-Four, keep a place for us if we ever get lost.\"",
+  "\"Everyone in town wrote one,\" she said. \"Then they forgot. The house didn't.\"",
+  "Behind me, the doorbell rang. I looked out of the window.",
+  "The whole town stood in the fog, smiling, like they'd just remembered something.",
+  "\"Guests get a number,\" she said. \"But somebody has to open the door.\"",
+  "I looked up. My sign wasn't blank anymore. It said, \"Welcome.\"",
+  "By lunch, the fog and the house were gone. But I kept a brass key.",
+  "And tonight, it's getting foggy again."
+ ],
+ "shots": [
+  {
+   "set": "street",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "c1",
+     "outfit": "CROWD1",
+     "x": -3.6,
+     "y": 0.5,
+     "rz": 20,
+     "face": "happy",
+     "pose": "wave"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": -0.4,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "idle"
+    },
+    {
+     "key": "c5",
+     "outfit": "CROWD5",
+     "x": 3.6,
+     "y": 0.5,
+     "rz": -20,
+     "face": "happy",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -17,
+     6.5
+    ],
+    [
+     0,
+     0,
+     4.8
+    ],
+    32
+   ],
+   "badges": {
+    "c1": {
+     "label": "44",
+     "color": "gold"
+    },
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    },
+    "c5": {
+     "label": "44",
+     "color": "gold"
+    }
+   },
+   "card": "MINE IS BLANK",
+   "exposure": -0.9
+  },
+  {
+   "set": "street",
+   "args": [
+    0.3
+   ],
+   "chars": [
+    {
+     "key": "c2",
+     "outfit": "CROWD2",
+     "x": -2,
+     "y": 1,
+     "rz": -70,
+     "face": "neutral",
+     "pose": "walk"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -18,
+     9
+    ],
+    [
+     0,
+     0,
+     3
+    ],
+    26
+   ],
+   "badges": {
+    "c2": {
+     "label": "44",
+     "color": "gold"
+    }
+   },
+   "exposure": -0.9
+  },
+  {
+   "set": "street",
+   "args": [
+    0.2
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "wave"
+    }
+   ],
+   "cam": {
+    "angle": "MS-low-L30",
+    "on": [
+     0,
+     0
+    ]
+   },
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   },
+   "card": "No. 43",
+   "exposure": -0.9
+  },
+  {
+   "set": "park",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -4,
+     "y": 0,
+     "rz": -60,
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     2,
+     -15,
+     7
+    ],
+    [
+     0,
+     0,
+     2.5
+    ],
+    30
+   ],
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   },
+   "exposure": -0.9
+  },
+  {
+   "set": "street",
+   "args": [
+    0.25
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0.6,
+     -6.6,
+     6.2
+    ],
+    [
+     0,
+     0,
+     6.4
+    ],
+    50
+   ],
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   },
+   "exposure": -0.9
+  },
+  {
+   "set": "park",
+   "args": [
+    0,
+    1
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sad"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -10,
+     12
+    ],
+    [
+     0,
+     0,
+     3
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   },
+   "exposure": -0.9
+  },
+  {
+   "set": "park",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [
+    {
+     "key": "mum",
+     "outfit": {
+      "shirt": "9b5de5",
+      "pants": "333333",
+      "hair": "6d4c41",
+      "style": "long",
+      "locks": 1,
+      "shoes": "222222"
+     },
+     "x": -1.8,
+     "y": 0,
+     "rz": -90,
+     "face": "neutral",
+     "pose": "walk"
+    },
+    {
+     "key": "c4",
+     "outfit": "CROWD4",
+     "x": 2.2,
+     "y": 0.6,
+     "rz": -90,
+     "face": "neutral",
+     "pose": "walk"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -16,
+     4.5
+    ],
+    [
+     0,
+     0,
+     3.8
+    ],
+    32
+   ],
+   "badges": {
+    "mum": {
+     "label": "44",
+     "color": "gold"
+    },
+    "c4": {
+     "label": "44",
+     "color": "gold"
+    }
+   },
+   "exposure": -0.9
+  },
+  {
+   "set": "street",
+   "args": [
+    1.0
+   ],
+   "chars": [
+    {
+     "key": "c0",
+     "outfit": "CROWD0",
+     "x": -4.5,
+     "y": 0.5,
+     "rz": 20,
+     "face": "shock",
+     "pose": "shock"
+    },
+    {
+     "key": "c3",
+     "outfit": "CROWD3",
+     "x": 0,
+     "y": 1.2,
+     "rz": 0,
+     "face": "shock",
+     "pose": "idle"
+    },
+    {
+     "key": "c6",
+     "outfit": "CROWD6",
+     "x": 4.5,
+     "y": 0.5,
+     "rz": -20,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -17,
+     8
+    ],
+    [
+     0,
+     0,
+     4
+    ],
+    28
+   ],
+   "badges": {
+    "c0": {
+     "label": "44",
+     "color": "gold",
+     "anim": "pulse"
+    },
+    "c3": {
+     "label": "44",
+     "color": "gold",
+     "anim": "pulse"
+    },
+    "c6": {
+     "label": "44",
+     "color": "gold",
+     "anim": "pulse"
+    }
+   },
+   "card": "BLINK",
+   "tint": "dark",
+   "shake": 2,
+   "exposure": -1.2
+  },
+  {
+   "set": "street",
+   "args": [
+    0.9
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": {
+    "angle": "CU-low-R15",
+    "on": [
+     0,
+     0
+    ]
+   },
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   },
+   "exposure": -1.0
+  },
+  {
+   "set": "library",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 20,
+     "face": "neutral",
+     "pose": "point"
+    }
+   ],
+   "cam": {
+    "angle": "MS-eye-L30",
+    "on": [
+     0,
+     0
+    ]
+   },
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   },
+   "card": "CLUE 1"
+  },
+  {
+   "set": "library",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [],
+   "cam": [
+    [
+     0.6,
+     -10.5,
+     4.8
+    ],
+    [
+     0,
+     -3,
+     4.5
+    ],
+    44
+   ],
+   "badges": {},
+   "props": [
+    {
+     "type": "letter",
+     "at": [
+      0,
+      -3,
+      4.6
+     ],
+     "s": 1.0,
+     "fs": 0.3,
+     "lines": [
+      "OLD TOWN MAP",
+      "41   42   43   ?"
+     ]
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "args": [
+    0.1
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 35,
+     "face": "neutral",
+     "pose": "point"
+    },
+    {
+     "key": "pm",
+     "outfit": {
+      "shirt": "1e88e5",
+      "pants": "1a237e",
+      "hair": "455a64",
+      "style": "flat",
+      "cap": "1a237e",
+      "shoes": "222222"
+     },
+     "x": 1.8,
+     "y": 0,
+     "rz": -35,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    },
+    "pm": {
+     "label": "44",
+     "color": "gold"
+    }
+   },
+   "card": "CLUE 2",
+   "exposure": -0.9
+  },
+  {
+   "set": "street",
+   "args": [
+    0.1
+   ],
+   "chars": [
+    {
+     "key": "pm",
+     "outfit": {
+      "shirt": "1e88e5",
+      "pants": "1a237e",
+      "hair": "455a64",
+      "style": "flat",
+      "cap": "1a237e",
+      "shoes": "222222"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "idle"
+    }
+   ],
+   "cam": {
+    "angle": "CU-eye-R30",
+    "on": [
+     0,
+     0
+    ]
+   },
+   "badges": {
+    "pm": {
+     "label": "44",
+     "color": "gold"
+    }
+   },
+   "exposure": -0.9
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    true
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 2.5,
+     "y": 2,
+     "rz": 170,
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     1,
+     -12,
+     7
+    ],
+    [
+     1,
+     0,
+     4
+    ],
+    36
+   ],
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   },
+   "card": "CLUE 3",
+   "tint": "dark"
+  },
+  {
+   "set": "bedroom",
+   "args": [
+    true
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -3,
+     "y": 1,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sitsad",
+     "z": 0.1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -9,
+     11
+    ],
+    [
+     -1.5,
+     0,
+     2.5
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   },
+   "card": "5:00 AM",
+   "tint": "dark"
+  },
+  {
+   "set": "street",
+   "args": [
+    0.3
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -15,
+     5.5
+    ],
+    [
+     0,
+     0,
+     4
+    ],
+    34
+   ],
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   },
+   "exposure": 0.3,
+   "shake": 2
+  },
+  {
+   "set": "street",
+   "args": [
+    0.3
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -4,
+     "y": -1,
+     "rz": 160,
+     "face": "shock",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -18,
+     6
+    ],
+    [
+     0,
+     2,
+     4.5
+    ],
+    30
+   ],
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   },
+   "props": [
+    {
+     "type": "cafe",
+     "open": true,
+     "sign": "44",
+     "at": [
+      0,
+      4,
+      0
+     ]
+    }
+   ],
+   "ask": "Would YOU knock on it?",
+   "exposure": 0.0
+  },
+  {
+   "set": "street",
+   "args": [
+    0.3
+   ],
+   "chars": [],
+   "cam": [
+    [
+     2,
+     -8,
+     6
+    ],
+    [
+     2,
+     4,
+     6
+    ],
+    32
+   ],
+   "badges": {},
+   "props": [
+    {
+     "type": "cafe",
+     "open": true,
+     "sign": "44",
+     "at": [
+      0,
+      4,
+      0
+     ]
+    }
+   ],
+   "exposure": -0.3
+  },
+  {
+   "set": "street",
+   "args": [
+    0.3
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 3.7,
+     "y": 1.4,
+     "rz": 180,
+     "face": "neutral",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     6,
+     -11,
+     5.5
+    ],
+    [
+     3,
+     2,
+     4.5
+    ],
+    36
+   ],
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   },
+   "props": [
+    {
+     "type": "cafe",
+     "open": true,
+     "sign": "44",
+     "at": [
+      0,
+      4,
+      0
+     ]
+    }
+   ],
+   "shake": 2,
+   "exposure": -0.3
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -3.5,
+     "y": 1.6,
+     "rz": -20,
+     "face": "shock",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -14,
+     9
+    ],
+    [
+     0,
+     0,
+     3
+    ],
+    32
+   ],
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   },
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "w": 12,
+     "xs": [
+      -4.5,
+      -1.5,
+      1.5,
+      4.5
+     ],
+     "food": "cake",
+     "cloth": "ffd166"
+    }
+   ]
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [],
+   "cam": [
+    [
+     0,
+     -10,
+     4.2
+    ],
+    [
+     0,
+     -3,
+     3.7
+    ],
+    40
+   ],
+   "badges": {},
+   "props": [
+    {
+     "type": "dining",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "w": 12,
+     "xs": [],
+     "cloth": "ffd166"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -3.3,
+      4.2
+     ],
+     "s": "MUM",
+     "size": 0.5,
+     "col": "27408b"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -3.3,
+      3.5
+     ],
+     "s": "POSTMAN",
+     "size": 0.5,
+     "col": "27408b"
+    }
+   ]
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "sad"
+    }
+   ],
+   "cam": {
+    "angle": "CU-high-L15",
+    "on": [
+     0,
+     0
+    ]
+   },
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   },
+   "tint": "dark"
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "gi",
+     "outfit": {
+      "shirt": "80cbc4",
+      "pants": "6d4c41",
+      "hair": "e0a96d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": -20,
+     "face": "happy",
+     "pose": "walk"
+    }
+   ],
+   "cam": {
+    "angle": "MS-eye-R30",
+    "on": [
+     0,
+     0
+    ]
+   },
+   "badges": {
+    "gi": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   }
+  },
+  {
+   "set": "kitchen",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "gi",
+     "outfit": {
+      "shirt": "80cbc4",
+      "pants": "6d4c41",
+      "hair": "e0a96d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     -0.8,
+     -7.6,
+     5.6
+    ],
+    [
+     0,
+     0,
+     5.8
+    ],
+    46
+   ],
+   "badges": {
+    "gi": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   },
+   "card": "JUST LIKE MINE"
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    1,
+    1
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 35,
+     "face": "shock",
+     "pose": "idle"
+    },
+    {
+     "key": "gi",
+     "outfit": {
+      "shirt": "80cbc4",
+      "pants": "6d4c41",
+      "hair": "e0a96d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 1.8,
+     "y": 0,
+     "rz": -35,
+     "face": "happy",
+     "pose": "hands_hips"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -12,
+     4
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    40
+   ],
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    },
+    "gi": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   }
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    1,
+    1
+   ],
+   "chars": [
+    {
+     "key": "gi",
+     "outfit": {
+      "shirt": "80cbc4",
+      "pants": "6d4c41",
+      "hair": "e0a96d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": -1.8,
+     "y": 0,
+     "rz": -90,
+     "face": "neutral",
+     "pose": "idle"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 1.8,
+     "y": 0,
+     "rz": -45,
+     "face": "shock",
+     "pose": "idle"
+    }
+   ],
+   "cam": {
+    "angle": "OTS-mid-eye-L",
+    "on": [
+     1.8,
+     0
+    ]
+   },
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   }
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    1,
+    1
+   ],
+   "chars": [
+    {
+     "key": "gi",
+     "outfit": {
+      "shirt": "80cbc4",
+      "pants": "6d4c41",
+      "hair": "e0a96d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": -1.8,
+     "y": 0,
+     "rz": 40,
+     "face": "neutral",
+     "pose": "point"
+    },
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 1.8,
+     "y": 0,
+     "rz": -40,
+     "face": "shock",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     -3,
+     -11,
+     5
+    ],
+    [
+     0,
+     0,
+     4
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    },
+    "gi": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   },
+   "card": "ONE FOR EVERY YEAR"
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    1,
+    1
+   ],
+   "chars": [],
+   "cam": [
+    [
+     0.6,
+     -9,
+     4.8
+    ],
+    [
+     0,
+     -3,
+     4.4
+    ],
+    44
+   ],
+   "badges": {},
+   "props": [
+    {
+     "type": "letter",
+     "at": [
+      0,
+      -3,
+      4.6
+     ],
+     "s": 1.0,
+     "fs": 0.3,
+     "lines": [
+      "Dear Forty-Four,",
+      "please keep a place for us",
+      "if we ever get lost."
+     ]
+    }
+   ],
+   "tint": "sepia"
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    1,
+    1
+   ],
+   "chars": [
+    {
+     "key": "gi",
+     "outfit": {
+      "shirt": "80cbc4",
+      "pants": "6d4c41",
+      "hair": "e0a96d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "sad",
+     "pose": "idle"
+    }
+   ],
+   "cam": {
+    "angle": "CU-low-R15",
+    "on": [
+     0,
+     0
+    ]
+   },
+   "badges": {
+    "gi": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   }
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": -30,
+     "face": "shock",
+     "pose": "shock"
+    }
+   ],
+   "cam": {
+    "angle": "MS-high-L30",
+    "on": [
+     0,
+     0
+    ]
+   },
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   },
+   "card": "DING DONG",
+   "shake": 3
+  },
+  {
+   "set": "street",
+   "args": [
+    0.3
+   ],
+   "chars": [
+    {
+     "key": "c0",
+     "outfit": "CROWD0",
+     "x": -5.4,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "wave"
+    },
+    {
+     "key": "mum",
+     "outfit": {
+      "shirt": "9b5de5",
+      "pants": "333333",
+      "hair": "6d4c41",
+      "style": "long",
+      "locks": 1,
+      "shoes": "222222"
+     },
+     "x": -1.8,
+     "y": 0.5,
+     "rz": 0,
+     "face": "happy",
+     "pose": "idle"
+    },
+    {
+     "key": "pm",
+     "outfit": {
+      "shirt": "1e88e5",
+      "pants": "1a237e",
+      "hair": "455a64",
+      "style": "flat",
+      "cap": "1a237e",
+      "shoes": "222222"
+     },
+     "x": 1.8,
+     "y": 0.5,
+     "rz": 0,
+     "face": "happy",
+     "pose": "wave"
+    },
+    {
+     "key": "c3",
+     "outfit": "CROWD3",
+     "x": 5.4,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "cheer"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -16,
+     2.5
+    ],
+    [
+     0,
+     0,
+     5
+    ],
+    30
+   ],
+   "badges": {
+    "c0": {
+     "label": "44",
+     "color": "gold"
+    },
+    "mum": {
+     "label": "44",
+     "color": "gold"
+    },
+    "pm": {
+     "label": "44",
+     "color": "gold"
+    },
+    "c3": {
+     "label": "44",
+     "color": "gold"
+    }
+   },
+   "exposure": 0.1
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": -1.8,
+     "y": 0,
+     "rz": 30,
+     "face": "neutral",
+     "pose": "idle"
+    },
+    {
+     "key": "gi",
+     "outfit": {
+      "shirt": "80cbc4",
+      "pants": "6d4c41",
+      "hair": "e0a96d",
+      "style": "long",
+      "locks": 1,
+      "shoes": "ffffff"
+     },
+     "x": 1.8,
+     "y": 0,
+     "rz": -30,
+     "face": "happy",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     -4,
+     -12,
+     4.5
+    ],
+    [
+     0,
+     0,
+     4
+    ],
+    38
+   ],
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "dashed"
+    },
+    "gi": {
+     "label": "   ",
+     "anim": "dashed"
+    }
+   }
+  },
+  {
+   "set": "livingroom",
+   "args": [
+    1,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "idle"
+    }
+   ],
+   "cam": {
+    "angle": "CU-eye-F",
+    "on": [
+     0,
+     0
+    ]
+   },
+   "badges": {
+    "me": {
+     "label": "   ",
+     "anim": "change:   :WELCOME",
+     "color": "grey",
+     "color2": "gold"
+    }
+   }
+  },
+  {
+   "set": "park",
+   "args": [
+    0,
+    0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 0,
+     "face": "happy",
+     "pose": "point"
+    }
+   ],
+   "cam": {
+    "angle": "MS-eye-L15",
+    "on": [
+     0,
+     0
+    ]
+   },
+   "badges": {
+    "me": {
+     "label": "WELCOME",
+     "color": "gold"
+    }
+   },
+   "card": "BY LUNCH",
+   "exposure": -0.9
+  },
+  {
+   "set": "street",
+   "args": [
+    1.0
+   ],
+   "chars": [
+    {
+     "key": "me",
+     "outfit": "ME",
+     "x": 0,
+     "y": 0,
+     "rz": 180,
+     "face": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     -16,
+     9
+    ],
+    [
+     0,
+     2,
+     3
+    ],
+    30
+   ],
+   "badges": {
+    "me": {
+     "label": "WELCOME",
+     "color": "gold",
+     "glow": 0.8
+    }
+   },
+   "tint": "dark",
+   "exposure": 0.3
+  }
+ ]
+}
