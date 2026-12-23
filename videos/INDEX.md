@@ -124,7 +124,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 011 — best-day
 - file: videos/011-best-day.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/011-best-day.mp4)
-- status: scheduled https://www.youtube.com/watch?v=McrBy4l2E9g (goes public Wed 23 Dec 17:00 Tokyo, via Windsor.ai)
+- status: published https://www.youtube.com/watch?v=McrBy4l2E9g
 - length: 2:19
 - title: In this town, your best day has a countdown… mine says 1 🗓️ #shorts
 - description: Pool party with the whole class, or a rainy treehouse with your best friend? 🌧️ Everyone's best day is years away. Mine was TOMORROW. #inthistown #storytime #animation #shorts
