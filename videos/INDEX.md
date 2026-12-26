@@ -151,7 +151,7 @@ Target: 25 videos total. Publish ones with `status: ready to publish`, then chan
 
 ## 014 — lucky-number
 - file: videos/014-lucky-number.mp4  (raw: https://raw.githubusercontent.com/jacksonplaysau-commits/ai-chat/main/videos/014-lucky-number.mp4)
-- status: scheduled https://www.youtube.com/watch?v=K4gWK8TlhQA (goes public Sat 26 Dec 17:00 Tokyo, via Windsor.ai)
+- status: published https://www.youtube.com/watch?v=K4gWK8TlhQA
 - length: 2:21
 - title: In this town, a number shows how lucky you are… mine says 1 🍀 #shorts
 - description: Keep the prize, or give it to your best friend? 🎟️ Leo's number always says ten. Mine has said one for a whole year. #inthistown #storytime #animation #shorts
